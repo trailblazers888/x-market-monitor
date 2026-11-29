@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T08:14:27+00:00",
+  "generated_at_utc": "2026-11-29T07:48:33+00:00",
   "window_hours": 30,
   "accounts": [
     "Elon Musk",
@@ -10,64 +10,72 @@
     "Michael Burry"
   ],
   "ai_filtered": true,
-  "summary": "Markets are reacting to shifting monetary and fiscal data, AI sector volatility, and mounting geopolitical trade pressures.",
+  "summary": "Federal Reserve stability warnings highlight massive off-balance-sheet credit exposure to the AI boom across major tech firms and banks, while regional banking risks re-emerge with a $6 billion lender failure. Semiconductor outlooks face near-term adjustments as Nomura trims Nvidia chip forecasts amid component delays.",
   "notes": [],
   "picks": [
     {
       "name": "Unusual Whales",
-      "text": "Huawei Technologies is preparing to release details of a new high-bandwidth memory chip that could surpass current offerings from Samsung Electronics and SK Hynix, moving to launch Chinese production of a key AI component currently blocked by US sanctions, per Bloomberg",
-      "likes": 1021,
-      "url": "https://x.com/unusual_whales/status/2126338818299068916",
-      "why": "Huawei's new high-bandwidth memory chip challenges US semiconductor sanctions and impacts key memory makers.",
-      "watch": "Samsung, SK Hynix, semiconductors, tech sector"
+      "text": "Big Tech’s AI commitments are far bigger than their balance sheets show, the Fed warns.\n\nAmazon, Alphabet, Broadcom, Meta, Microsoft, Nvidia and Oracle have more than $1 trillion in leases that haven’t started yet, plus more than $2 trillion in guarantees and other commitments, according to the Fed’s latest Financial Stability Report.\n\nThat’s on top of the debt already on their books.",
+      "likes": 1580,
+      "url": "https://x.com/unusual_whales/status/2126753240159244660",
+      "why": "Fed Financial Stability Report warns Big Tech holds over $1T in unstarted leases and $2T in commitments for AI infrastructure.",
+      "watch": "Big Tech (AMZN, GOOGL, MSFT, NVDA, ORCL), corporate debt markets"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "America’s biggest banks have nearly $1 trillion riding on the AI boom, the Fed warns.\n\nThe largest US banks have close to $1 trillion in exposure to tech firms, data center developers, related financing vehicles and utilities, according to the Fed’s latest Financial Stability Report.\n\nSome are already trying to offload it. JPMorgan and MUFG have spent more than six months trying to sell $38 billion in construction debt for Oracle-leased data cent",
+      "likes": 2568,
+      "url": "https://x.com/unusual_whales/status/2126738140790714723",
+      "why": "US banks face nearly $1T in AI/datacenter exposure, with major lenders actively trying to offload billions in loans.",
+      "watch": "US Mega-cap Banks (JPM, MUFG), Financials ETF (XLF), Data Center REITs"
     },
     {
       "name": "Zero Hedge",
-      "text": "*FRANCE OUTLOOK TO NEGATIVE FROM STABLE BY S&P",
-      "likes": 952,
-      "url": "https://x.com/zerohedge/status/2126424370142957890",
-      "why": "S&P revising France's outlook to negative increases fiscal risks and pressures European sovereign debt.",
-      "watch": "EUR, French bonds, European banks"
-    },
-    {
-      "name": "Unusual Whales",
-      "text": "NEWS: Lawmakers have struck a bipartisan deal to ban Chinese cars from the US, per Politico. But the \"permanent\" ban comes with an expiration date.\n\nThe Moreno-Slotkin bill would bar vehicles and connected tech tied to China and other foreign adversaries. A sunset clause was added, and Volvo and Mercedes could keep selling here despite their Chinese ownership stakes.\n\nSponsors want a Senate vote in December.",
-      "likes": 998,
-      "url": "https://x.com/unusual_whales/status/2126370971145879971",
-      "why": "Proposed bipartisan legislation to ban Chinese-linked cars in the US affects global auto supply chains.",
-      "watch": "Volvo, Mercedes, auto sector, China trade"
-    },
-    {
-      "name": "Unusual Whales",
-      "text": "The French economy shrank 0.2% in the third quarter, worse than the 0.1% first estimated, per INSEE.\n\nExports fell 1.6% and investment dropped 0.9%. France is now one negative quarter away from a technical recession.",
-      "likes": 1288,
-      "url": "https://x.com/unusual_whales/status/2126271145670513002",
-      "why": "France's Q3 GDP contraction brings the country to the brink of a technical recession, weighing on the Eurozone.",
-      "watch": "EUR, European equities"
+      "text": "FDIC Shutters $6BN Indiana Lender In Biggest Bank Failure In Two Years https://t.co/0knGldoPbj",
+      "likes": 358,
+      "url": "https://x.com/zerohedge/status/2126773232141308018",
+      "why": "FDIC shutters a $6 billion Indiana bank, marking the largest US bank failure in two years.",
+      "watch": "Regional Banking ETF (KRE), Mid-cap and regional bank equities"
     },
     {
       "name": "Zero Hedge",
-      "text": "Real Yield Curve Hints A Dollar Top Is Nearing https://t.co/AwFuEYFHXK",
-      "likes": 342,
-      "url": "https://x.com/zerohedge/status/2126458660905730517",
-      "why": "Real yield curve dynamics suggest a potential peak for the US dollar, altering FX and commodity flows.",
-      "watch": "USD, US Treasuries, Gold"
+      "text": "TL/DR: 2027 shaping up as critical for Jensen-Elon relationship, and the AI compute math. \n\nAccording to Nomura, SpaceX has quietly become Nvidia's largest customer since 2H26, and Vera Rubin is now an Elon story. Rubin's ramp slipped (HBM4 issues, heat spreader redesigns, PCB and capacitor hiccups), so Nomura cut its 2026 Rubin forecast 19% to 1.63MM chips. It then raised 2027 NVL72 racks to 75K from 66K, mostly on SpaceX. Musk is targeting 13GW",
+      "likes": 423,
+      "url": "https://x.com/zerohedge/status/2126858753760756105",
+      "why": "Nomura cuts Nvidia's 2026 Rubin chip delivery forecast by 19% due to HBM4 and design hurdles.",
+      "watch": "Nvidia (NVDA), Semiconductor stocks (SMH), HBM suppliers"
     },
     {
-      "name": "Michael Burry",
-      "text": "Must read. This is not me. But it must be read.   \nMark to Swap: How the Market is Mispricing the AI Boom https://t.co/RXKojhQ9EI",
-      "likes": 3752,
-      "url": "https://x.com/michaeljburry/status/2126150924955521043",
-      "why": "Michael Burry highlights market mispricing of the AI boom, posing risks to high-flying tech valuations.",
-      "watch": "AI stocks, Nasdaq, tech sector"
+      "name": "Zero Hedge",
+      "text": "S&P De-Rated 25%, Earnings Up 30%, And Still No Bottom: Goldman Says Traders Are Now Hunting For The Warsh Put https://t.co/VFKa1ZjRvu",
+      "likes": 140,
+      "url": "https://x.com/zerohedge/status/2126823563202035760",
+      "why": "Goldman notes S&P 500 de-rating despite strong earnings growth as macro traders hunt for monetary policy puts.",
+      "watch": "S&P 500 (SPY), US Treasury yields, Fed interest rate expectations"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "US Uranium Output Craters 78% Just As Washington And Korea Come Shopping https://t.co/YNS1RXN1ZF",
+      "likes": 163,
+      "url": "https://x.com/zerohedge/status/2126881445889163538",
+      "why": "US domestic uranium production plummets 78% amid surging government and international utility demand.",
+      "watch": "Uranium equities (CCJ, URNM, NXE), Nuclear energy sector"
     },
     {
       "name": "Unusual Whales",
-      "text": "Hackers have breached the US Air Force's flagship Cloud One computing platform, per Reuters.\n\nCloud One runs everything from pay and logistics to air defense radar feeds across North America and munitions tracking at more than 200 sites. One source says the intruders reached the system's \"control plane.\"",
-      "likes": 5113,
-      "url": "https://x.com/unusual_whales/status/2126344534447505432",
-      "why": "A major cyber breach of the US Air Force's Cloud One platform raises cybersecurity and defense infrastructure concerns.",
-      "watch": "Cybersecurity stocks, defense sector"
+      "text": "Look at this.\n\nDruckenmiller is buying huge positions in new stocks.\n\nFor example, SpaceX, $SPCX, and Unity, $U.\n\nTake a listen why this is unusual. https://t.co/xWnrMPiwj0",
+      "likes": 158,
+      "url": "https://x.com/unusual_whales/status/2126707941676060857",
+      "why": "Billionaire investor Stanley Druckenmiller takes new major positions in SpaceX and Unity.",
+      "watch": "Unity Software (U), private market tech valuations"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "US software developer employment for ages 22 to 25 is down about 20% since ChatGPT launched in November 2022, per Stanford.",
+      "likes": 1578,
+      "url": "https://x.com/unusual_whales/status/2126768339506905332",
+      "why": "Stanford data indicates a 20% decline in junior software developer employment following ChatGPT's release.",
+      "watch": "IT services, enterprise software, AI labor disruption metrics"
     }
   ]
 }

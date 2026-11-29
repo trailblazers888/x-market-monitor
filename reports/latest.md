@@ -1,55 +1,68 @@
-# X Market Monitor - 2026-11-28 (UTC)
+# X Market Monitor - 2026-11-29 (UTC)
 
-Themes: Markets are reacting to shifting monetary and fiscal data, AI sector volatility, and mounting geopolitical trade pressures.
+Themes: Federal Reserve stability warnings highlight massive off-balance-sheet credit exposure to the AI boom across major tech firms and banks, while regional banking risks re-emerge with a $6 billion lender failure. Semiconductor outlooks face near-term adjustments as Nomura trims Nvidia chip forecasts amid component delays.
 
 
-## Unusual Whales (1,021 likes)
-Huawei Technologies is preparing to release details of a new high-bandwidth memory chip that could surpass current offerings from Samsung Electronics and SK Hynix, moving to launch Chinese production of a key AI component currently blocked by US sanctions, per Bloomberg
-Why it matters: Huawei's new high-bandwidth memory chip challenges US semiconductor sanctions and impacts key memory makers.
-Watch: Samsung, SK Hynix, semiconductors, tech sector
-https://x.com/unusual_whales/status/2126338818299068916
+## Unusual Whales (1,580 likes)
+Big Tech’s AI commitments are far bigger than their balance sheets show, the Fed warns.
 
-## Zero Hedge (952 likes)
-*FRANCE OUTLOOK TO NEGATIVE FROM STABLE BY S&P
-Why it matters: S&P revising France's outlook to negative increases fiscal risks and pressures European sovereign debt.
-Watch: EUR, French bonds, European banks
-https://x.com/zerohedge/status/2126424370142957890
+Amazon, Alphabet, Broadcom, Meta, Microsoft, Nvidia and Oracle have more than $1 trillion in leases that haven’t started yet, plus more than $2 trillion in guarantees and other commitments, according to the Fed’s latest Financial Stability Report.
 
-## Unusual Whales (998 likes)
-NEWS: Lawmakers have struck a bipartisan deal to ban Chinese cars from the US, per Politico. But the "permanent" ban comes with an expiration date.
+That’s on top of the debt already on their books.
+Why it matters: Fed Financial Stability Report warns Big Tech holds over $1T in unstarted leases and $2T in commitments for AI infrastructure.
+Watch: Big Tech (AMZN, GOOGL, MSFT, NVDA, ORCL), corporate debt markets
+https://x.com/unusual_whales/status/2126753240159244660
 
-The Moreno-Slotkin bill would bar vehicles and connected tech tied to China and other foreign adversaries. A sunset clause was added, and Volvo and Mercedes could keep selling here despite their Chinese ownership stakes.
+## Unusual Whales (2,568 likes)
+America’s biggest banks have nearly $1 trillion riding on the AI boom, the Fed warns.
 
-Sponsors want a Senate vote in December.
-Why it matters: Proposed bipartisan legislation to ban Chinese-linked cars in the US affects global auto supply chains.
-Watch: Volvo, Mercedes, auto sector, China trade
-https://x.com/unusual_whales/status/2126370971145879971
+The largest US banks have close to $1 trillion in exposure to tech firms, data center developers, related financing vehicles and utilities, according to the Fed’s latest Financial Stability Report.
 
-## Unusual Whales (1,288 likes)
-The French economy shrank 0.2% in the third quarter, worse than the 0.1% first estimated, per INSEE.
+Some are already trying to offload it. JPMorgan and MUFG have spent more than six months trying to sell $38 billion in construction debt for Oracle-leased data cent
+Why it matters: US banks face nearly $1T in AI/datacenter exposure, with major lenders actively trying to offload billions in loans.
+Watch: US Mega-cap Banks (JPM, MUFG), Financials ETF (XLF), Data Center REITs
+https://x.com/unusual_whales/status/2126738140790714723
 
-Exports fell 1.6% and investment dropped 0.9%. France is now one negative quarter away from a technical recession.
-Why it matters: France's Q3 GDP contraction brings the country to the brink of a technical recession, weighing on the Eurozone.
-Watch: EUR, European equities
-https://x.com/unusual_whales/status/2126271145670513002
+## Zero Hedge (358 likes)
+FDIC Shutters $6BN Indiana Lender In Biggest Bank Failure In Two Years https://t.co/0knGldoPbj
+Why it matters: FDIC shutters a $6 billion Indiana bank, marking the largest US bank failure in two years.
+Watch: Regional Banking ETF (KRE), Mid-cap and regional bank equities
+https://x.com/zerohedge/status/2126773232141308018
 
-## Zero Hedge (342 likes)
-Real Yield Curve Hints A Dollar Top Is Nearing https://t.co/AwFuEYFHXK
-Why it matters: Real yield curve dynamics suggest a potential peak for the US dollar, altering FX and commodity flows.
-Watch: USD, US Treasuries, Gold
-https://x.com/zerohedge/status/2126458660905730517
+## Zero Hedge (423 likes)
+TL/DR: 2027 shaping up as critical for Jensen-Elon relationship, and the AI compute math. 
 
-## Michael Burry (3,752 likes)
-Must read. This is not me. But it must be read.   
-Mark to Swap: How the Market is Mispricing the AI Boom https://t.co/RXKojhQ9EI
-Why it matters: Michael Burry highlights market mispricing of the AI boom, posing risks to high-flying tech valuations.
-Watch: AI stocks, Nasdaq, tech sector
-https://x.com/michaeljburry/status/2126150924955521043
+According to Nomura, SpaceX has quietly become Nvidia's largest customer since 2H26, and Vera Rubin is now an Elon story. Rubin's ramp slipped (HBM4 issues, heat spreader redesigns, PCB and capacitor hiccups), so Nomura cut its 2026 Rubin forecast 19% to 1.63MM chips. It then raised 2027 NVL72 racks to 75K from 66K, mostly on SpaceX. Musk is targeting 13GW
+Why it matters: Nomura cuts Nvidia's 2026 Rubin chip delivery forecast by 19% due to HBM4 and design hurdles.
+Watch: Nvidia (NVDA), Semiconductor stocks (SMH), HBM suppliers
+https://x.com/zerohedge/status/2126858753760756105
 
-## Unusual Whales (5,113 likes)
-Hackers have breached the US Air Force's flagship Cloud One computing platform, per Reuters.
+## Zero Hedge (140 likes)
+S&P De-Rated 25%, Earnings Up 30%, And Still No Bottom: Goldman Says Traders Are Now Hunting For The Warsh Put https://t.co/VFKa1ZjRvu
+Why it matters: Goldman notes S&P 500 de-rating despite strong earnings growth as macro traders hunt for monetary policy puts.
+Watch: S&P 500 (SPY), US Treasury yields, Fed interest rate expectations
+https://x.com/zerohedge/status/2126823563202035760
 
-Cloud One runs everything from pay and logistics to air defense radar feeds across North America and munitions tracking at more than 200 sites. One source says the intruders reached the system's "control plane."
-Why it matters: A major cyber breach of the US Air Force's Cloud One platform raises cybersecurity and defense infrastructure concerns.
-Watch: Cybersecurity stocks, defense sector
-https://x.com/unusual_whales/status/2126344534447505432
+## Zero Hedge (163 likes)
+US Uranium Output Craters 78% Just As Washington And Korea Come Shopping https://t.co/YNS1RXN1ZF
+Why it matters: US domestic uranium production plummets 78% amid surging government and international utility demand.
+Watch: Uranium equities (CCJ, URNM, NXE), Nuclear energy sector
+https://x.com/zerohedge/status/2126881445889163538
+
+## Unusual Whales (158 likes)
+Look at this.
+
+Druckenmiller is buying huge positions in new stocks.
+
+For example, SpaceX, $SPCX, and Unity, $U.
+
+Take a listen why this is unusual. https://t.co/xWnrMPiwj0
+Why it matters: Billionaire investor Stanley Druckenmiller takes new major positions in SpaceX and Unity.
+Watch: Unity Software (U), private market tech valuations
+https://x.com/unusual_whales/status/2126707941676060857
+
+## Unusual Whales (1,578 likes)
+US software developer employment for ages 22 to 25 is down about 20% since ChatGPT launched in November 2022, per Stanford.
+Why it matters: Stanford data indicates a 20% decline in junior software developer employment following ChatGPT's release.
+Watch: IT services, enterprise software, AI labor disruption metrics
+https://x.com/unusual_whales/status/2126768339506905332
