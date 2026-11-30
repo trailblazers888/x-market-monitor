@@ -1,68 +1,62 @@
-# X Market Monitor - 2026-11-29 (UTC)
+# X Market Monitor - 2026-11-30 (UTC)
 
-Themes: Federal Reserve stability warnings highlight massive off-balance-sheet credit exposure to the AI boom across major tech firms and banks, while regional banking risks re-emerge with a $6 billion lender failure. Semiconductor outlooks face near-term adjustments as Nomura trims Nvidia chip forecasts amid component delays.
+Themes: Markets absorb major corporate combination reports, structural liquidity shifts driven by passive index flows, and central bank/sovereign reserve pressures.
 
 
-## Unusual Whales (1,580 likes)
-Big Tech’s AI commitments are far bigger than their balance sheets show, the Fed warns.
+## Zero Hedge (6,209 likes)
+*SPACEX AND TESLA CLOSE IN ON MERGER: WSJ
 
-Amazon, Alphabet, Broadcom, Meta, Microsoft, Nvidia and Oracle have more than $1 trillion in leases that haven’t started yet, plus more than $2 trillion in guarantees and other commitments, according to the Fed’s latest Financial Stability Report.
+*SPACEX, TESLA WORKING OUT THE EXCHANGE RATIO: WSJ
 
-That’s on top of the debt already on their books.
-Why it matters: Fed Financial Stability Report warns Big Tech holds over $1T in unstarted leases and $2T in commitments for AI infrastructure.
-Watch: Big Tech (AMZN, GOOGL, MSFT, NVDA, ORCL), corporate debt markets
-https://x.com/unusual_whales/status/2126753240159244660
+*SPACEX AND TESLA COULD COME TO AGREEMENT BEFORE YR END: WSJ
+Why it matters: Massive potential merger between SpaceX and Tesla would drastically reshape automotive, aerospace, and equity valuations.
+Watch: TSLA, SpaceX, auto and aerospace sectors
+https://x.com/zerohedge/status/2127188807254761886
 
-## Unusual Whales (2,568 likes)
-America’s biggest banks have nearly $1 trillion riding on the AI boom, the Fed warns.
+## Bill Ackman (8,134 likes)
+Index funds continually remove float from the stock market which means the marginal buyer/seller has greater impact. 
 
-The largest US banks have close to $1 trillion in exposure to tech firms, data center developers, related financing vehicles and utilities, according to the Fed’s latest Financial Stability Report.
+The marginal buyer/seller is a short-term, highly leveraged, quantitative hedge fund which employs 10-12 times or more leverage, and retail, which stopped buying recently, but returned on Friday. 
 
-Some are already trying to offload it. JPMorgan and MUFG have spent more than six months trying to sell $38 billion in construction debt for Oracle-leased data cent
-Why it matters: US banks face nearly $1T in AI/datacenter exposure, with major lenders actively trying to offload billions in loans.
-Watch: US Mega-cap Banks (JPM, MUFG), Financials ETF (XLF), Data Center REITs
-https://x.com/unusual_whales/status/2126738140790714723
+Technical factors will continue to drive the day, but fundamentals matter and they look pretty good. 
 
-## Zero Hedge (358 likes)
-FDIC Shutters $6BN Indiana Lender In Biggest Bank Failure In Two Years https://t.co/0knGldoPbj
-Why it matters: FDIC shutters a $6 billion Indiana bank, marking the largest US bank failure in two years.
-Watch: Regional Banking ETF (KRE), Mid-cap and regional bank equities
-https://x.com/zerohedge/status/2126773232141308018
+Earnings have been strong and 
+Why it matters: Index fund structural removal of float leaves marginal price discovery heavily reliant on high leverage and quant funds.
+Watch: Broader equities, market volatility, liquidity
+https://x.com/BillAckman/status/2127218090769563933
 
-## Zero Hedge (423 likes)
-TL/DR: 2027 shaping up as critical for Jensen-Elon relationship, and the AI compute math. 
+## Zero Hedge (348 likes)
+Out Of Dollars: Turkey's Net Reserves Turn Negative, Forcing A 300bp Stealth Hike As Ankara Reaches For The Gold (Again) https://t.co/TJzUK63CpY
+Why it matters: Turkey net reserves turning negative and forcing stealth rate hikes highlights emerging market currency and debt stress.
+Watch: Turkish Lira, EM debt, gold
+https://x.com/zerohedge/status/2127251383053177233
 
-According to Nomura, SpaceX has quietly become Nvidia's largest customer since 2H26, and Vera Rubin is now an Elon story. Rubin's ramp slipped (HBM4 issues, heat spreader redesigns, PCB and capacitor hiccups), so Nomura cut its 2026 Rubin forecast 19% to 1.63MM chips. It then raised 2027 NVL72 racks to 75K from 66K, mostly on SpaceX. Musk is targeting 13GW
-Why it matters: Nomura cuts Nvidia's 2026 Rubin chip delivery forecast by 19% due to HBM4 and design hurdles.
-Watch: Nvidia (NVDA), Semiconductor stocks (SMH), HBM suppliers
-https://x.com/zerohedge/status/2126858753760756105
+## Zero Hedge (134 likes)
+Iranian Rial Plunges Past 3 Million Per US Dollar For The First Time https://t.co/gbce3AOR3h
+Why it matters: Iranian Rial plunging past 3 million per US dollar underscores severe geopolitical currency collapse.
+Watch: Middle East currencies, regional risk
+https://x.com/zerohedge/status/2127266483902296434
 
-## Zero Hedge (140 likes)
-S&P De-Rated 25%, Earnings Up 30%, And Still No Bottom: Goldman Says Traders Are Now Hunting For The Warsh Put https://t.co/VFKa1ZjRvu
-Why it matters: Goldman notes S&P 500 de-rating despite strong earnings growth as macro traders hunt for monetary policy puts.
-Watch: S&P 500 (SPY), US Treasury yields, Fed interest rate expectations
-https://x.com/zerohedge/status/2126823563202035760
+## Zero Hedge (412 likes)
+WON PARES LOSSES AFTER KOREA AGREES TO EXPAND STOCK RESCUE FUND
+Why it matters: Korean Won pares losses after authorities expand stock rescue funds, showing direct intervention in equity and FX.
+Watch: KRW, South Korean equities
+https://x.com/zerohedge/status/2127224665718350188
 
-## Zero Hedge (163 likes)
-US Uranium Output Craters 78% Just As Washington And Korea Come Shopping https://t.co/YNS1RXN1ZF
-Why it matters: US domestic uranium production plummets 78% amid surging government and international utility demand.
-Watch: Uranium equities (CCJ, URNM, NXE), Nuclear energy sector
-https://x.com/zerohedge/status/2126881445889163538
+## Zero Hedge (309 likes)
+52 Gigawatts In One Year? Goldman Doubles Down On Data Center Buildout Just As Everyone Else Stops Believing In It https://t.co/UCdRAAmaja
+Why it matters: Goldman doubling down on massive data center buildout projections touches core AI infrastructure spending thesis.
+Watch: Utilities, data centers, hardware, power generation
+https://x.com/zerohedge/status/2127207344647880910
 
-## Unusual Whales (158 likes)
-Look at this.
+## Unusual Whales (28,521 likes)
+BREAKING: Elon Musk says he's heard from "a few people" that an AI lab may have cracked 2048-bit RSA, the encryption behind online banking and email.
+Why it matters: Reports of an AI lab potentially cracking 2048-bit RSA encryption poses a systemic tail risk to global digital banking and security.
+Watch: Cybersecurity stocks, crypto, banking
+https://x.com/unusual_whales/status/2127148595132666065
 
-Druckenmiller is buying huge positions in new stocks.
-
-For example, SpaceX, $SPCX, and Unity, $U.
-
-Take a listen why this is unusual. https://t.co/xWnrMPiwj0
-Why it matters: Billionaire investor Stanley Druckenmiller takes new major positions in SpaceX and Unity.
-Watch: Unity Software (U), private market tech valuations
-https://x.com/unusual_whales/status/2126707941676060857
-
-## Unusual Whales (1,578 likes)
-US software developer employment for ages 22 to 25 is down about 20% since ChatGPT launched in November 2022, per Stanford.
-Why it matters: Stanford data indicates a 20% decline in junior software developer employment following ChatGPT's release.
-Watch: IT services, enterprise software, AI labor disruption metrics
-https://x.com/unusual_whales/status/2126768339506905332
+## Zero Hedge (97 likes)
+Peak Yields Has A Price: Mizuho Sees S&P Fair Value As Low As 6,500 If Fed Wins And AI Capex Stalls https://t.co/dlKYrA6zDW
+Why it matters: Mizuho highlights S&P 500 downside risks to 6,500 if Fed policy success coincides with stalling AI capital expenditures.
+Watch: S&P 500, tech sector, interest rates
+https://x.com/zerohedge/status/2127221187612692531

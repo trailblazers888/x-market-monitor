@@ -1,0 +1,81 @@
+{
+  "generated_at_utc": "2026-11-30T08:48:38+00:00",
+  "window_hours": 30,
+  "accounts": [
+    "Elon Musk",
+    "Bill Ackman",
+    "Unusual Whales",
+    "Zero Hedge",
+    "Ray Dalio",
+    "Michael Burry"
+  ],
+  "ai_filtered": true,
+  "summary": "Markets absorb major corporate combination reports, structural liquidity shifts driven by passive index flows, and central bank/sovereign reserve pressures.",
+  "notes": [],
+  "picks": [
+    {
+      "name": "Zero Hedge",
+      "text": "*SPACEX AND TESLA CLOSE IN ON MERGER: WSJ\n\n*SPACEX, TESLA WORKING OUT THE EXCHANGE RATIO: WSJ\n\n*SPACEX AND TESLA COULD COME TO AGREEMENT BEFORE YR END: WSJ",
+      "likes": 6209,
+      "url": "https://x.com/zerohedge/status/2127188807254761886",
+      "why": "Massive potential merger between SpaceX and Tesla would drastically reshape automotive, aerospace, and equity valuations.",
+      "watch": "TSLA, SpaceX, auto and aerospace sectors"
+    },
+    {
+      "name": "Bill Ackman",
+      "text": "Index funds continually remove float from the stock market which means the marginal buyer/seller has greater impact. \n\nThe marginal buyer/seller is a short-term, highly leveraged, quantitative hedge fund which employs 10-12 times or more leverage, and retail, which stopped buying recently, but returned on Friday. \n\nTechnical factors will continue to drive the day, but fundamentals matter and they look pretty good. \n\nEarnings have been strong and ",
+      "likes": 8134,
+      "url": "https://x.com/BillAckman/status/2127218090769563933",
+      "why": "Index fund structural removal of float leaves marginal price discovery heavily reliant on high leverage and quant funds.",
+      "watch": "Broader equities, market volatility, liquidity"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Out Of Dollars: Turkey's Net Reserves Turn Negative, Forcing A 300bp Stealth Hike As Ankara Reaches For The Gold (Again) https://t.co/TJzUK63CpY",
+      "likes": 348,
+      "url": "https://x.com/zerohedge/status/2127251383053177233",
+      "why": "Turkey net reserves turning negative and forcing stealth rate hikes highlights emerging market currency and debt stress.",
+      "watch": "Turkish Lira, EM debt, gold"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Iranian Rial Plunges Past 3 Million Per US Dollar For The First Time https://t.co/gbce3AOR3h",
+      "likes": 134,
+      "url": "https://x.com/zerohedge/status/2127266483902296434",
+      "why": "Iranian Rial plunging past 3 million per US dollar underscores severe geopolitical currency collapse.",
+      "watch": "Middle East currencies, regional risk"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "WON PARES LOSSES AFTER KOREA AGREES TO EXPAND STOCK RESCUE FUND",
+      "likes": 412,
+      "url": "https://x.com/zerohedge/status/2127224665718350188",
+      "why": "Korean Won pares losses after authorities expand stock rescue funds, showing direct intervention in equity and FX.",
+      "watch": "KRW, South Korean equities"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "52 Gigawatts In One Year? Goldman Doubles Down On Data Center Buildout Just As Everyone Else Stops Believing In It https://t.co/UCdRAAmaja",
+      "likes": 309,
+      "url": "https://x.com/zerohedge/status/2127207344647880910",
+      "why": "Goldman doubling down on massive data center buildout projections touches core AI infrastructure spending thesis.",
+      "watch": "Utilities, data centers, hardware, power generation"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: Elon Musk says he's heard from \"a few people\" that an AI lab may have cracked 2048-bit RSA, the encryption behind online banking and email.",
+      "likes": 28521,
+      "url": "https://x.com/unusual_whales/status/2127148595132666065",
+      "why": "Reports of an AI lab potentially cracking 2048-bit RSA encryption poses a systemic tail risk to global digital banking and security.",
+      "watch": "Cybersecurity stocks, crypto, banking"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Peak Yields Has A Price: Mizuho Sees S&P Fair Value As Low As 6,500 If Fed Wins And AI Capex Stalls https://t.co/dlKYrA6zDW",
+      "likes": 97,
+      "url": "https://x.com/zerohedge/status/2127221187612692531",
+      "why": "Mizuho highlights S&P 500 downside risks to 6,500 if Fed policy success coincides with stalling AI capital expenditures.",
+      "watch": "S&P 500, tech sector, interest rates"
+    }
+  ]
+}

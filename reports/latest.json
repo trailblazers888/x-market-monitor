@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T07:48:33+00:00",
+  "generated_at_utc": "2026-11-30T08:48:38+00:00",
   "window_hours": 30,
   "accounts": [
     "Elon Musk",
@@ -10,72 +10,72 @@
     "Michael Burry"
   ],
   "ai_filtered": true,
-  "summary": "Federal Reserve stability warnings highlight massive off-balance-sheet credit exposure to the AI boom across major tech firms and banks, while regional banking risks re-emerge with a $6 billion lender failure. Semiconductor outlooks face near-term adjustments as Nomura trims Nvidia chip forecasts amid component delays.",
+  "summary": "Markets absorb major corporate combination reports, structural liquidity shifts driven by passive index flows, and central bank/sovereign reserve pressures.",
   "notes": [],
   "picks": [
     {
-      "name": "Unusual Whales",
-      "text": "Big Tech’s AI commitments are far bigger than their balance sheets show, the Fed warns.\n\nAmazon, Alphabet, Broadcom, Meta, Microsoft, Nvidia and Oracle have more than $1 trillion in leases that haven’t started yet, plus more than $2 trillion in guarantees and other commitments, according to the Fed’s latest Financial Stability Report.\n\nThat’s on top of the debt already on their books.",
-      "likes": 1580,
-      "url": "https://x.com/unusual_whales/status/2126753240159244660",
-      "why": "Fed Financial Stability Report warns Big Tech holds over $1T in unstarted leases and $2T in commitments for AI infrastructure.",
-      "watch": "Big Tech (AMZN, GOOGL, MSFT, NVDA, ORCL), corporate debt markets"
+      "name": "Zero Hedge",
+      "text": "*SPACEX AND TESLA CLOSE IN ON MERGER: WSJ\n\n*SPACEX, TESLA WORKING OUT THE EXCHANGE RATIO: WSJ\n\n*SPACEX AND TESLA COULD COME TO AGREEMENT BEFORE YR END: WSJ",
+      "likes": 6209,
+      "url": "https://x.com/zerohedge/status/2127188807254761886",
+      "why": "Massive potential merger between SpaceX and Tesla would drastically reshape automotive, aerospace, and equity valuations.",
+      "watch": "TSLA, SpaceX, auto and aerospace sectors"
     },
     {
-      "name": "Unusual Whales",
-      "text": "America’s biggest banks have nearly $1 trillion riding on the AI boom, the Fed warns.\n\nThe largest US banks have close to $1 trillion in exposure to tech firms, data center developers, related financing vehicles and utilities, according to the Fed’s latest Financial Stability Report.\n\nSome are already trying to offload it. JPMorgan and MUFG have spent more than six months trying to sell $38 billion in construction debt for Oracle-leased data cent",
-      "likes": 2568,
-      "url": "https://x.com/unusual_whales/status/2126738140790714723",
-      "why": "US banks face nearly $1T in AI/datacenter exposure, with major lenders actively trying to offload billions in loans.",
-      "watch": "US Mega-cap Banks (JPM, MUFG), Financials ETF (XLF), Data Center REITs"
+      "name": "Bill Ackman",
+      "text": "Index funds continually remove float from the stock market which means the marginal buyer/seller has greater impact. \n\nThe marginal buyer/seller is a short-term, highly leveraged, quantitative hedge fund which employs 10-12 times or more leverage, and retail, which stopped buying recently, but returned on Friday. \n\nTechnical factors will continue to drive the day, but fundamentals matter and they look pretty good. \n\nEarnings have been strong and ",
+      "likes": 8134,
+      "url": "https://x.com/BillAckman/status/2127218090769563933",
+      "why": "Index fund structural removal of float leaves marginal price discovery heavily reliant on high leverage and quant funds.",
+      "watch": "Broader equities, market volatility, liquidity"
     },
     {
       "name": "Zero Hedge",
-      "text": "FDIC Shutters $6BN Indiana Lender In Biggest Bank Failure In Two Years https://t.co/0knGldoPbj",
-      "likes": 358,
-      "url": "https://x.com/zerohedge/status/2126773232141308018",
-      "why": "FDIC shutters a $6 billion Indiana bank, marking the largest US bank failure in two years.",
-      "watch": "Regional Banking ETF (KRE), Mid-cap and regional bank equities"
+      "text": "Out Of Dollars: Turkey's Net Reserves Turn Negative, Forcing A 300bp Stealth Hike As Ankara Reaches For The Gold (Again) https://t.co/TJzUK63CpY",
+      "likes": 348,
+      "url": "https://x.com/zerohedge/status/2127251383053177233",
+      "why": "Turkey net reserves turning negative and forcing stealth rate hikes highlights emerging market currency and debt stress.",
+      "watch": "Turkish Lira, EM debt, gold"
     },
     {
       "name": "Zero Hedge",
-      "text": "TL/DR: 2027 shaping up as critical for Jensen-Elon relationship, and the AI compute math. \n\nAccording to Nomura, SpaceX has quietly become Nvidia's largest customer since 2H26, and Vera Rubin is now an Elon story. Rubin's ramp slipped (HBM4 issues, heat spreader redesigns, PCB and capacitor hiccups), so Nomura cut its 2026 Rubin forecast 19% to 1.63MM chips. It then raised 2027 NVL72 racks to 75K from 66K, mostly on SpaceX. Musk is targeting 13GW",
-      "likes": 423,
-      "url": "https://x.com/zerohedge/status/2126858753760756105",
-      "why": "Nomura cuts Nvidia's 2026 Rubin chip delivery forecast by 19% due to HBM4 and design hurdles.",
-      "watch": "Nvidia (NVDA), Semiconductor stocks (SMH), HBM suppliers"
+      "text": "Iranian Rial Plunges Past 3 Million Per US Dollar For The First Time https://t.co/gbce3AOR3h",
+      "likes": 134,
+      "url": "https://x.com/zerohedge/status/2127266483902296434",
+      "why": "Iranian Rial plunging past 3 million per US dollar underscores severe geopolitical currency collapse.",
+      "watch": "Middle East currencies, regional risk"
     },
     {
       "name": "Zero Hedge",
-      "text": "S&P De-Rated 25%, Earnings Up 30%, And Still No Bottom: Goldman Says Traders Are Now Hunting For The Warsh Put https://t.co/VFKa1ZjRvu",
-      "likes": 140,
-      "url": "https://x.com/zerohedge/status/2126823563202035760",
-      "why": "Goldman notes S&P 500 de-rating despite strong earnings growth as macro traders hunt for monetary policy puts.",
-      "watch": "S&P 500 (SPY), US Treasury yields, Fed interest rate expectations"
+      "text": "WON PARES LOSSES AFTER KOREA AGREES TO EXPAND STOCK RESCUE FUND",
+      "likes": 412,
+      "url": "https://x.com/zerohedge/status/2127224665718350188",
+      "why": "Korean Won pares losses after authorities expand stock rescue funds, showing direct intervention in equity and FX.",
+      "watch": "KRW, South Korean equities"
     },
     {
       "name": "Zero Hedge",
-      "text": "US Uranium Output Craters 78% Just As Washington And Korea Come Shopping https://t.co/YNS1RXN1ZF",
-      "likes": 163,
-      "url": "https://x.com/zerohedge/status/2126881445889163538",
-      "why": "US domestic uranium production plummets 78% amid surging government and international utility demand.",
-      "watch": "Uranium equities (CCJ, URNM, NXE), Nuclear energy sector"
+      "text": "52 Gigawatts In One Year? Goldman Doubles Down On Data Center Buildout Just As Everyone Else Stops Believing In It https://t.co/UCdRAAmaja",
+      "likes": 309,
+      "url": "https://x.com/zerohedge/status/2127207344647880910",
+      "why": "Goldman doubling down on massive data center buildout projections touches core AI infrastructure spending thesis.",
+      "watch": "Utilities, data centers, hardware, power generation"
     },
     {
       "name": "Unusual Whales",
-      "text": "Look at this.\n\nDruckenmiller is buying huge positions in new stocks.\n\nFor example, SpaceX, $SPCX, and Unity, $U.\n\nTake a listen why this is unusual. https://t.co/xWnrMPiwj0",
-      "likes": 158,
-      "url": "https://x.com/unusual_whales/status/2126707941676060857",
-      "why": "Billionaire investor Stanley Druckenmiller takes new major positions in SpaceX and Unity.",
-      "watch": "Unity Software (U), private market tech valuations"
+      "text": "BREAKING: Elon Musk says he's heard from \"a few people\" that an AI lab may have cracked 2048-bit RSA, the encryption behind online banking and email.",
+      "likes": 28521,
+      "url": "https://x.com/unusual_whales/status/2127148595132666065",
+      "why": "Reports of an AI lab potentially cracking 2048-bit RSA encryption poses a systemic tail risk to global digital banking and security.",
+      "watch": "Cybersecurity stocks, crypto, banking"
     },
     {
-      "name": "Unusual Whales",
-      "text": "US software developer employment for ages 22 to 25 is down about 20% since ChatGPT launched in November 2022, per Stanford.",
-      "likes": 1578,
-      "url": "https://x.com/unusual_whales/status/2126768339506905332",
-      "why": "Stanford data indicates a 20% decline in junior software developer employment following ChatGPT's release.",
-      "watch": "IT services, enterprise software, AI labor disruption metrics"
+      "name": "Zero Hedge",
+      "text": "Peak Yields Has A Price: Mizuho Sees S&P Fair Value As Low As 6,500 If Fed Wins And AI Capex Stalls https://t.co/dlKYrA6zDW",
+      "likes": 97,
+      "url": "https://x.com/zerohedge/status/2127221187612692531",
+      "why": "Mizuho highlights S&P 500 downside risks to 6,500 if Fed policy success coincides with stalling AI capital expenditures.",
+      "watch": "S&P 500, tech sector, interest rates"
     }
   ]
 }
