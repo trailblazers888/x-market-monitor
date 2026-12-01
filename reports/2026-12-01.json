@@ -1,0 +1,81 @@
+{
+  "generated_at_utc": "2026-12-01T16:23:39+00:00",
+  "window_hours": 30,
+  "accounts": [
+    "Elon Musk",
+    "Bill Ackman",
+    "Unusual Whales",
+    "Zero Hedge",
+    "Ray Dalio",
+    "Michael Burry"
+  ],
+  "ai_filtered": true,
+  "summary": "Markets react to stronger-than-expected JOLTS job openings and rising Treasury yields, alongside geopolitical supply shocks driving oil higher and ongoing regulatory scrutiny on AI leaders like Nvidia.",
+  "notes": [],
+  "picks": [
+    {
+      "name": "Zero Hedge",
+      "text": "JOLTS highlights:\n\n- Highest job openings since May 2024 (7.74MM)\n- Beat median est. by more than 300K for 2nd month\n- Higher than the highest estimate.\n- There are now 671K more job openings than unemployed workers: biggest delta since May 2024 (1.1x openings for every unemployed).\n- Hires and quits dropped\n- Hires less Separations for October (163K) was right on top of the payrolls change (165K), as it should be.",
+      "likes": 71,
+      "url": "https://x.com/zerohedge/status/2127792983550415097",
+      "why": "JOLTS job openings beat expectations significantly, pushing Treasury yields higher as labor market strength persists.",
+      "watch": "US Treasuries, Interest Rates, USD"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Oil Surges After IRGC Claims Three New Tanker Blasts, Alongside Houthi Barrages On KSA https://t.co/NziE4XEjmZ",
+      "likes": 16,
+      "url": "https://x.com/zerohedge/status/2127799999865970963",
+      "why": "Reported tanker blasts and Houthi activity drive immediate supply disruption fears and push oil prices higher.",
+      "watch": "Crude Oil, Energy Sector, Commodities"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "*US 3- THROUGH 10-YEAR YIELDS RISE 10 BASIS POINTS ON DAY",
+      "likes": 38,
+      "url": "https://x.com/zerohedge/status/2127797193625194506",
+      "why": "Sharp rise in 3- to 10-year Treasury yields reflects repricing of rate expectations following strong economic data.",
+      "watch": "Fixed Income, US Treasuries"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "*NVIDIA HAS NOT SOLD RESTRICTED CHIPS TO CHINA\n\n*HUANG: I DID NOT BELIEVE SHE A CHINESE INTELLIGENCE ASSET\n\n*NVIDIA HAS COMPLIED WITH ALL EXPORT CONTROLS: CEO SAYS\n\n*JENSEN HUANG: US WINNING AI COMPETITION VITAL FOR NATL SECURITY",
+      "likes": 533,
+      "url": "https://x.com/zerohedge/status/2127762106757902595",
+      "why": "Jensen Huang's testimony addressing export controls and China ties impacts sentiment on semiconductor leadership.",
+      "watch": "NVDA, Semiconductors, Tech Sector"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Amazon's AI Debt Binge Goes Equity-Linked: Cash-Burning Hyperscaler Taps $13 Billion Convert Five Months After Its \"Last\" Debt Deal Of The Year https://t.co/ng6tnsv8Hg",
+      "likes": 65,
+      "url": "https://x.com/zerohedge/status/2127786158247518397",
+      "why": "Amazon's large convertible debt deal highlights high capital expenditure and debt-funded AI infrastructure expansion among hyperscalers.",
+      "watch": "AMZN, Corporate Debt, Tech Sector"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: Anthropic has said it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers, per the Guardian. \n\nThe new Anthropic algorithm affects the ML-KEM and ML-DSA standards of encryption that have been promoted by the US’s National Institute of Standards and Technology and are now widely used.\n\nML-KEM and ML-SA were intended to keep information secure in a world in which quantum compu",
+      "likes": 1169,
+      "url": "https://x.com/unusual_whales/status/2127548350815994271",
+      "why": "Anthropic claims a breakthrough against post-quantum encryption standards, posing potential cybersecurity and tech infrastructure risks.",
+      "watch": "Cybersecurity, Tech Sector"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Home sales in the West have hit their slowest pace on record.\n\nExisting home sales in the region fell to the lowest level in data going back to 1999, per the National Association of Realtors. Sales fell 14.5% from a year earlier, the steepest drop of any US region. By comparison, the Northeast fell about 4%.\n\nHigh prices and mortgage rates above 7% have made the West, home to the country’s most expensive markets like California, especially hard f",
+      "likes": 282,
+      "url": "https://x.com/unusual_whales/status/2127773966345408782",
+      "why": "Existing home sales in the West hit record lows amid high mortgage rates and stretched affordability.",
+      "watch": "Real Estate, Housing Sector, Mortgage Rates"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "*FRENCH BONDS EXTEND DROP; 10-YEAR YIELD RISES 10BPS TO 4.72%",
+      "likes": 238,
+      "url": "https://x.com/zerohedge/status/2127758533781557457",
+      "why": "French bond selloff and surging yields highlight ongoing European sovereign debt and fiscal concerns.",
+      "watch": "European Equities, French OATs, EUR"
+    }
+  ]
+}

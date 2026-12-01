@@ -1,62 +1,73 @@
-# X Market Monitor - 2026-11-30 (UTC)
+# X Market Monitor - 2026-12-01 (UTC)
 
-Themes: Markets absorb major corporate combination reports, structural liquidity shifts driven by passive index flows, and central bank/sovereign reserve pressures.
+Themes: Markets react to stronger-than-expected JOLTS job openings and rising Treasury yields, alongside geopolitical supply shocks driving oil higher and ongoing regulatory scrutiny on AI leaders like Nvidia.
 
 
-## Zero Hedge (6,209 likes)
-*SPACEX AND TESLA CLOSE IN ON MERGER: WSJ
+## Zero Hedge (71 likes)
+JOLTS highlights:
 
-*SPACEX, TESLA WORKING OUT THE EXCHANGE RATIO: WSJ
+- Highest job openings since May 2024 (7.74MM)
+- Beat median est. by more than 300K for 2nd month
+- Higher than the highest estimate.
+- There are now 671K more job openings than unemployed workers: biggest delta since May 2024 (1.1x openings for every unemployed).
+- Hires and quits dropped
+- Hires less Separations for October (163K) was right on top of the payrolls change (165K), as it should be.
+Why it matters: JOLTS job openings beat expectations significantly, pushing Treasury yields higher as labor market strength persists.
+Watch: US Treasuries, Interest Rates, USD
+https://x.com/zerohedge/status/2127792983550415097
 
-*SPACEX AND TESLA COULD COME TO AGREEMENT BEFORE YR END: WSJ
-Why it matters: Massive potential merger between SpaceX and Tesla would drastically reshape automotive, aerospace, and equity valuations.
-Watch: TSLA, SpaceX, auto and aerospace sectors
-https://x.com/zerohedge/status/2127188807254761886
+## Zero Hedge (16 likes)
+Oil Surges After IRGC Claims Three New Tanker Blasts, Alongside Houthi Barrages On KSA https://t.co/NziE4XEjmZ
+Why it matters: Reported tanker blasts and Houthi activity drive immediate supply disruption fears and push oil prices higher.
+Watch: Crude Oil, Energy Sector, Commodities
+https://x.com/zerohedge/status/2127799999865970963
 
-## Bill Ackman (8,134 likes)
-Index funds continually remove float from the stock market which means the marginal buyer/seller has greater impact. 
+## Zero Hedge (38 likes)
+*US 3- THROUGH 10-YEAR YIELDS RISE 10 BASIS POINTS ON DAY
+Why it matters: Sharp rise in 3- to 10-year Treasury yields reflects repricing of rate expectations following strong economic data.
+Watch: Fixed Income, US Treasuries
+https://x.com/zerohedge/status/2127797193625194506
 
-The marginal buyer/seller is a short-term, highly leveraged, quantitative hedge fund which employs 10-12 times or more leverage, and retail, which stopped buying recently, but returned on Friday. 
+## Zero Hedge (533 likes)
+*NVIDIA HAS NOT SOLD RESTRICTED CHIPS TO CHINA
 
-Technical factors will continue to drive the day, but fundamentals matter and they look pretty good. 
+*HUANG: I DID NOT BELIEVE SHE A CHINESE INTELLIGENCE ASSET
 
-Earnings have been strong and 
-Why it matters: Index fund structural removal of float leaves marginal price discovery heavily reliant on high leverage and quant funds.
-Watch: Broader equities, market volatility, liquidity
-https://x.com/BillAckman/status/2127218090769563933
+*NVIDIA HAS COMPLIED WITH ALL EXPORT CONTROLS: CEO SAYS
 
-## Zero Hedge (348 likes)
-Out Of Dollars: Turkey's Net Reserves Turn Negative, Forcing A 300bp Stealth Hike As Ankara Reaches For The Gold (Again) https://t.co/TJzUK63CpY
-Why it matters: Turkey net reserves turning negative and forcing stealth rate hikes highlights emerging market currency and debt stress.
-Watch: Turkish Lira, EM debt, gold
-https://x.com/zerohedge/status/2127251383053177233
+*JENSEN HUANG: US WINNING AI COMPETITION VITAL FOR NATL SECURITY
+Why it matters: Jensen Huang's testimony addressing export controls and China ties impacts sentiment on semiconductor leadership.
+Watch: NVDA, Semiconductors, Tech Sector
+https://x.com/zerohedge/status/2127762106757902595
 
-## Zero Hedge (134 likes)
-Iranian Rial Plunges Past 3 Million Per US Dollar For The First Time https://t.co/gbce3AOR3h
-Why it matters: Iranian Rial plunging past 3 million per US dollar underscores severe geopolitical currency collapse.
-Watch: Middle East currencies, regional risk
-https://x.com/zerohedge/status/2127266483902296434
+## Zero Hedge (65 likes)
+Amazon's AI Debt Binge Goes Equity-Linked: Cash-Burning Hyperscaler Taps $13 Billion Convert Five Months After Its "Last" Debt Deal Of The Year https://t.co/ng6tnsv8Hg
+Why it matters: Amazon's large convertible debt deal highlights high capital expenditure and debt-funded AI infrastructure expansion among hyperscalers.
+Watch: AMZN, Corporate Debt, Tech Sector
+https://x.com/zerohedge/status/2127786158247518397
 
-## Zero Hedge (412 likes)
-WON PARES LOSSES AFTER KOREA AGREES TO EXPAND STOCK RESCUE FUND
-Why it matters: Korean Won pares losses after authorities expand stock rescue funds, showing direct intervention in equity and FX.
-Watch: KRW, South Korean equities
-https://x.com/zerohedge/status/2127224665718350188
+## Unusual Whales (1,169 likes)
+BREAKING: Anthropic has said it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers, per the Guardian. 
 
-## Zero Hedge (309 likes)
-52 Gigawatts In One Year? Goldman Doubles Down On Data Center Buildout Just As Everyone Else Stops Believing In It https://t.co/UCdRAAmaja
-Why it matters: Goldman doubling down on massive data center buildout projections touches core AI infrastructure spending thesis.
-Watch: Utilities, data centers, hardware, power generation
-https://x.com/zerohedge/status/2127207344647880910
+The new Anthropic algorithm affects the ML-KEM and ML-DSA standards of encryption that have been promoted by the US’s National Institute of Standards and Technology and are now widely used.
 
-## Unusual Whales (28,521 likes)
-BREAKING: Elon Musk says he's heard from "a few people" that an AI lab may have cracked 2048-bit RSA, the encryption behind online banking and email.
-Why it matters: Reports of an AI lab potentially cracking 2048-bit RSA encryption poses a systemic tail risk to global digital banking and security.
-Watch: Cybersecurity stocks, crypto, banking
-https://x.com/unusual_whales/status/2127148595132666065
+ML-KEM and ML-SA were intended to keep information secure in a world in which quantum compu
+Why it matters: Anthropic claims a breakthrough against post-quantum encryption standards, posing potential cybersecurity and tech infrastructure risks.
+Watch: Cybersecurity, Tech Sector
+https://x.com/unusual_whales/status/2127548350815994271
 
-## Zero Hedge (97 likes)
-Peak Yields Has A Price: Mizuho Sees S&P Fair Value As Low As 6,500 If Fed Wins And AI Capex Stalls https://t.co/dlKYrA6zDW
-Why it matters: Mizuho highlights S&P 500 downside risks to 6,500 if Fed policy success coincides with stalling AI capital expenditures.
-Watch: S&P 500, tech sector, interest rates
-https://x.com/zerohedge/status/2127221187612692531
+## Unusual Whales (282 likes)
+Home sales in the West have hit their slowest pace on record.
+
+Existing home sales in the region fell to the lowest level in data going back to 1999, per the National Association of Realtors. Sales fell 14.5% from a year earlier, the steepest drop of any US region. By comparison, the Northeast fell about 4%.
+
+High prices and mortgage rates above 7% have made the West, home to the country’s most expensive markets like California, especially hard f
+Why it matters: Existing home sales in the West hit record lows amid high mortgage rates and stretched affordability.
+Watch: Real Estate, Housing Sector, Mortgage Rates
+https://x.com/unusual_whales/status/2127773966345408782
+
+## Zero Hedge (238 likes)
+*FRENCH BONDS EXTEND DROP; 10-YEAR YIELD RISES 10BPS TO 4.72%
+Why it matters: French bond selloff and surging yields highlight ongoing European sovereign debt and fiscal concerns.
+Watch: European Equities, French OATs, EUR
+https://x.com/zerohedge/status/2127758533781557457
