@@ -1,73 +1,65 @@
-# X Market Monitor - 2026-12-01 (UTC)
+# X Market Monitor - 2026-12-02 (UTC)
 
-Themes: Markets react to stronger-than-expected JOLTS job openings and rising Treasury yields, alongside geopolitical supply shocks driving oil higher and ongoing regulatory scrutiny on AI leaders like Nvidia.
+Themes: Markets navigate tech policy scrutiny, regulatory probes, and shifting liquidity conditions as Treasury debt buybacks hit record levels and major tech earnings roll in.
 
 
-## Zero Hedge (71 likes)
-JOLTS highlights:
+## Zero Hedge (96 likes)
+Scramble For Liquidity: Dealers Flood Treasury With Record $76BN In Buyback Offers As Funding Squeeze Spreads https://t.co/5e3hsgkncB
+Why it matters: Record Treasury buyback offers signal intense funding squeeze and liquidity adjustments in bond markets.
+Watch: US Treasuries, Rates, Bonds
+https://x.com/zerohedge/status/2128221023044575517
 
-- Highest job openings since May 2024 (7.74MM)
-- Beat median est. by more than 300K for 2nd month
-- Higher than the highest estimate.
-- There are now 671K more job openings than unemployed workers: biggest delta since May 2024 (1.1x openings for every unemployed).
-- Hires and quits dropped
-- Hires less Separations for October (163K) was right on top of the payrolls change (165K), as it should be.
-Why it matters: JOLTS job openings beat expectations significantly, pushing Treasury yields higher as labor market strength persists.
-Watch: US Treasuries, Interest Rates, USD
-https://x.com/zerohedge/status/2127792983550415097
+## Unusual Whales (1,122 likes)
+BREAKING: Senator Warren and Wyden are questioning whether Nvidia changed its accounting to hide suspect chip sales.
 
-## Zero Hedge (16 likes)
-Oil Surges After IRGC Claims Three New Tanker Blasts, Alongside Houthi Barrages On KSA https://t.co/NziE4XEjmZ
-Why it matters: Reported tanker blasts and Houthi activity drive immediate supply disruption fears and push oil prices higher.
-Watch: Crude Oil, Energy Sector, Commodities
-https://x.com/zerohedge/status/2127799999865970963
-
-## Zero Hedge (38 likes)
-*US 3- THROUGH 10-YEAR YIELDS RISE 10 BASIS POINTS ON DAY
-Why it matters: Sharp rise in 3- to 10-year Treasury yields reflects repricing of rate expectations following strong economic data.
-Watch: Fixed Income, US Treasuries
-https://x.com/zerohedge/status/2127797193625194506
-
-## Zero Hedge (533 likes)
-*NVIDIA HAS NOT SOLD RESTRICTED CHIPS TO CHINA
-
-*HUANG: I DID NOT BELIEVE SHE A CHINESE INTELLIGENCE ASSET
-
-*NVIDIA HAS COMPLIED WITH ALL EXPORT CONTROLS: CEO SAYS
-
-*JENSEN HUANG: US WINNING AI COMPETITION VITAL FOR NATL SECURITY
-Why it matters: Jensen Huang's testimony addressing export controls and China ties impacts sentiment on semiconductor leadership.
+Last year, Nvidia began reporting revenue by customer HQ, not billing address, erasing Singapore from its breakdown. The SEC is probing its accounting.
+Why it matters: SEC probe and congressional scrutiny regarding Nvidia's accounting and chip sales pose regulatory risks.
 Watch: NVDA, Semiconductors, Tech Sector
-https://x.com/zerohedge/status/2127762106757902595
+https://x.com/unusual_whales/status/2128209628328792475
 
-## Zero Hedge (65 likes)
-Amazon's AI Debt Binge Goes Equity-Linked: Cash-Burning Hyperscaler Taps $13 Billion Convert Five Months After Its "Last" Debt Deal Of The Year https://t.co/ng6tnsv8Hg
-Why it matters: Amazon's large convertible debt deal highlights high capital expenditure and debt-funded AI infrastructure expansion among hyperscalers.
-Watch: AMZN, Corporate Debt, Tech Sector
-https://x.com/zerohedge/status/2127786158247518397
+## Unusual Whales (134 likes)
+Salesforce, $CRM, earnings:
 
-## Unusual Whales (1,169 likes)
-BREAKING: Anthropic has said it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers, per the Guardian. 
+- EPS: 4.14, est: 3.45
+- Revenue: $11.63 billion, est: $11.46 billion
+Why it matters: Salesforce beats earnings and revenue estimates, driving software sector sentiment.
+Watch: CRM, Software, Cloud
+https://x.com/unusual_whales/status/2128233205820219429
 
-The new Anthropic algorithm affects the ML-KEM and ML-DSA standards of encryption that have been promoted by the US’s National Institute of Standards and Technology and are now widely used.
+## Unusual Whales (877 likes)
+JUST IN: Tesla, $TSLA, is reportedly in talks with Intel to make its custom AI chips at Intel's foundry, per The Information.
 
-ML-KEM and ML-SA were intended to keep information secure in a world in which quantum compu
-Why it matters: Anthropic claims a breakthrough against post-quantum encryption standards, posing potential cybersecurity and tech infrastructure risks.
-Watch: Cybersecurity, Tech Sector
-https://x.com/unusual_whales/status/2127548350815994271
+It's contingency planning as Elon Musk's Terafab chip project faces delays. Talks are early and no deal has been reached.
+Why it matters: Tesla exploring chip manufacturing partnership with Intel highlights supply chain and foundry shifts.
+Watch: TSLA, INTC, Semiconductors
+https://x.com/unusual_whales/status/2128136857548427553
 
-## Unusual Whales (282 likes)
-Home sales in the West have hit their slowest pace on record.
+## Zero Hedge (116 likes)
+Gasoline Cracks Collapse From Near-Record To 10-Year Lows As China Dumps, Refiners Chase Diesel: The Turn Is "A Q1 2027 Story" https://t.co/uXW2cvnR3Y
+Why it matters: Gasoline crack spreads collapsing to 10-year lows signals major shifts in energy and refining margins.
+Watch: Oil, Gasoline, Commodities, Energy
+https://x.com/zerohedge/status/2128198877123588391
 
-Existing home sales in the region fell to the lowest level in data going back to 1999, per the National Association of Realtors. Sales fell 14.5% from a year earlier, the steepest drop of any US region. By comparison, the Northeast fell about 4%.
+## Unusual Whales (412 likes)
+Goldman sees gold at $4,650 by end-2027 and a record $5,600 by end-2028, driven by central bank buying and eventual Fed cuts.
 
-High prices and mortgage rates above 7% have made the West, home to the country’s most expensive markets like California, especially hard f
-Why it matters: Existing home sales in the West hit record lows amid high mortgage rates and stretched affordability.
-Watch: Real Estate, Housing Sector, Mortgage Rates
-https://x.com/unusual_whales/status/2127773966345408782
+It expects central banks to buy 60 tonnes a month through 2028, more than triple the pre-2022 pace of 17.
+Why it matters: Goldman Sachs forecasts significantly higher gold prices driven by sustained central bank buying.
+Watch: Gold, Precious Metals, Currencies
+https://x.com/unusual_whales/status/2128193983234834815
 
-## Zero Hedge (238 likes)
-*FRENCH BONDS EXTEND DROP; 10-YEAR YIELD RISES 10BPS TO 4.72%
-Why it matters: French bond selloff and surging yields highlight ongoing European sovereign debt and fiscal concerns.
-Watch: European Equities, French OATs, EUR
-https://x.com/zerohedge/status/2127758533781557457
+## Zero Hedge (498 likes)
+*APPLE SEES SHORTAGES OF IPHONE DUO SCREENS, PARTS AMID CRACKS
+
+lol
+Why it matters: Apple facing component and screen shortages impacts near-term hardware production capacity.
+Watch: AAPL, Consumer Electronics
+https://x.com/zerohedge/status/2128224074300022876
+
+## Unusual Whales (659 likes)
+The Justice Department has officially subpoenaed Nvidia, $NVDA, as a witness in its criminal probes into AI chip smuggling to China, per Bloomberg.
+
+Nvidia isn't the focus, a source told Reuters. Nvidia says it cooperates with all government requests.
+Why it matters: DOJ subpoenas Nvidia as a witness in criminal probes regarding chip smuggling to China.
+Watch: NVDA, Geopolitics, Semiconductors
+https://x.com/unusual_whales/status/2128186453977096616
