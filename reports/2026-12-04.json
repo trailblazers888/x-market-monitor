@@ -1,0 +1,91 @@
+{
+  "generated_at_utc": "2026-12-04T01:19:00+00:00",
+  "window_hours": 30,
+  "accounts": [
+    "Elon Musk",
+    "Bill Ackman",
+    "Unusual Whales",
+    "Zero Hedge",
+    "Ray Dalio",
+    "Michael Burry"
+  ],
+  "ai_filtered": false,
+  "summary": "",
+  "notes": [
+    "AI filter unavailable (Gemini API failed (gemini-3.6-flash HTTP 503)). Showing top posts by likes instead."
+  ],
+  "picks": [
+    {
+      "name": "Elon Musk",
+      "text": "Ur btc is safe (for now) 😂",
+      "likes": 69806,
+      "url": "https://x.com/elonmusk/status/2128373091260633307"
+    },
+    {
+      "name": "Elon Musk",
+      "text": "Very important to upgrade your cryptography. Older protocols are no longer secure.\nhttps://t.co/diITyjXDnF",
+      "likes": 62458,
+      "url": "https://x.com/elonmusk/status/2128358091607642482"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: Senator Kennedy: We have an attractive Chinese businesswoman, 20 years your junior, who’s buying billions of dollars’ worth of NVIDIA chips and technology. NVIDIA is making a 75% profit margin on those chips. She’s using that technology to run a data center, or data centers, whose main customers were Chinese companies listed as military companies by the Department of Defense.\n\nAnd on top of that, she wants to have sex with you. That did",
+      "likes": 19509,
+      "url": "https://x.com/unusual_whales/status/2128527517107761326"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: Data centers must now pay their own grid costs under the Bipartisan American Affordability and Jobs Act, which Trump just signed into law.",
+      "likes": 17701,
+      "url": "https://x.com/unusual_whales/status/2128587325118746827"
+    },
+    {
+      "name": "Bill Ackman",
+      "text": "Listen to this. Life is beautiful.  https://t.co/Er5myGBkjQ",
+      "likes": 11213,
+      "url": "https://x.com/BillAckman/status/2128353176802017681"
+    },
+    {
+      "name": "Michael Burry",
+      "text": "Buffett was an ethos, a moral center for investors trying to invest intelligently. The man ran in our veins.  The hundreds of thousands that channeled him will continue to do so. That ethos, that moral center, it will live on.",
+      "likes": 6478,
+      "url": "https://x.com/michaeljburry/status/2128296074229989886"
+    },
+    {
+      "name": "Bill Ackman",
+      "text": ".@NYPDPC Commissioner Tisch is this true?",
+      "likes": 3033,
+      "url": "https://x.com/BillAckman/status/2128256264593682940"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Death Of Woke Art: Oscars To Exit Broadcast TV For YouTube, Take 44% Pay Cut After Audience Collapse https://t.co/N0zo9IKuLi",
+      "likes": 2342,
+      "url": "https://x.com/zerohedge/status/2128620405359345908"
+    },
+    {
+      "name": "Michael Burry",
+      "text": "I am reminded of Buffett buying a bank stock over many months which even for his small size at the time was illiquid and traded by appointment. This was late 1950s.\n\nFrom what I gather mostly what was attractive was its big discount to book, a meaningful and portentous opportunity for the painfully patient like Buffett.\n\nThen, noting CU is 1 years old, and I have written nearly 300,000 words rather frantically.",
+      "likes": 1749,
+      "url": "https://x.com/michaeljburry/status/2128349487760384026"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "*TESLA SHAREHOLDERS APPROVE MUSK PAY PACKAGE IN ADVISORY VOTE",
+      "likes": 1296,
+      "url": "https://x.com/zerohedge/status/2128598775425855778"
+    },
+    {
+      "name": "Ray Dalio",
+      "text": "Being effective at thoughtful disagreement requires one to be openminded (seeing things through the other’s eyes) and assertive (communicating clearly how things look through your eyes) and to flexibly process this information to create learning and adaptation. #principleoftheday https://t.co/qcYahsjuMP",
+      "likes": 391,
+      "url": "https://x.com/RayDalio/status/2128238411328757820"
+    },
+    {
+      "name": "Ray Dalio",
+      "text": "First, one has to know their nature. Personal discovery means understanding if you have a sense of adventure or if you seek security.\n\nEarly on, who you are with and where you are is more important than what you do. It is all about total discovery and experimentation. If you have the sense of adventure to let go, you can discover yourself and your choices.\n\nAs you move forward, the key is to never feel trapped. Many believe their jobs restrict th",
+      "likes": 165,
+      "url": "https://x.com/RayDalio/status/2128502582263816234"
+    }
+  ]
+}

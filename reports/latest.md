@@ -1,65 +1,62 @@
-# X Market Monitor - 2026-12-02 (UTC)
+# X Market Monitor - 2026-12-04 (UTC)
 
-Themes: Markets navigate tech policy scrutiny, regulatory probes, and shifting liquidity conditions as Treasury debt buybacks hit record levels and major tech earnings roll in.
+Note: AI filter unavailable (Gemini API failed (gemini-3.6-flash HTTP 503)). Showing top posts by likes instead.
 
+## Elon Musk (69,806 likes)
+Ur btc is safe (for now) 😂
+https://x.com/elonmusk/status/2128373091260633307
 
-## Zero Hedge (96 likes)
-Scramble For Liquidity: Dealers Flood Treasury With Record $76BN In Buyback Offers As Funding Squeeze Spreads https://t.co/5e3hsgkncB
-Why it matters: Record Treasury buyback offers signal intense funding squeeze and liquidity adjustments in bond markets.
-Watch: US Treasuries, Rates, Bonds
-https://x.com/zerohedge/status/2128221023044575517
+## Elon Musk (62,458 likes)
+Very important to upgrade your cryptography. Older protocols are no longer secure.
+https://t.co/diITyjXDnF
+https://x.com/elonmusk/status/2128358091607642482
 
-## Unusual Whales (1,122 likes)
-BREAKING: Senator Warren and Wyden are questioning whether Nvidia changed its accounting to hide suspect chip sales.
+## Unusual Whales (19,509 likes)
+BREAKING: Senator Kennedy: We have an attractive Chinese businesswoman, 20 years your junior, who’s buying billions of dollars’ worth of NVIDIA chips and technology. NVIDIA is making a 75% profit margin on those chips. She’s using that technology to run a data center, or data centers, whose main customers were Chinese companies listed as military companies by the Department of Defense.
 
-Last year, Nvidia began reporting revenue by customer HQ, not billing address, erasing Singapore from its breakdown. The SEC is probing its accounting.
-Why it matters: SEC probe and congressional scrutiny regarding Nvidia's accounting and chip sales pose regulatory risks.
-Watch: NVDA, Semiconductors, Tech Sector
-https://x.com/unusual_whales/status/2128209628328792475
+And on top of that, she wants to have sex with you. That did
+https://x.com/unusual_whales/status/2128527517107761326
 
-## Unusual Whales (134 likes)
-Salesforce, $CRM, earnings:
+## Unusual Whales (17,701 likes)
+BREAKING: Data centers must now pay their own grid costs under the Bipartisan American Affordability and Jobs Act, which Trump just signed into law.
+https://x.com/unusual_whales/status/2128587325118746827
 
-- EPS: 4.14, est: 3.45
-- Revenue: $11.63 billion, est: $11.46 billion
-Why it matters: Salesforce beats earnings and revenue estimates, driving software sector sentiment.
-Watch: CRM, Software, Cloud
-https://x.com/unusual_whales/status/2128233205820219429
+## Bill Ackman (11,213 likes)
+Listen to this. Life is beautiful.  https://t.co/Er5myGBkjQ
+https://x.com/BillAckman/status/2128353176802017681
 
-## Unusual Whales (877 likes)
-JUST IN: Tesla, $TSLA, is reportedly in talks with Intel to make its custom AI chips at Intel's foundry, per The Information.
+## Michael Burry (6,478 likes)
+Buffett was an ethos, a moral center for investors trying to invest intelligently. The man ran in our veins.  The hundreds of thousands that channeled him will continue to do so. That ethos, that moral center, it will live on.
+https://x.com/michaeljburry/status/2128296074229989886
 
-It's contingency planning as Elon Musk's Terafab chip project faces delays. Talks are early and no deal has been reached.
-Why it matters: Tesla exploring chip manufacturing partnership with Intel highlights supply chain and foundry shifts.
-Watch: TSLA, INTC, Semiconductors
-https://x.com/unusual_whales/status/2128136857548427553
+## Bill Ackman (3,033 likes)
+.@NYPDPC Commissioner Tisch is this true?
+https://x.com/BillAckman/status/2128256264593682940
 
-## Zero Hedge (116 likes)
-Gasoline Cracks Collapse From Near-Record To 10-Year Lows As China Dumps, Refiners Chase Diesel: The Turn Is "A Q1 2027 Story" https://t.co/uXW2cvnR3Y
-Why it matters: Gasoline crack spreads collapsing to 10-year lows signals major shifts in energy and refining margins.
-Watch: Oil, Gasoline, Commodities, Energy
-https://x.com/zerohedge/status/2128198877123588391
+## Zero Hedge (2,342 likes)
+Death Of Woke Art: Oscars To Exit Broadcast TV For YouTube, Take 44% Pay Cut After Audience Collapse https://t.co/N0zo9IKuLi
+https://x.com/zerohedge/status/2128620405359345908
 
-## Unusual Whales (412 likes)
-Goldman sees gold at $4,650 by end-2027 and a record $5,600 by end-2028, driven by central bank buying and eventual Fed cuts.
+## Michael Burry (1,749 likes)
+I am reminded of Buffett buying a bank stock over many months which even for his small size at the time was illiquid and traded by appointment. This was late 1950s.
 
-It expects central banks to buy 60 tonnes a month through 2028, more than triple the pre-2022 pace of 17.
-Why it matters: Goldman Sachs forecasts significantly higher gold prices driven by sustained central bank buying.
-Watch: Gold, Precious Metals, Currencies
-https://x.com/unusual_whales/status/2128193983234834815
+From what I gather mostly what was attractive was its big discount to book, a meaningful and portentous opportunity for the painfully patient like Buffett.
 
-## Zero Hedge (498 likes)
-*APPLE SEES SHORTAGES OF IPHONE DUO SCREENS, PARTS AMID CRACKS
+Then, noting CU is 1 years old, and I have written nearly 300,000 words rather frantically.
+https://x.com/michaeljburry/status/2128349487760384026
 
-lol
-Why it matters: Apple facing component and screen shortages impacts near-term hardware production capacity.
-Watch: AAPL, Consumer Electronics
-https://x.com/zerohedge/status/2128224074300022876
+## Zero Hedge (1,296 likes)
+*TESLA SHAREHOLDERS APPROVE MUSK PAY PACKAGE IN ADVISORY VOTE
+https://x.com/zerohedge/status/2128598775425855778
 
-## Unusual Whales (659 likes)
-The Justice Department has officially subpoenaed Nvidia, $NVDA, as a witness in its criminal probes into AI chip smuggling to China, per Bloomberg.
+## Ray Dalio (391 likes)
+Being effective at thoughtful disagreement requires one to be openminded (seeing things through the other’s eyes) and assertive (communicating clearly how things look through your eyes) and to flexibly process this information to create learning and adaptation. #principleoftheday https://t.co/qcYahsjuMP
+https://x.com/RayDalio/status/2128238411328757820
 
-Nvidia isn't the focus, a source told Reuters. Nvidia says it cooperates with all government requests.
-Why it matters: DOJ subpoenas Nvidia as a witness in criminal probes regarding chip smuggling to China.
-Watch: NVDA, Geopolitics, Semiconductors
-https://x.com/unusual_whales/status/2128186453977096616
+## Ray Dalio (165 likes)
+First, one has to know their nature. Personal discovery means understanding if you have a sense of adventure or if you seek security.
+
+Early on, who you are with and where you are is more important than what you do. It is all about total discovery and experimentation. If you have the sense of adventure to let go, you can discover yourself and your choices.
+
+As you move forward, the key is to never feel trapped. Many believe their jobs restrict th
+https://x.com/RayDalio/status/2128502582263816234

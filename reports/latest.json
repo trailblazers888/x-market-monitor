@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T21:50:25+00:00",
+  "generated_at_utc": "2026-12-04T01:19:00+00:00",
   "window_hours": 30,
   "accounts": [
     "Elon Musk",
@@ -9,73 +9,83 @@
     "Ray Dalio",
     "Michael Burry"
   ],
-  "ai_filtered": true,
-  "summary": "Markets navigate tech policy scrutiny, regulatory probes, and shifting liquidity conditions as Treasury debt buybacks hit record levels and major tech earnings roll in.",
-  "notes": [],
+  "ai_filtered": false,
+  "summary": "",
+  "notes": [
+    "AI filter unavailable (Gemini API failed (gemini-3.6-flash HTTP 503)). Showing top posts by likes instead."
+  ],
   "picks": [
     {
-      "name": "Zero Hedge",
-      "text": "Scramble For Liquidity: Dealers Flood Treasury With Record $76BN In Buyback Offers As Funding Squeeze Spreads https://t.co/5e3hsgkncB",
-      "likes": 96,
-      "url": "https://x.com/zerohedge/status/2128221023044575517",
-      "why": "Record Treasury buyback offers signal intense funding squeeze and liquidity adjustments in bond markets.",
-      "watch": "US Treasuries, Rates, Bonds"
+      "name": "Elon Musk",
+      "text": "Ur btc is safe (for now) 😂",
+      "likes": 69806,
+      "url": "https://x.com/elonmusk/status/2128373091260633307"
+    },
+    {
+      "name": "Elon Musk",
+      "text": "Very important to upgrade your cryptography. Older protocols are no longer secure.\nhttps://t.co/diITyjXDnF",
+      "likes": 62458,
+      "url": "https://x.com/elonmusk/status/2128358091607642482"
     },
     {
       "name": "Unusual Whales",
-      "text": "BREAKING: Senator Warren and Wyden are questioning whether Nvidia changed its accounting to hide suspect chip sales.\n\nLast year, Nvidia began reporting revenue by customer HQ, not billing address, erasing Singapore from its breakdown. The SEC is probing its accounting.",
-      "likes": 1122,
-      "url": "https://x.com/unusual_whales/status/2128209628328792475",
-      "why": "SEC probe and congressional scrutiny regarding Nvidia's accounting and chip sales pose regulatory risks.",
-      "watch": "NVDA, Semiconductors, Tech Sector"
+      "text": "BREAKING: Senator Kennedy: We have an attractive Chinese businesswoman, 20 years your junior, who’s buying billions of dollars’ worth of NVIDIA chips and technology. NVIDIA is making a 75% profit margin on those chips. She’s using that technology to run a data center, or data centers, whose main customers were Chinese companies listed as military companies by the Department of Defense.\n\nAnd on top of that, she wants to have sex with you. That did",
+      "likes": 19509,
+      "url": "https://x.com/unusual_whales/status/2128527517107761326"
     },
     {
       "name": "Unusual Whales",
-      "text": "Salesforce, $CRM, earnings:\n\n- EPS: 4.14, est: 3.45\n- Revenue: $11.63 billion, est: $11.46 billion",
-      "likes": 134,
-      "url": "https://x.com/unusual_whales/status/2128233205820219429",
-      "why": "Salesforce beats earnings and revenue estimates, driving software sector sentiment.",
-      "watch": "CRM, Software, Cloud"
+      "text": "BREAKING: Data centers must now pay their own grid costs under the Bipartisan American Affordability and Jobs Act, which Trump just signed into law.",
+      "likes": 17701,
+      "url": "https://x.com/unusual_whales/status/2128587325118746827"
     },
     {
-      "name": "Unusual Whales",
-      "text": "JUST IN: Tesla, $TSLA, is reportedly in talks with Intel to make its custom AI chips at Intel's foundry, per The Information.\n\nIt's contingency planning as Elon Musk's Terafab chip project faces delays. Talks are early and no deal has been reached.",
-      "likes": 877,
-      "url": "https://x.com/unusual_whales/status/2128136857548427553",
-      "why": "Tesla exploring chip manufacturing partnership with Intel highlights supply chain and foundry shifts.",
-      "watch": "TSLA, INTC, Semiconductors"
+      "name": "Bill Ackman",
+      "text": "Listen to this. Life is beautiful.  https://t.co/Er5myGBkjQ",
+      "likes": 11213,
+      "url": "https://x.com/BillAckman/status/2128353176802017681"
     },
     {
-      "name": "Zero Hedge",
-      "text": "Gasoline Cracks Collapse From Near-Record To 10-Year Lows As China Dumps, Refiners Chase Diesel: The Turn Is \"A Q1 2027 Story\" https://t.co/uXW2cvnR3Y",
-      "likes": 116,
-      "url": "https://x.com/zerohedge/status/2128198877123588391",
-      "why": "Gasoline crack spreads collapsing to 10-year lows signals major shifts in energy and refining margins.",
-      "watch": "Oil, Gasoline, Commodities, Energy"
+      "name": "Michael Burry",
+      "text": "Buffett was an ethos, a moral center for investors trying to invest intelligently. The man ran in our veins.  The hundreds of thousands that channeled him will continue to do so. That ethos, that moral center, it will live on.",
+      "likes": 6478,
+      "url": "https://x.com/michaeljburry/status/2128296074229989886"
     },
     {
-      "name": "Unusual Whales",
-      "text": "Goldman sees gold at $4,650 by end-2027 and a record $5,600 by end-2028, driven by central bank buying and eventual Fed cuts.\n\nIt expects central banks to buy 60 tonnes a month through 2028, more than triple the pre-2022 pace of 17.",
-      "likes": 412,
-      "url": "https://x.com/unusual_whales/status/2128193983234834815",
-      "why": "Goldman Sachs forecasts significantly higher gold prices driven by sustained central bank buying.",
-      "watch": "Gold, Precious Metals, Currencies"
+      "name": "Bill Ackman",
+      "text": ".@NYPDPC Commissioner Tisch is this true?",
+      "likes": 3033,
+      "url": "https://x.com/BillAckman/status/2128256264593682940"
     },
     {
       "name": "Zero Hedge",
-      "text": "*APPLE SEES SHORTAGES OF IPHONE DUO SCREENS, PARTS AMID CRACKS\n\nlol",
-      "likes": 498,
-      "url": "https://x.com/zerohedge/status/2128224074300022876",
-      "why": "Apple facing component and screen shortages impacts near-term hardware production capacity.",
-      "watch": "AAPL, Consumer Electronics"
+      "text": "Death Of Woke Art: Oscars To Exit Broadcast TV For YouTube, Take 44% Pay Cut After Audience Collapse https://t.co/N0zo9IKuLi",
+      "likes": 2342,
+      "url": "https://x.com/zerohedge/status/2128620405359345908"
     },
     {
-      "name": "Unusual Whales",
-      "text": "The Justice Department has officially subpoenaed Nvidia, $NVDA, as a witness in its criminal probes into AI chip smuggling to China, per Bloomberg.\n\nNvidia isn't the focus, a source told Reuters. Nvidia says it cooperates with all government requests.",
-      "likes": 659,
-      "url": "https://x.com/unusual_whales/status/2128186453977096616",
-      "why": "DOJ subpoenas Nvidia as a witness in criminal probes regarding chip smuggling to China.",
-      "watch": "NVDA, Geopolitics, Semiconductors"
+      "name": "Michael Burry",
+      "text": "I am reminded of Buffett buying a bank stock over many months which even for his small size at the time was illiquid and traded by appointment. This was late 1950s.\n\nFrom what I gather mostly what was attractive was its big discount to book, a meaningful and portentous opportunity for the painfully patient like Buffett.\n\nThen, noting CU is 1 years old, and I have written nearly 300,000 words rather frantically.",
+      "likes": 1749,
+      "url": "https://x.com/michaeljburry/status/2128349487760384026"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "*TESLA SHAREHOLDERS APPROVE MUSK PAY PACKAGE IN ADVISORY VOTE",
+      "likes": 1296,
+      "url": "https://x.com/zerohedge/status/2128598775425855778"
+    },
+    {
+      "name": "Ray Dalio",
+      "text": "Being effective at thoughtful disagreement requires one to be openminded (seeing things through the other’s eyes) and assertive (communicating clearly how things look through your eyes) and to flexibly process this information to create learning and adaptation. #principleoftheday https://t.co/qcYahsjuMP",
+      "likes": 391,
+      "url": "https://x.com/RayDalio/status/2128238411328757820"
+    },
+    {
+      "name": "Ray Dalio",
+      "text": "First, one has to know their nature. Personal discovery means understanding if you have a sense of adventure or if you seek security.\n\nEarly on, who you are with and where you are is more important than what you do. It is all about total discovery and experimentation. If you have the sense of adventure to let go, you can discover yourself and your choices.\n\nAs you move forward, the key is to never feel trapped. Many believe their jobs restrict th",
+      "likes": 165,
+      "url": "https://x.com/RayDalio/status/2128502582263816234"
     }
   ]
 }
