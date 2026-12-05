@@ -1,62 +1,52 @@
-# X Market Monitor - 2026-12-04 (UTC)
+# X Market Monitor - 2026-12-05 (UTC)
 
-Note: AI filter unavailable (Gemini API failed (gemini-3.6-flash HTTP 503)). Showing top posts by likes instead.
+Themes: Markets are reacting to a severe crypto liquidation event and structural changes to market access, alongside escalating geopolitical tensions involving Iran and the Strait of Hormuz.
 
-## Elon Musk (69,806 likes)
-Ur btc is safe (for now) 😂
-https://x.com/elonmusk/status/2128373091260633307
 
-## Elon Musk (62,458 likes)
-Very important to upgrade your cryptography. Older protocols are no longer secure.
-https://t.co/diITyjXDnF
-https://x.com/elonmusk/status/2128358091607642482
+## Zero Hedge (636 likes)
+Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP "Scoop" Unleashes Second-Biggest Liquidation On Record https://t.co/carjtEde5t
+Why it matters: Massive crypto liquidation event and record-high Bitcoin implied volatility following unverified quantum breakthrough claims.
+Watch: Crypto, Bitcoin, $DJT
+https://x.com/zerohedge/status/2129030608550588877
 
-## Unusual Whales (19,509 likes)
-BREAKING: Senator Kennedy: We have an attractive Chinese businesswoman, 20 years your junior, who’s buying billions of dollars’ worth of NVIDIA chips and technology. NVIDIA is making a 75% profit margin on those chips. She’s using that technology to run a data center, or data centers, whose main customers were Chinese companies listed as military companies by the Department of Defense.
+## Unusual Whales (428 likes)
+NEWS: A US F-16 went down near the Strait of Hormuz, and the Pentagon suspects an Iranian surface-to-air missile, per WaPo.
 
-And on top of that, she wants to have sex with you. That did
-https://x.com/unusual_whales/status/2128527517107761326
+Iran's Mehr news agency claims its air defenses shot it down. The pilot was rescued by a drone boat.
+Why it matters: US F-16 downed near the Strait of Hormuz raises immediate geopolitical risks for global oil supplies.
+Watch: Oil, Commodities, Defense
+https://x.com/unusual_whales/status/2129104279776661658
 
-## Unusual Whales (17,701 likes)
-BREAKING: Data centers must now pay their own grid costs under the Bipartisan American Affordability and Jobs Act, which Trump just signed into law.
-https://x.com/unusual_whales/status/2128587325118746827
+## Unusual Whales (4,994 likes)
+JUST IN: Starting Sunday, US stocks will trade nearly around the clock.
 
-## Bill Ackman (11,213 likes)
-Listen to this. Life is beautiful.  https://t.co/Er5myGBkjQ
-https://x.com/BillAckman/status/2128353176802017681
+Nasdaq and NYSE Arca launch 23-hour trading at 9 p.m. ET on Dec. 6, running Sunday night through Friday at 8 p.m. ET, with a one-hour break each evening.
 
-## Michael Burry (6,478 likes)
-Buffett was an ethos, a moral center for investors trying to invest intelligently. The man ran in our veins.  The hundreds of thousands that channeled him will continue to do so. That ethos, that moral center, it will live on.
-https://x.com/michaeljburry/status/2128296074229989886
+No weekend trading.
+Why it matters: Introduction of 23-hour US stock trading significantly alters market structure and liquidity dynamics.
+Watch: Nasdaq, NYSE, Broad Equities
+https://x.com/unusual_whales/status/2128927819052777837
 
-## Bill Ackman (3,033 likes)
-.@NYPDPC Commissioner Tisch is this true?
-https://x.com/BillAckman/status/2128256264593682940
+## Unusual Whales (1,409 likes)
+BREAKING: Nvidia, $NVDA, has delayed its quarterly report due to what it said were “material weaknesses” in its internal controls
+Why it matters: Nvidia delays quarterly report due to material weaknesses in internal controls, sparking tech sector jitters.
+Watch: $NVDA, Semiconductors, Tech Sector
+https://x.com/unusual_whales/status/2128984309415793061
 
-## Zero Hedge (2,342 likes)
-Death Of Woke Art: Oscars To Exit Broadcast TV For YouTube, Take 44% Pay Cut After Audience Collapse https://t.co/N0zo9IKuLi
-https://x.com/zerohedge/status/2128620405359345908
+## Unusual Whales (3,983 likes)
+Carl Icahn is no longer a billionaire, per Bloomberg.
 
-## Michael Burry (1,749 likes)
-I am reminded of Buffett buying a bank stock over many months which even for his small size at the time was illiquid and traded by appointment. This was late 1950s.
+His net worth fell to about $940 million today as Icahn Enterprises units sank 17%. That's down 96% from a $26.1 billion peak in 2013.
 
-From what I gather mostly what was attractive was its big discount to book, a meaningful and portentous opportunity for the painfully patient like Buffett.
+His entire stake is pledged against $1.3 billion in loans.
+Why it matters: Carl Icahn's net worth collapse and restructuring counsel hiring point to severe distress for Icahn Enterprises.
+Watch: IEP, Financials
+https://x.com/unusual_whales/status/2128979927353766025
 
-Then, noting CU is 1 years old, and I have written nearly 300,000 words rather frantically.
-https://x.com/michaeljburry/status/2128349487760384026
+## Unusual Whales (7,229 likes)
+BREAKING: Trump Media, $DJT, has been reportedly hit hit with a margin call from crypto lender Blockchain. com and sent $25 million to cover it, per Reuters.
 
-## Zero Hedge (1,296 likes)
-*TESLA SHAREHOLDERS APPROVE MUSK PAY PACKAGE IN ADVISORY VOTE
-https://x.com/zerohedge/status/2128598775425855778
-
-## Ray Dalio (391 likes)
-Being effective at thoughtful disagreement requires one to be openminded (seeing things through the other’s eyes) and assertive (communicating clearly how things look through your eyes) and to flexibly process this information to create learning and adaptation. #principleoftheday https://t.co/qcYahsjuMP
-https://x.com/RayDalio/status/2128238411328757820
-
-## Ray Dalio (165 likes)
-First, one has to know their nature. Personal discovery means understanding if you have a sense of adventure or if you seek security.
-
-Early on, who you are with and where you are is more important than what you do. It is all about total discovery and experimentation. If you have the sense of adventure to let go, you can discover yourself and your choices.
-
-As you move forward, the key is to never feel trapped. Many believe their jobs restrict th
-https://x.com/RayDalio/status/2128502582263816234
+It comes days after it borrowed $450 million against its bitcoin.
+Why it matters: Trump Media hit with margin call from crypto lender, highlighting leverage risks tied to Bitcoin holdings.
+Watch: $DJT, Crypto
+https://x.com/unusual_whales/status/2128997324198441452

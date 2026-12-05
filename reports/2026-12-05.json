@@ -1,0 +1,65 @@
+{
+  "generated_at_utc": "2026-12-05T08:12:20+00:00",
+  "window_hours": 30,
+  "accounts": [
+    "Elon Musk",
+    "Bill Ackman",
+    "Unusual Whales",
+    "Zero Hedge",
+    "Ray Dalio",
+    "Michael Burry"
+  ],
+  "ai_filtered": true,
+  "summary": "Markets are reacting to a severe crypto liquidation event and structural changes to market access, alongside escalating geopolitical tensions involving Iran and the Strait of Hormuz.",
+  "notes": [],
+  "picks": [
+    {
+      "name": "Zero Hedge",
+      "text": "Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP \"Scoop\" Unleashes Second-Biggest Liquidation On Record https://t.co/carjtEde5t",
+      "likes": 636,
+      "url": "https://x.com/zerohedge/status/2129030608550588877",
+      "why": "Massive crypto liquidation event and record-high Bitcoin implied volatility following unverified quantum breakthrough claims.",
+      "watch": "Crypto, Bitcoin, $DJT"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "NEWS: A US F-16 went down near the Strait of Hormuz, and the Pentagon suspects an Iranian surface-to-air missile, per WaPo.\n\nIran's Mehr news agency claims its air defenses shot it down. The pilot was rescued by a drone boat.",
+      "likes": 428,
+      "url": "https://x.com/unusual_whales/status/2129104279776661658",
+      "why": "US F-16 downed near the Strait of Hormuz raises immediate geopolitical risks for global oil supplies.",
+      "watch": "Oil, Commodities, Defense"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "JUST IN: Starting Sunday, US stocks will trade nearly around the clock.\n\nNasdaq and NYSE Arca launch 23-hour trading at 9 p.m. ET on Dec. 6, running Sunday night through Friday at 8 p.m. ET, with a one-hour break each evening.\n\nNo weekend trading.",
+      "likes": 4994,
+      "url": "https://x.com/unusual_whales/status/2128927819052777837",
+      "why": "Introduction of 23-hour US stock trading significantly alters market structure and liquidity dynamics.",
+      "watch": "Nasdaq, NYSE, Broad Equities"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: Nvidia, $NVDA, has delayed its quarterly report due to what it said were “material weaknesses” in its internal controls",
+      "likes": 1409,
+      "url": "https://x.com/unusual_whales/status/2128984309415793061",
+      "why": "Nvidia delays quarterly report due to material weaknesses in internal controls, sparking tech sector jitters.",
+      "watch": "$NVDA, Semiconductors, Tech Sector"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Carl Icahn is no longer a billionaire, per Bloomberg.\n\nHis net worth fell to about $940 million today as Icahn Enterprises units sank 17%. That's down 96% from a $26.1 billion peak in 2013.\n\nHis entire stake is pledged against $1.3 billion in loans.",
+      "likes": 3983,
+      "url": "https://x.com/unusual_whales/status/2128979927353766025",
+      "why": "Carl Icahn's net worth collapse and restructuring counsel hiring point to severe distress for Icahn Enterprises.",
+      "watch": "IEP, Financials"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: Trump Media, $DJT, has been reportedly hit hit with a margin call from crypto lender Blockchain. com and sent $25 million to cover it, per Reuters.\n\nIt comes days after it borrowed $450 million against its bitcoin.",
+      "likes": 7229,
+      "url": "https://x.com/unusual_whales/status/2128997324198441452",
+      "why": "Trump Media hit with margin call from crypto lender, highlighting leverage risks tied to Bitcoin holdings.",
+      "watch": "$DJT, Crypto"
+    }
+  ]
+}

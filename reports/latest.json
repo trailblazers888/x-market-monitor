@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T01:19:00+00:00",
+  "generated_at_utc": "2026-12-05T08:12:20+00:00",
   "window_hours": 30,
   "accounts": [
     "Elon Musk",
@@ -9,83 +9,57 @@
     "Ray Dalio",
     "Michael Burry"
   ],
-  "ai_filtered": false,
-  "summary": "",
-  "notes": [
-    "AI filter unavailable (Gemini API failed (gemini-3.6-flash HTTP 503)). Showing top posts by likes instead."
-  ],
+  "ai_filtered": true,
+  "summary": "Markets are reacting to a severe crypto liquidation event and structural changes to market access, alongside escalating geopolitical tensions involving Iran and the Strait of Hormuz.",
+  "notes": [],
   "picks": [
     {
-      "name": "Elon Musk",
-      "text": "Ur btc is safe (for now) 😂",
-      "likes": 69806,
-      "url": "https://x.com/elonmusk/status/2128373091260633307"
-    },
-    {
-      "name": "Elon Musk",
-      "text": "Very important to upgrade your cryptography. Older protocols are no longer secure.\nhttps://t.co/diITyjXDnF",
-      "likes": 62458,
-      "url": "https://x.com/elonmusk/status/2128358091607642482"
+      "name": "Zero Hedge",
+      "text": "Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP \"Scoop\" Unleashes Second-Biggest Liquidation On Record https://t.co/carjtEde5t",
+      "likes": 636,
+      "url": "https://x.com/zerohedge/status/2129030608550588877",
+      "why": "Massive crypto liquidation event and record-high Bitcoin implied volatility following unverified quantum breakthrough claims.",
+      "watch": "Crypto, Bitcoin, $DJT"
     },
     {
       "name": "Unusual Whales",
-      "text": "BREAKING: Senator Kennedy: We have an attractive Chinese businesswoman, 20 years your junior, who’s buying billions of dollars’ worth of NVIDIA chips and technology. NVIDIA is making a 75% profit margin on those chips. She’s using that technology to run a data center, or data centers, whose main customers were Chinese companies listed as military companies by the Department of Defense.\n\nAnd on top of that, she wants to have sex with you. That did",
-      "likes": 19509,
-      "url": "https://x.com/unusual_whales/status/2128527517107761326"
+      "text": "NEWS: A US F-16 went down near the Strait of Hormuz, and the Pentagon suspects an Iranian surface-to-air missile, per WaPo.\n\nIran's Mehr news agency claims its air defenses shot it down. The pilot was rescued by a drone boat.",
+      "likes": 428,
+      "url": "https://x.com/unusual_whales/status/2129104279776661658",
+      "why": "US F-16 downed near the Strait of Hormuz raises immediate geopolitical risks for global oil supplies.",
+      "watch": "Oil, Commodities, Defense"
     },
     {
       "name": "Unusual Whales",
-      "text": "BREAKING: Data centers must now pay their own grid costs under the Bipartisan American Affordability and Jobs Act, which Trump just signed into law.",
-      "likes": 17701,
-      "url": "https://x.com/unusual_whales/status/2128587325118746827"
+      "text": "JUST IN: Starting Sunday, US stocks will trade nearly around the clock.\n\nNasdaq and NYSE Arca launch 23-hour trading at 9 p.m. ET on Dec. 6, running Sunday night through Friday at 8 p.m. ET, with a one-hour break each evening.\n\nNo weekend trading.",
+      "likes": 4994,
+      "url": "https://x.com/unusual_whales/status/2128927819052777837",
+      "why": "Introduction of 23-hour US stock trading significantly alters market structure and liquidity dynamics.",
+      "watch": "Nasdaq, NYSE, Broad Equities"
     },
     {
-      "name": "Bill Ackman",
-      "text": "Listen to this. Life is beautiful.  https://t.co/Er5myGBkjQ",
-      "likes": 11213,
-      "url": "https://x.com/BillAckman/status/2128353176802017681"
+      "name": "Unusual Whales",
+      "text": "BREAKING: Nvidia, $NVDA, has delayed its quarterly report due to what it said were “material weaknesses” in its internal controls",
+      "likes": 1409,
+      "url": "https://x.com/unusual_whales/status/2128984309415793061",
+      "why": "Nvidia delays quarterly report due to material weaknesses in internal controls, sparking tech sector jitters.",
+      "watch": "$NVDA, Semiconductors, Tech Sector"
     },
     {
-      "name": "Michael Burry",
-      "text": "Buffett was an ethos, a moral center for investors trying to invest intelligently. The man ran in our veins.  The hundreds of thousands that channeled him will continue to do so. That ethos, that moral center, it will live on.",
-      "likes": 6478,
-      "url": "https://x.com/michaeljburry/status/2128296074229989886"
+      "name": "Unusual Whales",
+      "text": "Carl Icahn is no longer a billionaire, per Bloomberg.\n\nHis net worth fell to about $940 million today as Icahn Enterprises units sank 17%. That's down 96% from a $26.1 billion peak in 2013.\n\nHis entire stake is pledged against $1.3 billion in loans.",
+      "likes": 3983,
+      "url": "https://x.com/unusual_whales/status/2128979927353766025",
+      "why": "Carl Icahn's net worth collapse and restructuring counsel hiring point to severe distress for Icahn Enterprises.",
+      "watch": "IEP, Financials"
     },
     {
-      "name": "Bill Ackman",
-      "text": ".@NYPDPC Commissioner Tisch is this true?",
-      "likes": 3033,
-      "url": "https://x.com/BillAckman/status/2128256264593682940"
-    },
-    {
-      "name": "Zero Hedge",
-      "text": "Death Of Woke Art: Oscars To Exit Broadcast TV For YouTube, Take 44% Pay Cut After Audience Collapse https://t.co/N0zo9IKuLi",
-      "likes": 2342,
-      "url": "https://x.com/zerohedge/status/2128620405359345908"
-    },
-    {
-      "name": "Michael Burry",
-      "text": "I am reminded of Buffett buying a bank stock over many months which even for his small size at the time was illiquid and traded by appointment. This was late 1950s.\n\nFrom what I gather mostly what was attractive was its big discount to book, a meaningful and portentous opportunity for the painfully patient like Buffett.\n\nThen, noting CU is 1 years old, and I have written nearly 300,000 words rather frantically.",
-      "likes": 1749,
-      "url": "https://x.com/michaeljburry/status/2128349487760384026"
-    },
-    {
-      "name": "Zero Hedge",
-      "text": "*TESLA SHAREHOLDERS APPROVE MUSK PAY PACKAGE IN ADVISORY VOTE",
-      "likes": 1296,
-      "url": "https://x.com/zerohedge/status/2128598775425855778"
-    },
-    {
-      "name": "Ray Dalio",
-      "text": "Being effective at thoughtful disagreement requires one to be openminded (seeing things through the other’s eyes) and assertive (communicating clearly how things look through your eyes) and to flexibly process this information to create learning and adaptation. #principleoftheday https://t.co/qcYahsjuMP",
-      "likes": 391,
-      "url": "https://x.com/RayDalio/status/2128238411328757820"
-    },
-    {
-      "name": "Ray Dalio",
-      "text": "First, one has to know their nature. Personal discovery means understanding if you have a sense of adventure or if you seek security.\n\nEarly on, who you are with and where you are is more important than what you do. It is all about total discovery and experimentation. If you have the sense of adventure to let go, you can discover yourself and your choices.\n\nAs you move forward, the key is to never feel trapped. Many believe their jobs restrict th",
-      "likes": 165,
-      "url": "https://x.com/RayDalio/status/2128502582263816234"
+      "name": "Unusual Whales",
+      "text": "BREAKING: Trump Media, $DJT, has been reportedly hit hit with a margin call from crypto lender Blockchain. com and sent $25 million to cover it, per Reuters.\n\nIt comes days after it borrowed $450 million against its bitcoin.",
+      "likes": 7229,
+      "url": "https://x.com/unusual_whales/status/2128997324198441452",
+      "why": "Trump Media hit with margin call from crypto lender, highlighting leverage risks tied to Bitcoin holdings.",
+      "watch": "$DJT, Crypto"
     }
   ]
 }
