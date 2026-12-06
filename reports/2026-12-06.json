@@ -1,0 +1,73 @@
+{
+  "generated_at_utc": "2026-12-06T07:56:55+00:00",
+  "window_hours": 30,
+  "accounts": [
+    "Elon Musk",
+    "Bill Ackman",
+    "Unusual Whales",
+    "Zero Hedge",
+    "Ray Dalio",
+    "Michael Burry"
+  ],
+  "ai_filtered": true,
+  "summary": "Markets absorb geopolitical tensions in the Middle East alongside corporate and tech-driven macro updates.",
+  "notes": [],
+  "picks": [
+    {
+      "name": "Unusual Whales",
+      "text": "NEWS: A US F-16 went down near the Strait of Hormuz, and the Pentagon suspects an Iranian surface-to-air missile, per WaPo.\n\nIran's Mehr news agency claims its air defenses shot it down. The pilot was rescued by a drone boat.",
+      "likes": 1129,
+      "url": "https://x.com/unusual_whales/status/2129104279776661658",
+      "why": "US F-16 downed near Strait of Hormuz elevates Middle East geopolitical risks",
+      "watch": "crude oil, defense stocks, safe havens"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Nvidia is investigating ex-sales chief Jay Puri over his relationship with a Super Micro sales leader, per a filing.\n\nHe married ex-Super Micro exec Cenly Chen in March.\n\nNvidia says senior management \"failed to report their relationships.\"",
+      "likes": 2221,
+      "url": "https://x.com/unusual_whales/status/2129222007849968081",
+      "why": "Nvidia investigates ex-sales chief over ties to Super Micro executive",
+      "watch": "NVDA, SMCI"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: OpenAI and Anthropic confirm they discovered weaknesses in Internet encryption.",
+      "likes": 3603,
+      "url": "https://x.com/unusual_whales/status/2129267165446500786",
+      "why": "OpenAI and Anthropic discover internet encryption weaknesses",
+      "watch": "cybersecurity sector, tech"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "\"Leave Saudi Arabia Immediately\": Houthis Name Aramco HQ As Next Target After Claiming Riyadh Strike https://t.co/ICyN6mQXPx",
+      "likes": 240,
+      "url": "https://x.com/zerohedge/status/2129337630504394972",
+      "why": "Houthis name Aramco headquarters as a target",
+      "watch": "crude oil, Saudi Aramco"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "\"It's All One Big AI Trade\": Payrolls Shrink, OpenAI Stalls, And Goldman Says The Fed Path Now Runs Through Nvidia https://t.co/BRN4Rd4Wbk",
+      "likes": 128,
+      "url": "https://x.com/zerohedge/status/2129350213726806168",
+      "why": "Goldman highlights AI trade dynamics and Fed path running through Nvidia",
+      "watch": "broad equities, NVDA, interest rates"
+    },
+    {
+      "name": "Michael Burry",
+      "text": "Bitcoin $BTC, that rat poison, is maybe being panic-sold on quantum computing threats, but it remains at a laughable valuation. https://t.co/XjKEgz5xIg",
+      "likes": 5776,
+      "url": "https://x.com/michaeljburry/status/2129216426229809329",
+      "why": "Michael Burry comments on Bitcoin sell-off tied to quantum computing fears",
+      "watch": "crypto, BTC"
+    },
+    {
+      "name": "Michael Burry",
+      "text": "This is reminiscent of $LULU's low information summer and fall. Not a great time for that stock.\nLow information periods are generally bad for stocks, and one might wonder how low Build-A-Bear Workshop $BBW can go. I love crushed microcaps. I dig in. https://t.co/EwAXmD6FWJ",
+      "likes": 438,
+      "url": "https://x.com/michaeljburry/status/2129369130692223031",
+      "why": "Michael Burry highlights consumer and microcap weakness in Build-A-Bear",
+      "watch": "BBW, consumer discretionary"
+    }
+  ]
+}
