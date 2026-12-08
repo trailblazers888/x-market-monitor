@@ -1,0 +1,81 @@
+{
+  "generated_at_utc": "2026-12-08T11:05:58+00:00",
+  "window_hours": 30,
+  "accounts": [
+    "Elon Musk",
+    "Bill Ackman",
+    "Unusual Whales",
+    "Zero Hedge",
+    "Ray Dalio",
+    "Michael Burry"
+  ],
+  "ai_filtered": true,
+  "summary": "Markets focus on surging overnight trading volumes, regulatory and governance headwinds for major tech like Nvidia and Tesla, and upcoming central bank decisions.",
+  "notes": [],
+  "picks": [
+    {
+      "name": "Unusual Whales",
+      "text": "Tesla, $TSLA, and SpaceX, $SPCX, have called off merger talks, per an SEC filing.\n\nTheir special committees couldn't agree on terms, including valuation.\n\nIt would have been the biggest corporate deal ever. Reports had pointed to a deal by Christmas.",
+      "likes": 441,
+      "url": "https://x.com/unusual_whales/status/2129978762339201043",
+      "why": "Canceled megamerger halts massive corporate combination between Tesla and SpaceX.",
+      "watch": "TSLA"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Nvidia, $NVDA, made a \"secret agreement\" with Beijing in 2020 that helped Chinese state-controlled companies get around US export controls and buy thousands of its chips, per CBS.\n\nThe deal was tied to China approving Nvidia's $7 billion purchase of Mellanox.",
+      "likes": 2898,
+      "url": "https://x.com/unusual_whales/status/2129988558366888060",
+      "why": "Allegations of a secret 2020 agreement with Beijing increase geopolitical and regulatory scrutiny on chip exports.",
+      "watch": "NVDA, semiconductors"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "The New York Stock Exchange and Nasdaq has begun 23-hour trading, 5 days a week.",
+      "likes": 1147,
+      "url": "https://x.com/unusual_whales/status/2130060061607387267",
+      "why": "NYSE and Nasdaq expansion to 23-hour trading alters liquidity dynamics and overnight market structure.",
+      "watch": "Broad equities, market makers"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Morgan Stanley's Mike Wilson is doubling down: the stock correction that began in June is over.\n\nHe says Wednesday's Fed meeting is likely to \"reverse the negative sentiment\" and fuel a year-end rally.\n\n\"We think it resolves in a bullish direction.\"",
+      "likes": 2359,
+      "url": "https://x.com/unusual_whales/status/2129983075304276441",
+      "why": "Morgan Stanley's Mike Wilson expects upcoming Fed meeting to reverse sentiment and spark a year-end rally.",
+      "watch": "S&P 500, broad equities"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Trump says the US will be \"forced\" to move troops out of Asia, Europe, Africa and elsewhere \"if the Democrats force a shutdown.\"\n\nFunding runs out Friday. Democrats want limits on Iran war funding in any deal.",
+      "likes": 648,
+      "url": "https://x.com/unusual_whales/status/2130007603539525965",
+      "why": "Threat of government shutdown and potential global troop pullbacks adds fiscal and geopolitical risk.",
+      "watch": "Broad equities, US dollar, US Treasuries"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Accenture, $ACN, has fired its Americas CEO John Walsh for cause after an outside review found an undisclosed personal relationship with an employee, per an SEC filing.\n\nHe gets no severance and forfeits his unvested stock.",
+      "likes": 1564,
+      "url": "https://x.com/unusual_whales/status/2130052479811510395",
+      "why": "Accenture fires Americas CEO for cause, impacting executive stability and unvested stock forfeiture.",
+      "watch": "ACN"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Mexico is raising its minimum wage 10.5% for 2027, to 10,588 pesos (about $535) a month, per Reuters.\n\nThe minimum wage nearly quadrupled between 2018 and 2026. Businesses warn the hikes could fuel inflation and hurt hiring.",
+      "likes": 2018,
+      "url": "https://x.com/unusual_whales/status/2130037380099011051",
+      "why": "Mexico's significant minimum wage hike risks fueling inflation pressures and impacting corporate margins.",
+      "watch": "Mexican Peso, cross-border operations"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "*RBA LEAVES CASH RATE TARGET AT 4.85%; EST. 4.85%",
+      "likes": 175,
+      "url": "https://x.com/zerohedge/status/2130142924839272543",
+      "why": "Reserve Bank of Australia leaves cash rate target unchanged at 4.85%, meeting expectations.",
+      "watch": "AUD, Australian rates"
+    }
+  ]
+}

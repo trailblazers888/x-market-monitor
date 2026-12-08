@@ -1,52 +1,68 @@
-# X Market Monitor - 2026-12-07 (UTC)
+# X Market Monitor - 2026-12-08 (UTC)
 
-Themes: Markets react to major shifts in trading infrastructure, including the shift to 23-hour trading, regulatory and legal clarity for Nvidia and AI chips, and supply chain disruptions affecting tech and industrial output.
+Themes: Markets focus on surging overnight trading volumes, regulatory and governance headwinds for major tech like Nvidia and Tesla, and upcoming central bank decisions.
 
 
-## Unusual Whales (4,230 likes)
-The stock market almost never closes starting Sunday.
+## Unusual Whales (441 likes)
+Tesla, $TSLA, and SpaceX, $SPCX, have called off merger talks, per an SEC filing.
 
-Nasdaq and NYSE Arca go to 23-hour trading at 9 p.m. ET, running Sunday night to Friday at 8 p.m. ET. The only break is one hour each evening.
+Their special committees couldn't agree on terms, including valuation.
 
-Weekends are still off.
-Why it matters: Transition to 23-hour daily trading alters market liquidity patterns and execution windows for exchanges.
-Watch: Nasdaq, NYSE, broad equities
-https://x.com/unusual_whales/status/2129607045317857292
+It would have been the biggest corporate deal ever. Reports had pointed to a deal by Christmas.
+Why it matters: Canceled megamerger halts massive corporate combination between Tesla and SpaceX.
+Watch: TSLA
+https://x.com/unusual_whales/status/2129978762339201043
 
-## Unusual Whales (3,775 likes)
-The US Department of Justice has no evidence that Nvidia or its CEO Jensen Huang committed any crimes, Attorney General Todd Blanche said
-Why it matters: DOJ finding no evidence of crimes by Nvidia or CEO Jensen Huang removes a major regulatory overhang.
-Watch: Nvidia, semiconductors, tech sector
-https://x.com/unusual_whales/status/2129640046802473389
+## Unusual Whales (2,898 likes)
+Nvidia, $NVDA, made a "secret agreement" with Beijing in 2020 that helped Chinese state-controlled companies get around US export controls and buy thousands of its chips, per CBS.
 
-## Unusual Whales (2,508 likes)
-BREAKING: The NSA is weighing sweeping restrictions on AI-powered cryptography research by AI companies, per Reuters.
+The deal was tied to China approving Nvidia's $7 billion purchase of Mellanox.
+Why it matters: Allegations of a secret 2020 agreement with Beijing increase geopolitical and regulatory scrutiny on chip exports.
+Watch: NVDA, semiconductors
+https://x.com/unusual_whales/status/2129988558366888060
 
-Ideas include security clearances for researchers and giving the NSA a first look at major AI code-breaking findings.
+## Unusual Whales (1,147 likes)
+The New York Stock Exchange and Nasdaq has begun 23-hour trading, 5 days a week.
+Why it matters: NYSE and Nasdaq expansion to 23-hour trading alters liquidity dynamics and overnight market structure.
+Watch: Broad equities, market makers
+https://x.com/unusual_whales/status/2130060061607387267
 
-Google, OpenAI and Anthropic have paused the work at the NSA's request.
-Why it matters: NSA sweeping restrictions and pauses on AI cryptography research impact major AI labs and security protocols.
-Watch: Google, OpenAI, Anthropic, tech security sector
-https://x.com/unusual_whales/status/2129710455631618384
+## Unusual Whales (2,359 likes)
+Morgan Stanley's Mike Wilson is doubling down: the stock correction that began in June is over.
 
-## Zero Hedge (1,496 likes)
-*LG ENERGY HALTS ALL GLOBAL OUTPUT AFTER CYBERATTACK
-Why it matters: LG Energy halting all global output after a cyberattack presents an immediate supply chain shock.
-Watch: EV sector, batteries, LG Energy
-https://x.com/zerohedge/status/2129744038156751127
+He says Wednesday's Fed meeting is likely to "reverse the negative sentiment" and fuel a year-end rally.
 
-## Zero Hedge (456 likes)
-*TAIWAN'S TAIEX INDEX FALLS 5% TO 38,911.07
-Why it matters: Taiwan's Taiex index falling 5% signals sharp regional risk aversion in Asian markets.
-Watch: Taiwan Taiex, Asian equities, semiconductors
-https://x.com/zerohedge/status/2129746320730534211
+"We think it resolves in a bullish direction."
+Why it matters: Morgan Stanley's Mike Wilson expects upcoming Fed meeting to reverse sentiment and spark a year-end rally.
+Watch: S&P 500, broad equities
+https://x.com/unusual_whales/status/2129983075304276441
 
-## Unusual Whales (1,450 likes)
-"The labor force is close to stalling out," per BofA.
+## Unusual Whales (648 likes)
+Trump says the US will be "forced" to move troops out of Asia, Europe, Africa and elsewhere "if the Democrats force a shutdown."
 
-America's working-age population grew 1.2% a year from 1950 to 2010. Since then, just 0.4%, and it's set to slow to 0.2%.
+Funding runs out Friday. Democrats want limits on Iran war funding in any deal.
+Why it matters: Threat of government shutdown and potential global troop pullbacks adds fiscal and geopolitical risk.
+Watch: Broad equities, US dollar, US Treasuries
+https://x.com/unusual_whales/status/2130007603539525965
 
-Fertility is at 1.6 kids per woman, and net migration fell by half.
-Why it matters: BofA report on the stalling US working-age population highlights long-term macroeconomic and labor constraints.
-Watch: US labor market, broader macro economy
-https://x.com/unusual_whales/status/2129727841214341377
+## Unusual Whales (1,564 likes)
+Accenture, $ACN, has fired its Americas CEO John Walsh for cause after an outside review found an undisclosed personal relationship with an employee, per an SEC filing.
+
+He gets no severance and forfeits his unvested stock.
+Why it matters: Accenture fires Americas CEO for cause, impacting executive stability and unvested stock forfeiture.
+Watch: ACN
+https://x.com/unusual_whales/status/2130052479811510395
+
+## Unusual Whales (2,018 likes)
+Mexico is raising its minimum wage 10.5% for 2027, to 10,588 pesos (about $535) a month, per Reuters.
+
+The minimum wage nearly quadrupled between 2018 and 2026. Businesses warn the hikes could fuel inflation and hurt hiring.
+Why it matters: Mexico's significant minimum wage hike risks fueling inflation pressures and impacting corporate margins.
+Watch: Mexican Peso, cross-border operations
+https://x.com/unusual_whales/status/2130037380099011051
+
+## Zero Hedge (175 likes)
+*RBA LEAVES CASH RATE TARGET AT 4.85%; EST. 4.85%
+Why it matters: Reserve Bank of Australia leaves cash rate target unchanged at 4.85%, meeting expectations.
+Watch: AUD, Australian rates
+https://x.com/zerohedge/status/2130142924839272543
