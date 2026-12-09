@@ -1,68 +1,42 @@
-# X Market Monitor - 2026-12-08 (UTC)
+# X Market Monitor - 2026-12-09 (UTC)
 
-Themes: Markets focus on surging overnight trading volumes, regulatory and governance headwinds for major tech like Nvidia and Tesla, and upcoming central bank decisions.
+Themes: Markets brace for the upcoming FOMC rate decision and political pressure on the Federal Reserve, alongside ongoing sector-specific developments in AI, tech, and crypto.
 
 
-## Unusual Whales (441 likes)
-Tesla, $TSLA, and SpaceX, $SPCX, have called off merger talks, per an SEC filing.
+## Unusual Whales (962 likes)
+BREAKING: Trump is said to have written directly to the Fed board to push for lower interest rates ahead of Wednesday’s decision, per NYT
+Why it matters: Political pressure on the Fed board to lower rates ahead of the rate decision impacts monetary policy expectations.
+Watch: Rates, US Dollar, Equities
+https://x.com/unusual_whales/status/2130525921757315074
 
-Their special committees couldn't agree on terms, including valuation.
+## Unusual Whales (126 likes)
+GameStop, $GME, dumped its entire Bitcoin stash, per its 10-Q.
 
-It would have been the biggest corporate deal ever. Reports had pointed to a deal by Christmas.
-Why it matters: Canceled megamerger halts massive corporate combination between Tesla and SpaceX.
-Watch: TSLA
-https://x.com/unusual_whales/status/2129978762339201043
+It sold about 3,858 Bitcoin for $328.7 million, at about $85,200 each. That's nearly 20% below what it paid, but nearly double today's price.
+Why it matters: GameStop offloading its entire Bitcoin stash creates notable spot crypto supply and impacts retail sentiment.
+Watch: Crypto, Bitcoin, GME
+https://x.com/unusual_whales/status/2130627770203979960
 
-## Unusual Whales (2,898 likes)
-Nvidia, $NVDA, made a "secret agreement" with Beijing in 2020 that helped Chinese state-controlled companies get around US export controls and buy thousands of its chips, per CBS.
+## Zero Hedge (177 likes)
+FOMC Preview: The Hike Is A Given, January Is A Coin Toss, And Thursday's CPI Outranks Them Both https://t.co/V8fkodBc9F
+Why it matters: FOMC preview highlighting an expected rate hike and upcoming CPI data sets the tone for macro direction.
+Watch: Rates, Bonds, Equities, CPI
+https://x.com/zerohedge/status/2130514642824724518
 
-The deal was tied to China approving Nvidia's $7 billion purchase of Mellanox.
-Why it matters: Allegations of a secret 2020 agreement with Beijing increase geopolitical and regulatory scrutiny on chip exports.
-Watch: NVDA, semiconductors
-https://x.com/unusual_whales/status/2129988558366888060
+## Unusual Whales (3,443 likes)
+Nvidia, $NVDA, admits its SEC filings on Jensen Huang's $26 billion in stock were wrong, per FORTUNE
 
-## Unusual Whales (1,147 likes)
-The New York Stock Exchange and Nasdaq has begun 23-hour trading, 5 days a week.
-Why it matters: NYSE and Nasdaq expansion to 23-hour trading alters liquidity dynamics and overnight market structure.
-Watch: Broad equities, market makers
-https://x.com/unusual_whales/status/2130060061607387267
+They said the LLCs holding it were owned by his family trust. They're actually owned by new trusts built to cut his estate tax bill, per NYT.
+Why it matters: Nvidia reporting errors in SEC filings regarding Jensen Huang's massive stock holdings and trust structures.
+Watch: NVDA, Semiconductors
+https://x.com/unusual_whales/status/2130356482516636041
 
-## Unusual Whales (2,359 likes)
-Morgan Stanley's Mike Wilson is doubling down: the stock correction that began in June is over.
+## Unusual Whales (5,990 likes)
+BREAKING: NYC Mayor Zohran Mamdani wants to raise the city income tax on millionaires.
 
-He says Wednesday's Fed meeting is likely to "reverse the negative sentiment" and fuel a year-end rally.
+Those making $1 million to $2.5 million would go from 3.876% to 5.876%. Over $2.5 million, 6.876%.
 
-"We think it resolves in a bullish direction."
-Why it matters: Morgan Stanley's Mike Wilson expects upcoming Fed meeting to reverse sentiment and spark a year-end rally.
-Watch: S&P 500, broad equities
-https://x.com/unusual_whales/status/2129983075304276441
-
-## Unusual Whales (648 likes)
-Trump says the US will be "forced" to move troops out of Asia, Europe, Africa and elsewhere "if the Democrats force a shutdown."
-
-Funding runs out Friday. Democrats want limits on Iran war funding in any deal.
-Why it matters: Threat of government shutdown and potential global troop pullbacks adds fiscal and geopolitical risk.
-Watch: Broad equities, US dollar, US Treasuries
-https://x.com/unusual_whales/status/2130007603539525965
-
-## Unusual Whales (1,564 likes)
-Accenture, $ACN, has fired its Americas CEO John Walsh for cause after an outside review found an undisclosed personal relationship with an employee, per an SEC filing.
-
-He gets no severance and forfeits his unvested stock.
-Why it matters: Accenture fires Americas CEO for cause, impacting executive stability and unvested stock forfeiture.
-Watch: ACN
-https://x.com/unusual_whales/status/2130052479811510395
-
-## Unusual Whales (2,018 likes)
-Mexico is raising its minimum wage 10.5% for 2027, to 10,588 pesos (about $535) a month, per Reuters.
-
-The minimum wage nearly quadrupled between 2018 and 2026. Businesses warn the hikes could fuel inflation and hurt hiring.
-Why it matters: Mexico's significant minimum wage hike risks fueling inflation pressures and impacting corporate margins.
-Watch: Mexican Peso, cross-border operations
-https://x.com/unusual_whales/status/2130037380099011051
-
-## Zero Hedge (175 likes)
-*RBA LEAVES CASH RATE TARGET AT 4.85%; EST. 4.85%
-Why it matters: Reserve Bank of Australia leaves cash rate target unchanged at 4.85%, meeting expectations.
-Watch: AUD, Australian rates
-https://x.com/zerohedge/status/2130142924839272543
+He says it'd raise more than $8 billion a year, but Albany has to approve it.
+Why it matters: Proposed high-income tax hikes in NYC could accelerate corporate and high-earner outflows.
+Watch: Municipal bonds, NYC real estate, Regional financial services
+https://x.com/unusual_whales/status/2130348429675012308

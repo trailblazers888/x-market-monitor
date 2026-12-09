@@ -1,0 +1,57 @@
+{
+  "generated_at_utc": "2026-12-09T11:51:06+00:00",
+  "window_hours": 30,
+  "accounts": [
+    "Elon Musk",
+    "Bill Ackman",
+    "Unusual Whales",
+    "Zero Hedge",
+    "Ray Dalio",
+    "Michael Burry"
+  ],
+  "ai_filtered": true,
+  "summary": "Markets brace for the upcoming FOMC rate decision and political pressure on the Federal Reserve, alongside ongoing sector-specific developments in AI, tech, and crypto.",
+  "notes": [],
+  "picks": [
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: Trump is said to have written directly to the Fed board to push for lower interest rates ahead of Wednesday’s decision, per NYT",
+      "likes": 962,
+      "url": "https://x.com/unusual_whales/status/2130525921757315074",
+      "why": "Political pressure on the Fed board to lower rates ahead of the rate decision impacts monetary policy expectations.",
+      "watch": "Rates, US Dollar, Equities"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "GameStop, $GME, dumped its entire Bitcoin stash, per its 10-Q.\n\nIt sold about 3,858 Bitcoin for $328.7 million, at about $85,200 each. That's nearly 20% below what it paid, but nearly double today's price.",
+      "likes": 126,
+      "url": "https://x.com/unusual_whales/status/2130627770203979960",
+      "why": "GameStop offloading its entire Bitcoin stash creates notable spot crypto supply and impacts retail sentiment.",
+      "watch": "Crypto, Bitcoin, GME"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "FOMC Preview: The Hike Is A Given, January Is A Coin Toss, And Thursday's CPI Outranks Them Both https://t.co/V8fkodBc9F",
+      "likes": 177,
+      "url": "https://x.com/zerohedge/status/2130514642824724518",
+      "why": "FOMC preview highlighting an expected rate hike and upcoming CPI data sets the tone for macro direction.",
+      "watch": "Rates, Bonds, Equities, CPI"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Nvidia, $NVDA, admits its SEC filings on Jensen Huang's $26 billion in stock were wrong, per FORTUNE\n\nThey said the LLCs holding it were owned by his family trust. They're actually owned by new trusts built to cut his estate tax bill, per NYT.",
+      "likes": 3443,
+      "url": "https://x.com/unusual_whales/status/2130356482516636041",
+      "why": "Nvidia reporting errors in SEC filings regarding Jensen Huang's massive stock holdings and trust structures.",
+      "watch": "NVDA, Semiconductors"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: NYC Mayor Zohran Mamdani wants to raise the city income tax on millionaires.\n\nThose making $1 million to $2.5 million would go from 3.876% to 5.876%. Over $2.5 million, 6.876%.\n\nHe says it'd raise more than $8 billion a year, but Albany has to approve it.",
+      "likes": 5990,
+      "url": "https://x.com/unusual_whales/status/2130348429675012308",
+      "why": "Proposed high-income tax hikes in NYC could accelerate corporate and high-earner outflows.",
+      "watch": "Municipal bonds, NYC real estate, Regional financial services"
+    }
+  ]
+}
