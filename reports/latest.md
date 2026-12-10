@@ -1,42 +1,70 @@
-# X Market Monitor - 2026-12-09 (UTC)
+# X Market Monitor - 2026-12-10 (UTC)
 
-Themes: Markets brace for the upcoming FOMC rate decision and political pressure on the Federal Reserve, alongside ongoing sector-specific developments in AI, tech, and crypto.
+Note: AI filter unavailable (Gemini API failed (gemini-3.6-flash HTTP 503)). Showing top posts by likes instead.
 
+## Elon Musk (14,459 likes)
+Neuralink documentary by Ashlee Vance
+https://x.com/elonmusk/status/2130705554733682972
 
-## Unusual Whales (962 likes)
-BREAKING: Trump is said to have written directly to the Fed board to push for lower interest rates ahead of Wednesday’s decision, per NYT
-Why it matters: Political pressure on the Fed board to lower rates ahead of the rate decision impacts monetary policy expectations.
-Watch: Rates, US Dollar, Equities
-https://x.com/unusual_whales/status/2130525921757315074
+## Elon Musk (12,146 likes)
+Tesla FSD allows you to arrive at your destination with no driver fatigue. It’s a big deal.
+https://x.com/elonmusk/status/2130959696656031982
 
-## Unusual Whales (126 likes)
-GameStop, $GME, dumped its entire Bitcoin stash, per its 10-Q.
+## Unusual Whales (10,320 likes)
+BREAKING: The House just unanimously passed a bill to ban Chinese cars from the US until at least 2042.
 
-It sold about 3,858 Bitcoin for $328.7 million, at about $85,200 each. That's nearly 20% below what it paid, but nearly double today's price.
-Why it matters: GameStop offloading its entire Bitcoin stash creates notable spot crypto supply and impacts retail sentiment.
-Watch: Crypto, Bitcoin, GME
-https://x.com/unusual_whales/status/2130627770203979960
+It would bar the import, sale and US manufacturing of China-linked vehicles.
+https://x.com/unusual_whales/status/2130775540969930971
 
-## Zero Hedge (177 likes)
-FOMC Preview: The Hike Is A Given, January Is A Coin Toss, And Thursday's CPI Outranks Them Both https://t.co/V8fkodBc9F
-Why it matters: FOMC preview highlighting an expected rate hike and upcoming CPI data sets the tone for macro direction.
-Watch: Rates, Bonds, Equities, CPI
-https://x.com/zerohedge/status/2130514642824724518
+## Bill Ackman (9,201 likes)
+Marco Rubio on socialism. An important listen.
+https://x.com/BillAckman/status/2130849702245515544
 
-## Unusual Whales (3,443 likes)
-Nvidia, $NVDA, admits its SEC filings on Jensen Huang's $26 billion in stock were wrong, per FORTUNE
+## Bill Ackman (9,072 likes)
+Am important must listen for all of us.
+https://x.com/BillAckman/status/2130667000288710979
 
-They said the LLCs holding it were owned by his family trust. They're actually owned by new trusts built to cut his estate tax bill, per NYT.
-Why it matters: Nvidia reporting errors in SEC filings regarding Jensen Huang's massive stock holdings and trust structures.
-Watch: NVDA, Semiconductors
-https://x.com/unusual_whales/status/2130356482516636041
+## Unusual Whales (4,172 likes)
+BREAKING: Representative Ro Khanna says he's open to amending the Constitution so naturalized citizens like NYC Mayor Zohran Mamdani could run for president.
 
-## Unusual Whales (5,990 likes)
-BREAKING: NYC Mayor Zohran Mamdani wants to raise the city income tax on millionaires.
+"I'd be open to that. I mean, I think there has to be some requirement."
+https://x.com/unusual_whales/status/2130823072051831215
 
-Those making $1 million to $2.5 million would go from 3.876% to 5.876%. Over $2.5 million, 6.876%.
+## Michael Burry (1,090 likes)
+This is billed as just a delay. Halt is true but a strong connotation relative to what is happening.
 
-He says it'd raise more than $8 billion a year, but Albany has to approve it.
-Why it matters: Proposed high-income tax hikes in NYC could accelerate corporate and high-earner outflows.
-Watch: Municipal bonds, NYC real estate, Regional financial services
-https://x.com/unusual_whales/status/2130348429675012308
+Nevertheless, this points to the rapidly tightening lending environment in the data center space. Which is big news.
+https://x.com/michaeljburry/status/2131006376268726601
+
+## Zero Hedge (1,060 likes)
+CPI -0.1% MoM, Exp -0.1%
+CPI Core 0.2% MoM, Exp. 0.2%
+
+CPI 3.7% YoY, Exp. 3.7%
+CPI Core 2.9% YoY, Exp. 2.9%
+https://x.com/zerohedge/status/2131018683573297480
+
+## Ray Dalio (929 likes)
+Wow! Congratulations and thanks, Toto. Congratulations on winning both of F1's best team and best driver awards for Mercedes and thanks for the mind-boggling ride on the F1 track before this week’s F1 race in Abu Dhabi.
+
+From this experience, I now get what it takes to be a winner in your domain. I also found our conversation on what it takes to build a winning team across domains to be great because it made clear what it takes to be a winner.
+
+Y
+https://x.com/RayDalio/status/2130703144032067771
+
+## Michael Burry (786 likes)
+This is the math that’s freaking out encryption experts
+The NSA is urging developers to adopt quantum-resistant encryption. But the more immediate threat is AI
+
+ https://t.co/gVO77zTPnf
+https://x.com/michaeljburry/status/2130883356304740446
+
+## Ray Dalio (383 likes)
+If you know that you are blind, you can figure out a way to see, whereas if you don’t know that you’re blind, you will continue to bump into your problems. #principleoftheday https://t.co/EAmilgmGrN
+https://x.com/RayDalio/status/2130768304415342977
+
+## Zero Hedge (211 likes)
+CPI summary
+
+Headline CPI decreased 0.1% MoM, as expected, after rising 0.4% in October and 0.6% in September. Over the last 12 months, the all items index increased 3.7%, as expected. Headline Highlights: The energy index declined 4.6% MoM following a 0.7% increase in October. The index for gasoline fell 8.6% in November and was the largest contributor to the monthly all items decrease, more than offsetting increases in other major indexes. The 
+https://x.com/zerohedge/status/2131024407065681981

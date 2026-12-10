@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T11:51:06+00:00",
+  "generated_at_utc": "2026-12-10T14:42:26+00:00",
   "window_hours": 30,
   "accounts": [
     "Elon Musk",
@@ -9,49 +9,83 @@
     "Ray Dalio",
     "Michael Burry"
   ],
-  "ai_filtered": true,
-  "summary": "Markets brace for the upcoming FOMC rate decision and political pressure on the Federal Reserve, alongside ongoing sector-specific developments in AI, tech, and crypto.",
-  "notes": [],
+  "ai_filtered": false,
+  "summary": "",
+  "notes": [
+    "AI filter unavailable (Gemini API failed (gemini-3.6-flash HTTP 503)). Showing top posts by likes instead."
+  ],
   "picks": [
     {
-      "name": "Unusual Whales",
-      "text": "BREAKING: Trump is said to have written directly to the Fed board to push for lower interest rates ahead of Wednesday’s decision, per NYT",
-      "likes": 962,
-      "url": "https://x.com/unusual_whales/status/2130525921757315074",
-      "why": "Political pressure on the Fed board to lower rates ahead of the rate decision impacts monetary policy expectations.",
-      "watch": "Rates, US Dollar, Equities"
+      "name": "Elon Musk",
+      "text": "Neuralink documentary by Ashlee Vance",
+      "likes": 14459,
+      "url": "https://x.com/elonmusk/status/2130705554733682972"
+    },
+    {
+      "name": "Elon Musk",
+      "text": "Tesla FSD allows you to arrive at your destination with no driver fatigue. It’s a big deal.",
+      "likes": 12146,
+      "url": "https://x.com/elonmusk/status/2130959696656031982"
     },
     {
       "name": "Unusual Whales",
-      "text": "GameStop, $GME, dumped its entire Bitcoin stash, per its 10-Q.\n\nIt sold about 3,858 Bitcoin for $328.7 million, at about $85,200 each. That's nearly 20% below what it paid, but nearly double today's price.",
-      "likes": 126,
-      "url": "https://x.com/unusual_whales/status/2130627770203979960",
-      "why": "GameStop offloading its entire Bitcoin stash creates notable spot crypto supply and impacts retail sentiment.",
-      "watch": "Crypto, Bitcoin, GME"
+      "text": "BREAKING: The House just unanimously passed a bill to ban Chinese cars from the US until at least 2042.\n\nIt would bar the import, sale and US manufacturing of China-linked vehicles.",
+      "likes": 10320,
+      "url": "https://x.com/unusual_whales/status/2130775540969930971"
+    },
+    {
+      "name": "Bill Ackman",
+      "text": "Marco Rubio on socialism. An important listen.",
+      "likes": 9201,
+      "url": "https://x.com/BillAckman/status/2130849702245515544"
+    },
+    {
+      "name": "Bill Ackman",
+      "text": "Am important must listen for all of us.",
+      "likes": 9072,
+      "url": "https://x.com/BillAckman/status/2130667000288710979"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: Representative Ro Khanna says he's open to amending the Constitution so naturalized citizens like NYC Mayor Zohran Mamdani could run for president.\n\n\"I'd be open to that. I mean, I think there has to be some requirement.\"",
+      "likes": 4172,
+      "url": "https://x.com/unusual_whales/status/2130823072051831215"
+    },
+    {
+      "name": "Michael Burry",
+      "text": "This is billed as just a delay. Halt is true but a strong connotation relative to what is happening.\n\nNevertheless, this points to the rapidly tightening lending environment in the data center space. Which is big news.",
+      "likes": 1090,
+      "url": "https://x.com/michaeljburry/status/2131006376268726601"
     },
     {
       "name": "Zero Hedge",
-      "text": "FOMC Preview: The Hike Is A Given, January Is A Coin Toss, And Thursday's CPI Outranks Them Both https://t.co/V8fkodBc9F",
-      "likes": 177,
-      "url": "https://x.com/zerohedge/status/2130514642824724518",
-      "why": "FOMC preview highlighting an expected rate hike and upcoming CPI data sets the tone for macro direction.",
-      "watch": "Rates, Bonds, Equities, CPI"
+      "text": "CPI -0.1% MoM, Exp -0.1%\nCPI Core 0.2% MoM, Exp. 0.2%\n\nCPI 3.7% YoY, Exp. 3.7%\nCPI Core 2.9% YoY, Exp. 2.9%",
+      "likes": 1060,
+      "url": "https://x.com/zerohedge/status/2131018683573297480"
     },
     {
-      "name": "Unusual Whales",
-      "text": "Nvidia, $NVDA, admits its SEC filings on Jensen Huang's $26 billion in stock were wrong, per FORTUNE\n\nThey said the LLCs holding it were owned by his family trust. They're actually owned by new trusts built to cut his estate tax bill, per NYT.",
-      "likes": 3443,
-      "url": "https://x.com/unusual_whales/status/2130356482516636041",
-      "why": "Nvidia reporting errors in SEC filings regarding Jensen Huang's massive stock holdings and trust structures.",
-      "watch": "NVDA, Semiconductors"
+      "name": "Ray Dalio",
+      "text": "Wow! Congratulations and thanks, Toto. Congratulations on winning both of F1's best team and best driver awards for Mercedes and thanks for the mind-boggling ride on the F1 track before this week’s F1 race in Abu Dhabi.\n\nFrom this experience, I now get what it takes to be a winner in your domain. I also found our conversation on what it takes to build a winning team across domains to be great because it made clear what it takes to be a winner.\n\nY",
+      "likes": 929,
+      "url": "https://x.com/RayDalio/status/2130703144032067771"
     },
     {
-      "name": "Unusual Whales",
-      "text": "BREAKING: NYC Mayor Zohran Mamdani wants to raise the city income tax on millionaires.\n\nThose making $1 million to $2.5 million would go from 3.876% to 5.876%. Over $2.5 million, 6.876%.\n\nHe says it'd raise more than $8 billion a year, but Albany has to approve it.",
-      "likes": 5990,
-      "url": "https://x.com/unusual_whales/status/2130348429675012308",
-      "why": "Proposed high-income tax hikes in NYC could accelerate corporate and high-earner outflows.",
-      "watch": "Municipal bonds, NYC real estate, Regional financial services"
+      "name": "Michael Burry",
+      "text": "This is the math that’s freaking out encryption experts\nThe NSA is urging developers to adopt quantum-resistant encryption. But the more immediate threat is AI\n\n https://t.co/gVO77zTPnf",
+      "likes": 786,
+      "url": "https://x.com/michaeljburry/status/2130883356304740446"
+    },
+    {
+      "name": "Ray Dalio",
+      "text": "If you know that you are blind, you can figure out a way to see, whereas if you don’t know that you’re blind, you will continue to bump into your problems. #principleoftheday https://t.co/EAmilgmGrN",
+      "likes": 383,
+      "url": "https://x.com/RayDalio/status/2130768304415342977"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "CPI summary\n\nHeadline CPI decreased 0.1% MoM, as expected, after rising 0.4% in October and 0.6% in September. Over the last 12 months, the all items index increased 3.7%, as expected. Headline Highlights: The energy index declined 4.6% MoM following a 0.7% increase in October. The index for gasoline fell 8.6% in November and was the largest contributor to the monthly all items decrease, more than offsetting increases in other major indexes. The ",
+      "likes": 211,
+      "url": "https://x.com/zerohedge/status/2131024407065681981"
     }
   ]
 }
