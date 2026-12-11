@@ -1,0 +1,81 @@
+{
+  "generated_at_utc": "2026-12-11T15:32:05+00:00",
+  "window_hours": 30,
+  "accounts": [
+    "Elon Musk",
+    "Bill Ackman",
+    "Unusual Whales",
+    "Zero Hedge",
+    "Ray Dalio",
+    "Michael Burry"
+  ],
+  "ai_filtered": true,
+  "summary": "Markets navigate growing concerns over a potential Fed policy error, falling commodity and oil prices driven by Middle East de-escalation hopes, and ongoing tech sector volatility.",
+  "notes": [],
+  "picks": [
+    {
+      "name": "Zero Hedge",
+      "text": "Goldman: Policy Error\n\n\"The Fed is acting off data that has remained robust, but this feels a little backward-looking given what asset prices are telling us elsewhere. Since the September FOMC, 5y breakevens are 23bp lower, the GSCI is down 13%, SOX is down 18% and cyclicals have underperformed staples by 10%... it all points to slower growth ahead. For now, though, the Fed is willing to keep tightening until something breaks or inflation prints ",
+      "likes": 486,
+      "url": "https://x.com/zerohedge/status/2131385155155558679",
+      "why": "Goldman highlights a potential Fed policy error as tightening clashes with slowing cyclical data.",
+      "watch": "S&P 500, US Rates, Cyclicals"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Brent Plunges Below $85 As Political Shifts In US And Israel Fuel De-Escalation Hopes  https://t.co/ofjKx8LyLS",
+      "likes": 170,
+      "url": "https://x.com/zerohedge/status/2131364737292095560",
+      "why": "Brent crude drops below $85 on geopolitical de-escalation hopes in the US and Israel.",
+      "watch": "Oil, Energy sector, Brent"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Nvidia's collapse accounts for more than 40% of the S&P 500's slide from its October record: BBG",
+      "likes": 748,
+      "url": "https://x.com/zerohedge/status/2131383100290609353",
+      "why": "Nvidia's sharp pullback accounts for a major share of the S&P 500's recent slide.",
+      "watch": "Nvidia, S&P 500, Tech sector"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Traders now see a 69% chance the Fed hikes rates again in January, up from about 52% before Wednesday's hike, per Polymarket.\n\n17 of 18 Fed officials see rates at 4.63% or higher by the end of 2027. https://t.co/8IpyV4tk6k",
+      "likes": 173,
+      "url": "https://x.com/unusual_whales/status/2131250555620397349",
+      "why": "Traders adjust rate hike expectations following shifting Fed commentary and pricing data.",
+      "watch": "Fed Funds Futures, US Dollar, Treasuries"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "GameStop, $GME, filed to sell up to 600 million new shares, more than the roughly 504 million it has now.\n\nAt Thursday's close, that's about $15 billion. Proceeds may help fund its proposed eBay, $EBAY, acquisition, per Bloomberg",
+      "likes": 1323,
+      "url": "https://x.com/unusual_whales/status/2131167086974235100",
+      "why": "GameStop files for a massive share sale to potentially fund an acquisition.",
+      "watch": "GME, EBAY"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "*DELL SHARES FALL 8.8%, ADDING TO PRIOR DAY'S DROP OF 7.9%",
+      "likes": 161,
+      "url": "https://x.com/zerohedge/status/2131399549885235476",
+      "why": "Dell shares experience sharp back-to-back losses amid sector pressures.",
+      "watch": "DELL, Hardware tech"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Principal Financial Heads For Worst Week Since Covid Crash As Cyber Incident Locks Millions Out Of 401(k)s https://t.co/Bxv6EQxKMq",
+      "likes": 196,
+      "url": "https://x.com/zerohedge/status/2131382857587130559",
+      "why": "Principal Financial faces severe operational headwinds following a cyber incident locking 401(k)s.",
+      "watch": "Principal Financial, Financials"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "US NatGas Surges As Cold Forecasts Squeeze Most Bearish Positioning Since COVID  https://t.co/VfgmTjWMF7",
+      "likes": 70,
+      "url": "https://x.com/zerohedge/status/2131376064597303343",
+      "why": "US natural gas surges sharply on cold weather forecasts squeezing bearish positioning.",
+      "watch": "Natural Gas, Commodities"
+    }
+  ]
+}

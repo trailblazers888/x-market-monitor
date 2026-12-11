@@ -1,70 +1,58 @@
-# X Market Monitor - 2026-12-10 (UTC)
+# X Market Monitor - 2026-12-11 (UTC)
 
-Note: AI filter unavailable (Gemini API failed (gemini-3.6-flash HTTP 503)). Showing top posts by likes instead.
+Themes: Markets navigate growing concerns over a potential Fed policy error, falling commodity and oil prices driven by Middle East de-escalation hopes, and ongoing tech sector volatility.
 
-## Elon Musk (14,459 likes)
-Neuralink documentary by Ashlee Vance
-https://x.com/elonmusk/status/2130705554733682972
 
-## Elon Musk (12,146 likes)
-Tesla FSD allows you to arrive at your destination with no driver fatigue. It’s a big deal.
-https://x.com/elonmusk/status/2130959696656031982
+## Zero Hedge (486 likes)
+Goldman: Policy Error
 
-## Unusual Whales (10,320 likes)
-BREAKING: The House just unanimously passed a bill to ban Chinese cars from the US until at least 2042.
+"The Fed is acting off data that has remained robust, but this feels a little backward-looking given what asset prices are telling us elsewhere. Since the September FOMC, 5y breakevens are 23bp lower, the GSCI is down 13%, SOX is down 18% and cyclicals have underperformed staples by 10%... it all points to slower growth ahead. For now, though, the Fed is willing to keep tightening until something breaks or inflation prints 
+Why it matters: Goldman highlights a potential Fed policy error as tightening clashes with slowing cyclical data.
+Watch: S&P 500, US Rates, Cyclicals
+https://x.com/zerohedge/status/2131385155155558679
 
-It would bar the import, sale and US manufacturing of China-linked vehicles.
-https://x.com/unusual_whales/status/2130775540969930971
+## Zero Hedge (170 likes)
+Brent Plunges Below $85 As Political Shifts In US And Israel Fuel De-Escalation Hopes  https://t.co/ofjKx8LyLS
+Why it matters: Brent crude drops below $85 on geopolitical de-escalation hopes in the US and Israel.
+Watch: Oil, Energy sector, Brent
+https://x.com/zerohedge/status/2131364737292095560
 
-## Bill Ackman (9,201 likes)
-Marco Rubio on socialism. An important listen.
-https://x.com/BillAckman/status/2130849702245515544
+## Zero Hedge (748 likes)
+Nvidia's collapse accounts for more than 40% of the S&P 500's slide from its October record: BBG
+Why it matters: Nvidia's sharp pullback accounts for a major share of the S&P 500's recent slide.
+Watch: Nvidia, S&P 500, Tech sector
+https://x.com/zerohedge/status/2131383100290609353
 
-## Bill Ackman (9,072 likes)
-Am important must listen for all of us.
-https://x.com/BillAckman/status/2130667000288710979
+## Unusual Whales (173 likes)
+Traders now see a 69% chance the Fed hikes rates again in January, up from about 52% before Wednesday's hike, per Polymarket.
 
-## Unusual Whales (4,172 likes)
-BREAKING: Representative Ro Khanna says he's open to amending the Constitution so naturalized citizens like NYC Mayor Zohran Mamdani could run for president.
+17 of 18 Fed officials see rates at 4.63% or higher by the end of 2027. https://t.co/8IpyV4tk6k
+Why it matters: Traders adjust rate hike expectations following shifting Fed commentary and pricing data.
+Watch: Fed Funds Futures, US Dollar, Treasuries
+https://x.com/unusual_whales/status/2131250555620397349
 
-"I'd be open to that. I mean, I think there has to be some requirement."
-https://x.com/unusual_whales/status/2130823072051831215
+## Unusual Whales (1,323 likes)
+GameStop, $GME, filed to sell up to 600 million new shares, more than the roughly 504 million it has now.
 
-## Michael Burry (1,090 likes)
-This is billed as just a delay. Halt is true but a strong connotation relative to what is happening.
+At Thursday's close, that's about $15 billion. Proceeds may help fund its proposed eBay, $EBAY, acquisition, per Bloomberg
+Why it matters: GameStop files for a massive share sale to potentially fund an acquisition.
+Watch: GME, EBAY
+https://x.com/unusual_whales/status/2131167086974235100
 
-Nevertheless, this points to the rapidly tightening lending environment in the data center space. Which is big news.
-https://x.com/michaeljburry/status/2131006376268726601
+## Zero Hedge (161 likes)
+*DELL SHARES FALL 8.8%, ADDING TO PRIOR DAY'S DROP OF 7.9%
+Why it matters: Dell shares experience sharp back-to-back losses amid sector pressures.
+Watch: DELL, Hardware tech
+https://x.com/zerohedge/status/2131399549885235476
 
-## Zero Hedge (1,060 likes)
-CPI -0.1% MoM, Exp -0.1%
-CPI Core 0.2% MoM, Exp. 0.2%
+## Zero Hedge (196 likes)
+Principal Financial Heads For Worst Week Since Covid Crash As Cyber Incident Locks Millions Out Of 401(k)s https://t.co/Bxv6EQxKMq
+Why it matters: Principal Financial faces severe operational headwinds following a cyber incident locking 401(k)s.
+Watch: Principal Financial, Financials
+https://x.com/zerohedge/status/2131382857587130559
 
-CPI 3.7% YoY, Exp. 3.7%
-CPI Core 2.9% YoY, Exp. 2.9%
-https://x.com/zerohedge/status/2131018683573297480
-
-## Ray Dalio (929 likes)
-Wow! Congratulations and thanks, Toto. Congratulations on winning both of F1's best team and best driver awards for Mercedes and thanks for the mind-boggling ride on the F1 track before this week’s F1 race in Abu Dhabi.
-
-From this experience, I now get what it takes to be a winner in your domain. I also found our conversation on what it takes to build a winning team across domains to be great because it made clear what it takes to be a winner.
-
-Y
-https://x.com/RayDalio/status/2130703144032067771
-
-## Michael Burry (786 likes)
-This is the math that’s freaking out encryption experts
-The NSA is urging developers to adopt quantum-resistant encryption. But the more immediate threat is AI
-
- https://t.co/gVO77zTPnf
-https://x.com/michaeljburry/status/2130883356304740446
-
-## Ray Dalio (383 likes)
-If you know that you are blind, you can figure out a way to see, whereas if you don’t know that you’re blind, you will continue to bump into your problems. #principleoftheday https://t.co/EAmilgmGrN
-https://x.com/RayDalio/status/2130768304415342977
-
-## Zero Hedge (211 likes)
-CPI summary
-
-Headline CPI decreased 0.1% MoM, as expected, after rising 0.4% in October and 0.6% in September. Over the last 12 months, the all items index increased 3.7%, as expected. Headline Highlights: The energy index declined 4.6% MoM following a 0.7% increase in October. The index for gasoline fell 8.6% in November and was the largest contributor to the monthly all items decrease, more than offsetting increases in other major indexes. The 
-https://x.com/zerohedge/status/2131024407065681981
+## Zero Hedge (70 likes)
+US NatGas Surges As Cold Forecasts Squeeze Most Bearish Positioning Since COVID  https://t.co/VfgmTjWMF7
+Why it matters: US natural gas surges sharply on cold weather forecasts squeezing bearish positioning.
+Watch: Natural Gas, Commodities
+https://x.com/zerohedge/status/2131376064597303343
