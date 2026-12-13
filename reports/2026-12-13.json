@@ -1,0 +1,57 @@
+{
+  "generated_at_utc": "2026-12-13T13:42:55+00:00",
+  "window_hours": 30,
+  "accounts": [
+    "Elon Musk",
+    "Bill Ackman",
+    "Unusual Whales",
+    "Zero Hedge",
+    "Ray Dalio",
+    "Michael Burry"
+  ],
+  "ai_filtered": true,
+  "summary": "Markets absorb labor market impacts from AI adoption, central bank policy shifts, and geopolitical and energy market updates.",
+  "notes": [],
+  "picks": [
+    {
+      "name": "Unusual Whales",
+      "text": "Goldman Sachs has tracked 208,000 layoffs blamed on AI since May 2023, hitting marketing, graphic design, customer service and tech hardest.\n\nUS call center jobs are 39% below trend.\n\nBut data center construction has added 319,000 jobs above trend since 2022.",
+      "likes": 1543,
+      "url": "https://x.com/unusual_whales/status/2131917267311165488",
+      "why": "Highlights massive AI-driven job displacement alongside robust data center construction growth.",
+      "watch": "Tech, labor, real estate, data centers"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Every Oil Shock Like This One Ended With Demand Breaking - And The Fed Just Hiked Into Another https://t.co/EDVbe929U8",
+      "likes": 289,
+      "url": "https://x.com/zerohedge/status/2131924677480140897",
+      "why": "Connects oil shocks, demand destruction risks, and aggressive Federal Reserve rate actions.",
+      "watch": "Oil, commodities, Fed policy, broader equities"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "JUST IN: Trump signs 3-month funding stopgap to avoid holiday shutdown",
+      "likes": 1654,
+      "url": "https://x.com/unusual_whales/status/2131838287518285827",
+      "why": "Passage of funding stopgap averts a short-term government shutdown, removing immediate fiscal uncertainty.",
+      "watch": "US Treasuries, broad market indices"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Headcount in junior roles is down 7.4% since ChatGPT launch\nHeadcount in senior roles is up 1.4% https://t.co/7moRqZwgkJ",
+      "likes": 654,
+      "url": "https://x.com/zerohedge/status/2131971823705186679",
+      "why": "Data shows tangible structural shifts in corporate headcount, reducing junior roles post-ChatGPT.",
+      "watch": "Tech sector, corporate productivity, labor"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Built For 400,000 Barrels, Moving 100,000 At Most: The Pipeline That Exposes Venezuela's Comeback Hype https://t.co/KZbpl6MkBo",
+      "likes": 64,
+      "url": "https://x.com/zerohedge/status/2132088255726158169",
+      "why": "Exposes significant limits on Venezuelan oil production capacity relative to hype.",
+      "watch": "Crude oil, energy sector"
+    }
+  ]
+}

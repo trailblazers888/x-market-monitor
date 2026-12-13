@@ -1,44 +1,39 @@
-# X Market Monitor - 2026-12-12 (UTC)
+# X Market Monitor - 2026-12-13 (UTC)
 
-Themes: Markets weigh AI commercialization friction, fiscal debasement hedging via gold, and systemic cybersecurity and growth headwinds across major tech and financial sectors.
+Themes: Markets absorb labor market impacts from AI adoption, central bank policy shifts, and geopolitical and energy market updates.
 
 
-## Zero Hedge (420 likes)
-"Zero Moat": OpenAI Is 42% Behind Its Business Revenue Target As Top Customers Slash Spending On Its New Model By 95% https://t.co/3aycCAItml
-Why it matters: OpenAI missing revenue targets and facing steep customer spending cuts signals potential overvaluation and slower monetization for the generative AI boom.
-Watch: OpenAI, AI infrastructure, tech sector
-https://x.com/zerohedge/status/2131610609594573038
+## Unusual Whales (1,543 likes)
+Goldman Sachs has tracked 208,000 layoffs blamed on AI since May 2023, hitting marketing, graphic design, customer service and tech hardest.
 
-## Unusual Whales (6,857 likes)
-Texas just bought $500 million in gold bars with its rainy day fund, per Bloomberg.
+US call center jobs are 39% below trend.
 
-Comptroller Don Huffines: "I don't trust US fiat currency, and neither should anyone else. Texas needs insurance, and this gold will help protect Texans as the currency is debased."
-Why it matters: Texas shifting a massive portion of its rainy-day fund into physical gold highlights growing institutional distrust in US fiat currency and fiscal stability.
-Watch: Gold, commodities, US dollar, Treasury yields
-https://x.com/unusual_whales/status/2131457235783999590
+But data center construction has added 319,000 jobs above trend since 2022.
+Why it matters: Highlights massive AI-driven job displacement alongside robust data center construction growth.
+Watch: Tech, labor, real estate, data centers
+https://x.com/unusual_whales/status/2131917267311165488
 
-## Zero Hedge (47 likes)
-Watch: Goldman's Trading Boss Says The AI Bloodbath Is An Opportunity As $1.4 Trillion Capex Bill Comes Due https://t.co/9lnUSaTLLc
-Why it matters: Goldman Sachs highlighting the AI capital expenditure bloodbath underscores growing investor anxiety over massive corporate tech spending vs. returns.
-Watch: Semiconductors, mega-cap tech, Goldman Sachs
-https://x.com/zerohedge/status/2131757322774925545
+## Zero Hedge (289 likes)
+Every Oil Shock Like This One Ended With Demand Breaking - And The Fed Just Hiked Into Another https://t.co/EDVbe929U8
+Why it matters: Connects oil shocks, demand destruction risks, and aggressive Federal Reserve rate actions.
+Watch: Oil, commodities, Fed policy, broader equities
+https://x.com/zerohedge/status/2131924677480140897
 
-## Unusual Whales (771 likes)
-BREAKING: Trend-following funds are short US stocks and will keep selling unless the S&P 500 climbs above 7,400, per Wells Fargo.
+## Unusual Whales (1,654 likes)
+JUST IN: Trump signs 3-month funding stopgap to avoid holiday shutdown
+Why it matters: Passage of funding stopgap averts a short-term government shutdown, removing immediate fiscal uncertainty.
+Watch: US Treasuries, broad market indices
+https://x.com/unusual_whales/status/2131838287518285827
 
-They dumped $4 billion of US stocks last week while buying $19 billion of European stocks.
-Why it matters: Systematic trend-following funds being heavily short US stocks creates significant downside pressure and vulnerability unless major S&P 500 thresholds are reclaimed.
-Watch: S&P 500, US equities, trend-following CTAs
-https://x.com/unusual_whales/status/2131438109745135831
+## Zero Hedge (654 likes)
+Headcount in junior roles is down 7.4% since ChatGPT launch
+Headcount in senior roles is up 1.4% https://t.co/7moRqZwgkJ
+Why it matters: Data shows tangible structural shifts in corporate headcount, reducing junior roles post-ChatGPT.
+Watch: Tech sector, corporate productivity, labor
+https://x.com/zerohedge/status/2131971823705186679
 
-## Zero Hedge (551 likes)
-*LABOR DEPT. PROBING CYBER INCIDENT AT PRINCIPAL FINANCIAL: CNN
-Why it matters: Labor Department probing a cyber incident locking millions out of 401(k)s highlights growing systemic operational and cyber risks in financial retirement infrastructure.
-Watch: Principal Financial, retirement assets, financial sector
-https://x.com/zerohedge/status/2131572376517447806
-
-## Unusual Whales (1,344 likes)
-BREAKING: OpenAI is looking to IPO in early 2027, per BI
-Why it matters: OpenAI targeting an early 2027 IPO marks a major upcoming liquidity event that will reshape private AI valuations and public tech market dynamics.
-Watch: Tech IPO pipeline, venture capital, AI sector
-https://x.com/unusual_whales/status/2131510508708831275
+## Zero Hedge (64 likes)
+Built For 400,000 Barrels, Moving 100,000 At Most: The Pipeline That Exposes Venezuela's Comeback Hype https://t.co/KZbpl6MkBo
+Why it matters: Exposes significant limits on Venezuelan oil production capacity relative to hype.
+Watch: Crude oil, energy sector
+https://x.com/zerohedge/status/2132088255726158169
