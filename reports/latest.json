@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T13:42:55+00:00",
+  "generated_at_utc": "2026-12-14T14:40:26+00:00",
   "window_hours": 30,
   "accounts": [
     "Elon Musk",
@@ -10,48 +10,72 @@
     "Michael Burry"
   ],
   "ai_filtered": true,
-  "summary": "Markets absorb labor market impacts from AI adoption, central bank policy shifts, and geopolitical and energy market updates.",
+  "summary": "Markets face headwinds from fresh China export restrictions on rare earths, regulatory pressure on Nvidia's licenses, and cooling inflation prints in Canada, while tech and AI valuations digest high-profile analyst coverage.",
   "notes": [],
   "picks": [
     {
+      "name": "Zero Hedge",
+      "text": "Nasdaq Futures Flip Red As Washington Comes For Nvidia's China Licenses; Dollar Hits 2026 High Ahead Of Oracle https://t.co/qbnDi3MeF0",
+      "likes": 124,
+      "url": "https://x.com/zerohedge/status/2132465992575942924",
+      "why": "Nvidia export restrictions and tightening trade controls directly weigh on Nasdaq futures and tech sentiment.",
+      "watch": "Nasdaq, NVDA, US Dollar"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Top Overnight News\n\nAs world leaders prepare to gather in Miami this week, China's stringent export restrictions on rare earths have sent prices soaring across advanced economies, depleted stockpiles and threatened supplies of materials essential to the AI boom: NYT\n\nPlans for military action aimed at changing Cuba's senior leadership are awaiting approval from Secretary of State Marco Rubio and President Trump: The Atlantic\n\nPresident Trump met ",
+      "likes": 176,
+      "url": "https://x.com/zerohedge/status/2132462368059777298",
+      "why": "China's rare earth export restrictions drive up costs for advanced economies and threaten essential AI hardware supplies.",
+      "watch": "Semiconductors, Tech supply chains, Commodities"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "*SAUDI ARABIA TELLS OPEC THAT CRUDE OUTPUT FELL 12% LAST MONTH",
+      "likes": 595,
+      "url": "https://x.com/zerohedge/status/2132461042559029565",
+      "why": "A sharp 12% drop in Saudi crude output reported to OPEC impacts global oil supply dynamics.",
+      "watch": "Crude oil, Energy sector, OPEC"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "*CANADIAN DOLLAR WEAKENS TO LOWEST SINCE MARCH 2025 AFTER CPI",
+      "likes": 341,
+      "url": "https://x.com/zerohedge/status/2132469321800781927",
+      "why": "Canadian dollar weakens significantly following weaker-than-expected inflation data, signaling potential policy shifts.",
+      "watch": "CAD/USD, Rates, Canadian equities"
+    },
+    {
       "name": "Unusual Whales",
-      "text": "Goldman Sachs has tracked 208,000 layoffs blamed on AI since May 2023, hitting marketing, graphic design, customer service and tech hardest.\n\nUS call center jobs are 39% below trend.\n\nBut data center construction has added 319,000 jobs above trend since 2022.",
-      "likes": 1543,
-      "url": "https://x.com/unusual_whales/status/2131917267311165488",
-      "why": "Highlights massive AI-driven job displacement alongside robust data center construction growth.",
-      "watch": "Tech, labor, real estate, data centers"
+      "text": "BREAKING: The SEC proposed scaling back the short-selling disclosure rules it adopted after the 2021 GameStop, $GME, frenzy, per Bloomberg.\n\nIt would scrap Form SHO, so funds would no longer report their own big short positions. Brokers would report totals instead, twice a month.",
+      "likes": 1498,
+      "url": "https://x.com/unusual_whales/status/2132214160742306206",
+      "why": "The SEC proposal to scale back short-selling disclosure rules and scrap Form SHO changes market transparency for institutional funds.",
+      "watch": "Hedge funds, Equities, GME"
     },
     {
       "name": "Zero Hedge",
-      "text": "Every Oil Shock Like This One Ended With Demand Breaking - And The Fed Just Hiked Into Another https://t.co/EDVbe929U8",
-      "likes": 289,
-      "url": "https://x.com/zerohedge/status/2131924677480140897",
-      "why": "Connects oil shocks, demand destruction risks, and aggressive Federal Reserve rate actions.",
-      "watch": "Oil, commodities, Fed policy, broader equities"
+      "text": "\"The Low Isn't In\": SpotGamma Sees 6,800 \"Wash-Out\" Before Any Santa Rally As Triple Witch Looms https://t.co/jpVhjasgUO",
+      "likes": 51,
+      "url": "https://x.com/zerohedge/status/2132477070991040565",
+      "why": "SpotGamma warns of a potential 6,800 wash-out drop ahead of triple witching options expiration.",
+      "watch": "S&P 500, Options volatility, VIX"
     },
     {
       "name": "Unusual Whales",
-      "text": "JUST IN: Trump signs 3-month funding stopgap to avoid holiday shutdown",
-      "likes": 1654,
-      "url": "https://x.com/unusual_whales/status/2131838287518285827",
-      "why": "Passage of funding stopgap averts a short-term government shutdown, removing immediate fiscal uncertainty.",
-      "watch": "US Treasuries, broad market indices"
+      "text": "\"Nvidia's vendor financing created a closed loop of artificial demand that was central in blowing up the AI bubble. It will be equally so in bursting it,\" per Bloomberg Opinion.\n\nNvidia had $99 billion in equity stakes across the AI ecosystem as of July, plus $25 billion more committed and $36 billion pledged to buy cloud capacity from partners.\n\nIt's put $30 billion into OpenAI and guaranteed up to $105 billion of leases for an OpenAI data cente",
+      "likes": 2119,
+      "url": "https://x.com/unusual_whales/status/2132189058247860284",
+      "why": "Scrutiny over Nvidia's vendor financing and ecosystem equity stakes highlights potential risks of an AI infrastructure bubble.",
+      "watch": "NVDA, AI ecosystem stocks, Cloud providers"
     },
     {
       "name": "Zero Hedge",
-      "text": "Headcount in junior roles is down 7.4% since ChatGPT launch\nHeadcount in senior roles is up 1.4% https://t.co/7moRqZwgkJ",
-      "likes": 654,
-      "url": "https://x.com/zerohedge/status/2131971823705186679",
-      "why": "Data shows tangible structural shifts in corporate headcount, reducing junior roles post-ChatGPT.",
-      "watch": "Tech sector, corporate productivity, labor"
-    },
-    {
-      "name": "Zero Hedge",
-      "text": "Built For 400,000 Barrels, Moving 100,000 At Most: The Pipeline That Exposes Venezuela's Comeback Hype https://t.co/KZbpl6MkBo",
-      "likes": 64,
-      "url": "https://x.com/zerohedge/status/2132088255726158169",
-      "why": "Exposes significant limits on Venezuelan oil production capacity relative to hype.",
-      "watch": "Crude oil, energy sector"
+      "text": "BP Abandons North Sea After 60 Years... Just Days Before Its Iran War Windfall Reveal https://t.co/7rhdQNeTsS",
+      "likes": 13,
+      "url": "https://x.com/zerohedge/status/2132484617395445913",
+      "why": "BP abandoning North Sea operations after 60 years marks a major shift in traditional energy asset allocations.",
+      "watch": "BP, European energy sector"
     }
   ]
 }
