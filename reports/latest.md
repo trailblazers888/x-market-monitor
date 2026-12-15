@@ -1,64 +1,60 @@
-# X Market Monitor - 2026-12-14 (UTC)
+# X Market Monitor - 2026-12-15 (UTC)
 
-Themes: Markets face headwinds from fresh China export restrictions on rare earths, regulatory pressure on Nvidia's licenses, and cooling inflation prints in Canada, while tech and AI valuations digest high-profile analyst coverage.
+Themes: Markets grapple with AI infrastructure financing questions, tech hardware valuation pressures, and macro headwinds including slowing housing and potential monetary policy tightening.
 
 
-## Zero Hedge (124 likes)
-Nasdaq Futures Flip Red As Washington Comes For Nvidia's China Licenses; Dollar Hits 2026 High Ahead Of Oracle https://t.co/qbnDi3MeF0
-Why it matters: Nvidia export restrictions and tightening trade controls directly weigh on Nasdaq futures and tech sentiment.
-Watch: Nasdaq, NVDA, US Dollar
-https://x.com/zerohedge/status/2132465992575942924
+## Unusual Whales (18 likes)
+OpenAI's first in-house AI chip, Jalapeño, reportedly delivers up to 17x the performance per watt of Nvidia's, $NVDA, Vera Rubin NVL72 on an agentic inference benchmark, per SemiAnalysis.
+Why it matters: Reports of major performance advantages for new in-house AI chips impact competitive positioning.
+Watch: NVDA, semiconductors
+https://x.com/unusual_whales/status/2132924352165539923
 
-## Zero Hedge (176 likes)
-Top Overnight News
+## Unusual Whales (221 likes)
+Nvidia, $NVDA, is down 2.2% today.
 
-As world leaders prepare to gather in Miami this week, China's stringent export restrictions on rare earths have sent prices soaring across advanced economies, depleted stockpiles and threatened supplies of materials essential to the AI boom: NYT
+Gamma exposure on NVDA is negative at every strike from $120 to $125. 
 
-Plans for military action aimed at changing Cuba's senior leadership are awaiting approval from Secretary of State Marco Rubio and President Trump: The Atlantic
+The biggest concentration is at $120, right below where the stock is trading, with -862K in total gamma exposure. https://t.co/Qa7zDT9GpD
+Why it matters: Negative gamma exposure and downward price action highlight near-term volatility and option hedging risks.
+Watch: NVDA, options market
+https://x.com/unusual_whales/status/2132908800361607343
 
-President Trump met 
-Why it matters: China's rare earth export restrictions drive up costs for advanced economies and threaten essential AI hardware supplies.
-Watch: Semiconductors, Tech supply chains, Commodities
-https://x.com/zerohedge/status/2132462368059777298
+## Unusual Whales (131 likes)
+Oracle, $ORCL, is up 10.2% today at $108.70.
 
-## Zero Hedge (595 likes)
-*SAUDI ARABIA TELLS OPEC THAT CRUDE OUTPUT FELL 12% LAST MONTH
-Why it matters: A sharp 12% drop in Saudi crude output reported to OPEC impacts global oil supply dynamics.
-Watch: Crude oil, Energy sector, OPEC
-https://x.com/zerohedge/status/2132461042559029565
+Options flow on ORCL is bullish. Net call premium has climbed to $18.5M since the open, while net put premium has fallen to -$10.6M. https://t.co/EGqeB81FpW
+Why it matters: Strong upside momentum and heavy bullish call premium indicate significant institutional interest.
+Watch: ORCL, software
+https://x.com/unusual_whales/status/2132888693031809056
 
-## Zero Hedge (341 likes)
-*CANADIAN DOLLAR WEAKENS TO LOWEST SINCE MARCH 2025 AFTER CPI
-Why it matters: Canadian dollar weakens significantly following weaker-than-expected inflation data, signaling potential policy shifts.
-Watch: CAD/USD, Rates, Canadian equities
-https://x.com/zerohedge/status/2132469321800781927
+## Unusual Whales (791 likes)
+BREAKING: Deutsche Bank says the dollar's AI-fueled run looks strikingly like its rise in the dot-com boom
+Why it matters: Macro comparison of AI-driven equity performance to the dot-com boom raises valuation concerns.
+Watch: Broad market, tech sector
+https://x.com/unusual_whales/status/2132883420623819090
 
-## Unusual Whales (1,498 likes)
-BREAKING: The SEC proposed scaling back the short-selling disclosure rules it adopted after the 2021 GameStop, $GME, frenzy, per Bloomberg.
+## Unusual Whales (346 likes)
+Stellantis plans to idle its North American vehicle assembly plants for varying periods of time to lower inventories and reduce costs, per CNBC
+Why it matters: Production halts by major automakers point to inventory overhang and demand softening.
+Watch: Stellantis, automotive sector
+https://x.com/unusual_whales/status/2132807130482630825
 
-It would scrap Form SHO, so funds would no longer report their own big short positions. Brokers would report totals instead, twice a month.
-Why it matters: The SEC proposal to scale back short-selling disclosure rules and scrap Form SHO changes market transparency for institutional funds.
-Watch: Hedge funds, Equities, GME
-https://x.com/unusual_whales/status/2132214160742306206
+## Zero Hedge (1,057 likes)
+*FED'S WILLIAMS SAYS 'SOME FURTHER TIGHTENING' NEEDED IN 2027
 
-## Zero Hedge (51 likes)
-"The Low Isn't In": SpotGamma Sees 6,800 "Wash-Out" Before Any Santa Rally As Triple Witch Looms https://t.co/jpVhjasgUO
-Why it matters: SpotGamma warns of a potential 6,800 wash-out drop ahead of triple witching options expiration.
-Watch: S&P 500, Options volatility, VIX
-https://x.com/zerohedge/status/2132477070991040565
+yes, lets crash the economy because 64GB of RAM is $1500
+Why it matters: Fed commentary regarding further monetary tightening poses downside risks to equities and liquidity.
+Watch: Interest rates, broader equity indices
+https://x.com/zerohedge/status/2132902593357820105
 
-## Unusual Whales (2,119 likes)
-"Nvidia's vendor financing created a closed loop of artificial demand that was central in blowing up the AI bubble. It will be equally so in bursting it," per Bloomberg Opinion.
+## Zero Hedge (102 likes)
+JPMorgan Slashes S&P Target To Street-Low 7,700, "Cannot Rule Out" Earnings Recession... Three Weeks After Calling AI Supercycle "Intact" https://t.co/tRfA6CBjpb
+Why it matters: JPMorgan slashing equity targets and raising earnings recession risks highlights shifting institutional sentiment.
+Watch: S&P 500, broader equities
+https://x.com/zerohedge/status/2132892303853228374
 
-Nvidia had $99 billion in equity stakes across the AI ecosystem as of July, plus $25 billion more committed and $36 billion pledged to buy cloud capacity from partners.
-
-It's put $30 billion into OpenAI and guaranteed up to $105 billion of leases for an OpenAI data cente
-Why it matters: Scrutiny over Nvidia's vendor financing and ecosystem equity stakes highlights potential risks of an AI infrastructure bubble.
-Watch: NVDA, AI ecosystem stocks, Cloud providers
-https://x.com/unusual_whales/status/2132189058247860284
-
-## Zero Hedge (13 likes)
-BP Abandons North Sea After 60 Years... Just Days Before Its Iran War Windfall Reveal https://t.co/7rhdQNeTsS
-Why it matters: BP abandoning North Sea operations after 60 years marks a major shift in traditional energy asset allocations.
-Watch: BP, European energy sector
-https://x.com/zerohedge/status/2132484617395445913
+## Zero Hedge (222 likes)
+Hyperscaler CDS just hit a new record wide (RT not EOD) https://t.co/GNefIQ2wIe
+Why it matters: Record wide credit default swaps for hyperscalers suggest mounting credit and funding stress tied to AI infrastructure buildout.
+Watch: Big tech, credit markets, hyperscalers
+https://x.com/zerohedge/status/2132880725900968325
