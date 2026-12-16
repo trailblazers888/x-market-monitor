@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T19:44:57+00:00",
+  "generated_at_utc": "2026-12-16T11:51:28+00:00",
   "window_hours": 30,
   "accounts": [
     "Elon Musk",
@@ -10,72 +10,72 @@
     "Michael Burry"
   ],
   "ai_filtered": true,
-  "summary": "Markets grapple with AI infrastructure financing questions, tech hardware valuation pressures, and macro headwinds including slowing housing and potential monetary policy tightening.",
+  "summary": "US equity indices slip into negative territory for the year as tech and semiconductor names face heightened scrutiny over aggressive vendor financing and regulatory probes, while broader markets weigh geopolitical developments and central bank dynamics.",
   "notes": [],
   "picks": [
     {
       "name": "Unusual Whales",
+      "text": "BREAKING: The Dow, $DJI, has wiped out all its gains for 2026.\n\nIt fell 786 points today, or 1.6%, to 47,713. That leaves it down 0.7% for the year after being up nearly 14% in August. https://t.co/cnv4zeSmOU",
+      "likes": 604,
+      "url": "https://x.com/unusual_whales/status/2132967437230338520",
+      "why": "Broad market correction as the Dow wipes out yearly gains",
+      "watch": "$DJI, US Equities"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: The Nasdaq, $IXIC, is now negative for 2026.\n\nIt closed at 23,106.43 today, down 0.6% for the year. In October, it was up more than 19%.",
+      "likes": 381,
+      "url": "https://x.com/unusual_whales/status/2132955250676170783",
+      "why": "Tech-heavy Nasdaq turns negative for the year amid broader sector weakness",
+      "watch": "$IXIC, Tech Sector"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "JUST IN: Nvidia, $NVDA, reportedly provided $15.7 billion in vendor financing to Oracle, $ORCL, per Semafor.\n\nNvidia is now financing the AI buildout it sells chips into.",
+      "likes": 1978,
+      "url": "https://x.com/unusual_whales/status/2132935573610561550",
+      "why": "Highlights vendor financing risks in the AI infrastructure buildout",
+      "watch": "$NVDA, $ORCL"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: Nvidia, $NVDA, shipped Amazon, $AMZN, billions of dollars in GPUs months before it had power to use them, then let it pay a year later, per Semafor.\n\nNvidia was reportedly rushing to book the revenue in fiscal 2026. It usually collects in 90 days.",
+      "likes": 1536,
+      "url": "https://x.com/unusual_whales/status/2132984298026450999",
+      "why": "Raises questions on aggressive revenue recognition practices and hardware demand",
+      "watch": "$NVDA, $AMZN"
+    },
+    {
+      "name": "Unusual Whales",
       "text": "OpenAI's first in-house AI chip, Jalapeño, reportedly delivers up to 17x the performance per watt of Nvidia's, $NVDA, Vera Rubin NVL72 on an agentic inference benchmark, per SemiAnalysis.",
-      "likes": 18,
+      "likes": 1368,
       "url": "https://x.com/unusual_whales/status/2132924352165539923",
-      "why": "Reports of major performance advantages for new in-house AI chips impact competitive positioning.",
-      "watch": "NVDA, semiconductors"
+      "why": "In-house chip development threatens traditional hardware monopoly dynamics",
+      "watch": "$NVDA, OpenAI"
     },
     {
-      "name": "Unusual Whales",
-      "text": "Nvidia, $NVDA, is down 2.2% today.\n\nGamma exposure on NVDA is negative at every strike from $120 to $125. \n\nThe biggest concentration is at $120, right below where the stock is trading, with -862K in total gamma exposure. https://t.co/Qa7zDT9GpD",
-      "likes": 221,
-      "url": "https://x.com/unusual_whales/status/2132908800361607343",
-      "why": "Negative gamma exposure and downward price action highlight near-term volatility and option hedging risks.",
-      "watch": "NVDA, options market"
+      "name": "Zero Hedge",
+      "text": "Xi, Trump Agree to Cooperate on Chips, Xinhua says\n\nso.....",
+      "likes": 1272,
+      "url": "https://x.com/zerohedge/status/2133058688466444491",
+      "why": "US-China cooperation on chips could alter trade restrictions and supply chains",
+      "watch": "Semiconductors, Tech Supply Chain"
     },
     {
-      "name": "Unusual Whales",
-      "text": "Oracle, $ORCL, is up 10.2% today at $108.70.\n\nOptions flow on ORCL is bullish. Net call premium has climbed to $18.5M since the open, while net put premium has fallen to -$10.6M. https://t.co/EGqeB81FpW",
-      "likes": 131,
-      "url": "https://x.com/unusual_whales/status/2132888693031809056",
-      "why": "Strong upside momentum and heavy bullish call premium indicate significant institutional interest.",
-      "watch": "ORCL, software"
+      "name": "Zero Hedge",
+      "text": "New York AG Letitia James Probes Nvidia Over Huang's Affairs, Megaspeed Dealings - WSJ\n\nhttps://t.co/0BbFsYVrp1 https://t.co/VVrjLmQ6L8",
+      "likes": 87,
+      "url": "https://x.com/zerohedge/status/2133049980701085918",
+      "why": "Regulatory and legal probes add idiosyncratic risk to major chipmakers",
+      "watch": "$NVDA"
     },
     {
       "name": "Unusual Whales",
       "text": "BREAKING: Deutsche Bank says the dollar's AI-fueled run looks strikingly like its rise in the dot-com boom",
-      "likes": 791,
+      "likes": 1704,
       "url": "https://x.com/unusual_whales/status/2132883420623819090",
-      "why": "Macro comparison of AI-driven equity performance to the dot-com boom raises valuation concerns.",
-      "watch": "Broad market, tech sector"
-    },
-    {
-      "name": "Unusual Whales",
-      "text": "Stellantis plans to idle its North American vehicle assembly plants for varying periods of time to lower inventories and reduce costs, per CNBC",
-      "likes": 346,
-      "url": "https://x.com/unusual_whales/status/2132807130482630825",
-      "why": "Production halts by major automakers point to inventory overhang and demand softening.",
-      "watch": "Stellantis, automotive sector"
-    },
-    {
-      "name": "Zero Hedge",
-      "text": "*FED'S WILLIAMS SAYS 'SOME FURTHER TIGHTENING' NEEDED IN 2027\n\nyes, lets crash the economy because 64GB of RAM is $1500",
-      "likes": 1057,
-      "url": "https://x.com/zerohedge/status/2132902593357820105",
-      "why": "Fed commentary regarding further monetary tightening poses downside risks to equities and liquidity.",
-      "watch": "Interest rates, broader equity indices"
-    },
-    {
-      "name": "Zero Hedge",
-      "text": "JPMorgan Slashes S&P Target To Street-Low 7,700, \"Cannot Rule Out\" Earnings Recession... Three Weeks After Calling AI Supercycle \"Intact\" https://t.co/tRfA6CBjpb",
-      "likes": 102,
-      "url": "https://x.com/zerohedge/status/2132892303853228374",
-      "why": "JPMorgan slashing equity targets and raising earnings recession risks highlights shifting institutional sentiment.",
-      "watch": "S&P 500, broader equities"
-    },
-    {
-      "name": "Zero Hedge",
-      "text": "Hyperscaler CDS just hit a new record wide (RT not EOD) https://t.co/GNefIQ2wIe",
-      "likes": 222,
-      "url": "https://x.com/zerohedge/status/2132880725900968325",
-      "why": "Record wide credit default swaps for hyperscalers suggest mounting credit and funding stress tied to AI infrastructure buildout.",
-      "watch": "Big tech, credit markets, hyperscalers"
+      "why": "Compares current currency and tech valuations to dot-com era dynamics",
+      "watch": "USD, Forex, Tech Sector"
     }
   ]
 }
