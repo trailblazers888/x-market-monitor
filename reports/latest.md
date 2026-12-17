@@ -1,64 +1,54 @@
-# X Market Monitor - 2026-12-16 (UTC)
+# X Market Monitor - 2026-12-17 (UTC)
 
-Themes: US equity indices slip into negative territory for the year as tech and semiconductor names face heightened scrutiny over aggressive vendor financing and regulatory probes, while broader markets weigh geopolitical developments and central bank dynamics.
+Themes: Markets grapple with a deepening banking sector bear market, a frozen US mortgage landscape following recent Fed rate hikes, and regulatory scrutiny hitting Nvidia alongside broader AI infrastructure financing questions.
 
 
-## Unusual Whales (604 likes)
-BREAKING: The Dow, $DJI, has wiped out all its gains for 2026.
+## Unusual Whales (706 likes)
+BREAKING: The banking sector is now in a bear market.
 
-It fell 786 points today, or 1.6%, to 47,713. That leaves it down 0.7% for the year after being up nearly 14% in August. https://t.co/cnv4zeSmOU
-Why it matters: Broad market correction as the Dow wipes out yearly gains
-Watch: $DJI, US Equities
-https://x.com/unusual_whales/status/2132967437230338520
+The KBW Bank Index is now down 24.6% from its August peak, and all 10 of the largest US banks are in bear markets. https://t.co/HQOx6cPmcc
+Why it matters: KBW Bank Index down 24.6% from peak, placing top US banks in a bear market
+Watch: US Banks, Financial Sector ETFs
+https://x.com/unusual_whales/status/2133291824567710125
 
-## Unusual Whales (381 likes)
-BREAKING: The Nasdaq, $IXIC, is now negative for 2026.
+## Unusual Whales (2,085 likes)
+The US mortgage market is "frozen," says the Mortgage Bankers Association's economist.
 
-It closed at 23,106.43 today, down 0.6% for the year. In October, it was up more than 19%.
-Why it matters: Tech-heavy Nasdaq turns negative for the year amid broader sector weakness
-Watch: $IXIC, Tech Sector
-https://x.com/unusual_whales/status/2132955250676170783
+It comes days after the Fed hiked rates and existing home sales fell to their slowest pace since 2010.
+Why it matters: US mortgage market described as frozen following Fed rate hikes and declining home sales
+Watch: Real Estate, Housing, Banks
+https://x.com/unusual_whales/status/2133257850436939968
 
-## Unusual Whales (1,978 likes)
-JUST IN: Nvidia, $NVDA, reportedly provided $15.7 billion in vendor financing to Oracle, $ORCL, per Semafor.
+## Unusual Whales (1,114 likes)
+BREAKING: Letitia James, the attorney general of New York, has opened an investigation into Nvidia, $NVDA.
+Why it matters: New York AG opens an investigation into Nvidia
+Watch: NVDA, Semiconductors, Tech Sector
+https://x.com/unusual_whales/status/2133255956209488349
 
-Nvidia is now financing the AI buildout it sells chips into.
-Why it matters: Highlights vendor financing risks in the AI infrastructure buildout
-Watch: $NVDA, $ORCL
-https://x.com/unusual_whales/status/2132935573610561550
+## Unusual Whales (384 likes)
+Some major banks are pushing back as OpenAI seeks to expand its $5.2 billion revolving credit line, per Reuters.
 
-## Unusual Whales (1,536 likes)
-BREAKING: Nvidia, $NVDA, shipped Amazon, $AMZN, billions of dollars in GPUs months before it had power to use them, then let it pay a year later, per Semafor.
+Banks have also balked this year at SoftBank's loan backed by its OpenAI shares.
+Why it matters: Major banks pushing back on OpenAI credit expansion and SoftBank loan backing
+Watch: AI Infrastructure, Venture Debt, Major Banks
+https://x.com/unusual_whales/status/2133244009246269735
 
-Nvidia was reportedly rushing to book the revenue in fiscal 2026. It usually collects in 90 days.
-Why it matters: Raises questions on aggressive revenue recognition practices and hardware demand
-Watch: $NVDA, $AMZN
-https://x.com/unusual_whales/status/2132984298026450999
+## Zero Hedge (43 likes)
+Apollo In Talks To Finance $17 Billion Of Anthropic's Chips. Its Chief Economist Has 104 Slides On Why You Might Think Twice https://t.co/f35w4PRWSN
+Why it matters: Apollo in talks to finance $17B of Anthropic chips amid heavy compute spending pipelines
+Watch: AI Infrastructure, Private Credit, Semiconductors
+https://x.com/zerohedge/status/2133423486638903581
 
-## Unusual Whales (1,368 likes)
-OpenAI's first in-house AI chip, Jalapeño, reportedly delivers up to 17x the performance per watt of Nvidia's, $NVDA, Vera Rubin NVL72 on an agentic inference benchmark, per SemiAnalysis.
-Why it matters: In-house chip development threatens traditional hardware monopoly dynamics
-Watch: $NVDA, OpenAI
-https://x.com/unusual_whales/status/2132924352165539923
+## Zero Hedge (176 likes)
+*JAPAN SAID TO EXPECT AROUND ¥40 TRILLION OF NEW BONDS IN FY27
+Why it matters: Japan expects around 40 trillion yen in new bond issuance in FY27
+Watch: JGBs, Japanese Yen, Rates
+https://x.com/zerohedge/status/2133404535917773191
 
-## Zero Hedge (1,272 likes)
-Xi, Trump Agree to Cooperate on Chips, Xinhua says
+## Unusual Whales (431 likes)
+Apple, $AAPL, and Micron, $MU, have announced an $8.5 billion deal for Micron to make memory for Apple's 5G modems in Virginia, per Bloomberg.
 
-so.....
-Why it matters: US-China cooperation on chips could alter trade restrictions and supply chains
-Watch: Semiconductors, Tech Supply Chain
-https://x.com/zerohedge/status/2133058688466444491
-
-## Zero Hedge (87 likes)
-New York AG Letitia James Probes Nvidia Over Huang's Affairs, Megaspeed Dealings - WSJ
-
-https://t.co/0BbFsYVrp1 https://t.co/VVrjLmQ6L8
-Why it matters: Regulatory and legal probes add idiosyncratic risk to major chipmakers
-Watch: $NVDA
-https://x.com/zerohedge/status/2133049980701085918
-
-## Unusual Whales (1,704 likes)
-BREAKING: Deutsche Bank says the dollar's AI-fueled run looks strikingly like its rise in the dot-com boom
-Why it matters: Compares current currency and tech valuations to dot-com era dynamics
-Watch: USD, Forex, Tech Sector
-https://x.com/unusual_whales/status/2132883420623819090
+Production starts in 2028. It's the first US production of LPDDR5X memory.
+Why it matters: Apple and Micron announce $8.5B domestic deal for LPDDR5X memory production in Virginia
+Watch: AAPL, MU, Semiconductors
+https://x.com/unusual_whales/status/2133274208331506030
