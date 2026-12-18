@@ -1,0 +1,73 @@
+{
+  "generated_at_utc": "2026-12-18T05:43:28+00:00",
+  "window_hours": 30,
+  "accounts": [
+    "Elon Musk",
+    "Bill Ackman",
+    "Unusual Whales",
+    "Zero Hedge",
+    "Ray Dalio",
+    "Michael Burry"
+  ],
+  "ai_filtered": true,
+  "summary": "Central bank policy takes center stage as the Bank of Japan raises rates to a 31-year high, while robust corporate earnings from Micron and shifting trade restrictions drive semiconductor sector dynamics.",
+  "notes": [],
+  "picks": [
+    {
+      "name": "Zero Hedge",
+      "text": "*BOJ RAISES OVERNIGHT CALL RATE TO 1.50%\n*BOJ VOTES 7-2 ON RATE DECISION\n*BOJ: ASADA, SATO VOTED AGAINST RATE DECISION\n*BOJ MAINTAINS VIEW THAT FINANCIAL CONDITIONS ACCOMMODATIVE",
+      "likes": 334,
+      "url": "https://x.com/zerohedge/status/2133757574352605620",
+      "why": "BOJ hikes overnight call rate to 1.50%, reaching the highest level in 31 years.",
+      "watch": "USD/JPY, Japanese equities, global bond yields"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: Micron, $MU, earnings:\n\n- EPS: $39.9, est: $38.4\n- Revennue: $63.6 billion, est $62.1 billion",
+      "likes": 550,
+      "url": "https://x.com/unusual_whales/status/2133670272095961294",
+      "why": "Micron reports strong quarterly EPS of $39.9 vs $38.4 est and revenue of $63.6B.",
+      "watch": "MU, semiconductors, tech sector"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Micron earnings call tearsheet:\n\nMicron erased all of today's gains and is now red on the day after the earnings call. Here are the main highlights from the call:\n\nMicron has already repurchased about $19 billion of its own stock since the CHIPS Act restrictions expired on Dec 9: some 25 million shares at an average of $765, in just seven trading days. That was about 8% of everything that traded, during a very illiquid (for the broader market) st",
+      "likes": 581,
+      "url": "https://x.com/zerohedge/status/2133708537586917711",
+      "why": "Micron repurchases $19 billion of its stock following the expiration of CHIPS Act restrictions.",
+      "watch": "MU, semiconductor buybacks"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Congress Passes Chinese Car Ban Until 2042, Sends Bill To Trump's Desk https://t.co/34iLeI2DUc",
+      "likes": 151,
+      "url": "https://x.com/zerohedge/status/2133741583635796341",
+      "why": "Congress passes a ban on Chinese cars until 2042, sending the bill to the President.",
+      "watch": "Automotive sector, US-China trade policy"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: The Senate Banking Committee says it will vote to force Nvidia, $NVDA, chair Harvey Jones and general counsel Tim Teter to testify on China chip exports if they won't appear voluntarily, per Reuters.\n\nSenators also want 3 board directors to testify.",
+      "likes": 459,
+      "url": "https://x.com/unusual_whales/status/2133712564076818857",
+      "why": "Senate Banking Committee threatens to force Nvidia executives to testify on China chip exports.",
+      "watch": "NVDA, semiconductor stocks"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Eight Tankers In A Day, $4 Billion Of CTA Selling In Limbo: Goldman Flags Brent's Suddenly Pricey \"Right Tail\" https://t.co/dC4fco7VIK",
+      "likes": 42,
+      "url": "https://x.com/zerohedge/status/2133760457022292070",
+      "why": "Goldman highlights $4 billion of CTA selling and pricing dynamics in Brent oil.",
+      "watch": "Oil, Brent, commodities"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Stablecoin Payments Soar 45% As Banks Scramble To Copy Crypto's Best Idea: HSBC's 2027 Outlook https://t.co/pjHmuFjJD7",
+      "likes": 127,
+      "url": "https://x.com/zerohedge/status/2133729004834128381",
+      "why": "Stablecoin payments surge 45% as traditional banks explore crypto rails per HSBC outlook.",
+      "watch": "Crypto, stablecoins, banking sector"
+    }
+  ]
+}

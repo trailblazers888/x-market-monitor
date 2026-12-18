@@ -1,54 +1,58 @@
-# X Market Monitor - 2026-12-17 (UTC)
+# X Market Monitor - 2026-12-18 (UTC)
 
-Themes: Markets grapple with a deepening banking sector bear market, a frozen US mortgage landscape following recent Fed rate hikes, and regulatory scrutiny hitting Nvidia alongside broader AI infrastructure financing questions.
+Themes: Central bank policy takes center stage as the Bank of Japan raises rates to a 31-year high, while robust corporate earnings from Micron and shifting trade restrictions drive semiconductor sector dynamics.
 
 
-## Unusual Whales (706 likes)
-BREAKING: The banking sector is now in a bear market.
+## Zero Hedge (334 likes)
+*BOJ RAISES OVERNIGHT CALL RATE TO 1.50%
+*BOJ VOTES 7-2 ON RATE DECISION
+*BOJ: ASADA, SATO VOTED AGAINST RATE DECISION
+*BOJ MAINTAINS VIEW THAT FINANCIAL CONDITIONS ACCOMMODATIVE
+Why it matters: BOJ hikes overnight call rate to 1.50%, reaching the highest level in 31 years.
+Watch: USD/JPY, Japanese equities, global bond yields
+https://x.com/zerohedge/status/2133757574352605620
 
-The KBW Bank Index is now down 24.6% from its August peak, and all 10 of the largest US banks are in bear markets. https://t.co/HQOx6cPmcc
-Why it matters: KBW Bank Index down 24.6% from peak, placing top US banks in a bear market
-Watch: US Banks, Financial Sector ETFs
-https://x.com/unusual_whales/status/2133291824567710125
+## Unusual Whales (550 likes)
+BREAKING: Micron, $MU, earnings:
 
-## Unusual Whales (2,085 likes)
-The US mortgage market is "frozen," says the Mortgage Bankers Association's economist.
+- EPS: $39.9, est: $38.4
+- Revennue: $63.6 billion, est $62.1 billion
+Why it matters: Micron reports strong quarterly EPS of $39.9 vs $38.4 est and revenue of $63.6B.
+Watch: MU, semiconductors, tech sector
+https://x.com/unusual_whales/status/2133670272095961294
 
-It comes days after the Fed hiked rates and existing home sales fell to their slowest pace since 2010.
-Why it matters: US mortgage market described as frozen following Fed rate hikes and declining home sales
-Watch: Real Estate, Housing, Banks
-https://x.com/unusual_whales/status/2133257850436939968
+## Zero Hedge (581 likes)
+Micron earnings call tearsheet:
 
-## Unusual Whales (1,114 likes)
-BREAKING: Letitia James, the attorney general of New York, has opened an investigation into Nvidia, $NVDA.
-Why it matters: New York AG opens an investigation into Nvidia
-Watch: NVDA, Semiconductors, Tech Sector
-https://x.com/unusual_whales/status/2133255956209488349
+Micron erased all of today's gains and is now red on the day after the earnings call. Here are the main highlights from the call:
 
-## Unusual Whales (384 likes)
-Some major banks are pushing back as OpenAI seeks to expand its $5.2 billion revolving credit line, per Reuters.
+Micron has already repurchased about $19 billion of its own stock since the CHIPS Act restrictions expired on Dec 9: some 25 million shares at an average of $765, in just seven trading days. That was about 8% of everything that traded, during a very illiquid (for the broader market) st
+Why it matters: Micron repurchases $19 billion of its stock following the expiration of CHIPS Act restrictions.
+Watch: MU, semiconductor buybacks
+https://x.com/zerohedge/status/2133708537586917711
 
-Banks have also balked this year at SoftBank's loan backed by its OpenAI shares.
-Why it matters: Major banks pushing back on OpenAI credit expansion and SoftBank loan backing
-Watch: AI Infrastructure, Venture Debt, Major Banks
-https://x.com/unusual_whales/status/2133244009246269735
+## Zero Hedge (151 likes)
+Congress Passes Chinese Car Ban Until 2042, Sends Bill To Trump's Desk https://t.co/34iLeI2DUc
+Why it matters: Congress passes a ban on Chinese cars until 2042, sending the bill to the President.
+Watch: Automotive sector, US-China trade policy
+https://x.com/zerohedge/status/2133741583635796341
 
-## Zero Hedge (43 likes)
-Apollo In Talks To Finance $17 Billion Of Anthropic's Chips. Its Chief Economist Has 104 Slides On Why You Might Think Twice https://t.co/f35w4PRWSN
-Why it matters: Apollo in talks to finance $17B of Anthropic chips amid heavy compute spending pipelines
-Watch: AI Infrastructure, Private Credit, Semiconductors
-https://x.com/zerohedge/status/2133423486638903581
+## Unusual Whales (459 likes)
+BREAKING: The Senate Banking Committee says it will vote to force Nvidia, $NVDA, chair Harvey Jones and general counsel Tim Teter to testify on China chip exports if they won't appear voluntarily, per Reuters.
 
-## Zero Hedge (176 likes)
-*JAPAN SAID TO EXPECT AROUND ¥40 TRILLION OF NEW BONDS IN FY27
-Why it matters: Japan expects around 40 trillion yen in new bond issuance in FY27
-Watch: JGBs, Japanese Yen, Rates
-https://x.com/zerohedge/status/2133404535917773191
+Senators also want 3 board directors to testify.
+Why it matters: Senate Banking Committee threatens to force Nvidia executives to testify on China chip exports.
+Watch: NVDA, semiconductor stocks
+https://x.com/unusual_whales/status/2133712564076818857
 
-## Unusual Whales (431 likes)
-Apple, $AAPL, and Micron, $MU, have announced an $8.5 billion deal for Micron to make memory for Apple's 5G modems in Virginia, per Bloomberg.
+## Zero Hedge (42 likes)
+Eight Tankers In A Day, $4 Billion Of CTA Selling In Limbo: Goldman Flags Brent's Suddenly Pricey "Right Tail" https://t.co/dC4fco7VIK
+Why it matters: Goldman highlights $4 billion of CTA selling and pricing dynamics in Brent oil.
+Watch: Oil, Brent, commodities
+https://x.com/zerohedge/status/2133760457022292070
 
-Production starts in 2028. It's the first US production of LPDDR5X memory.
-Why it matters: Apple and Micron announce $8.5B domestic deal for LPDDR5X memory production in Virginia
-Watch: AAPL, MU, Semiconductors
-https://x.com/unusual_whales/status/2133274208331506030
+## Zero Hedge (127 likes)
+Stablecoin Payments Soar 45% As Banks Scramble To Copy Crypto's Best Idea: HSBC's 2027 Outlook https://t.co/pjHmuFjJD7
+Why it matters: Stablecoin payments surge 45% as traditional banks explore crypto rails per HSBC outlook.
+Watch: Crypto, stablecoins, banking sector
+https://x.com/zerohedge/status/2133729004834128381
