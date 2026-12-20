@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T05:49:35+00:00",
+  "generated_at_utc": "2026-12-20T05:31:18+00:00",
   "window_hours": 30,
   "accounts": [
     "Elon Musk",
@@ -9,14 +9,75 @@
     "Ray Dalio",
     "Michael Burry"
   ],
-  "ai_filtered": false,
-  "summary": "",
+  "ai_filtered": true,
+  "summary": "Markets weigh macroeconomic debt and inflation concerns, geopolitical tensions impacting energy, and regulatory shifts in market structure.",
   "notes": [
-    "Could not read Elon Musk.",
-    "Could not read Bill Ackman.",
-    "Could not read Unusual Whales.",
-    "Could not read Ray Dalio.",
-    "Could not read Michael Burry."
+    "Could not read Elon Musk."
   ],
-  "picks": []
+  "picks": [
+    {
+      "name": "Unusual Whales",
+      "text": "Elon Musk on whether a debt crisis is coming: \"Already here.\"\n\nHe said if even Meta, $META, with \"Niagara Falls levels of free cash flow,\" has trouble raising debt, there's little hope for companies that aren't investment grade.",
+      "likes": 1786,
+      "url": "https://x.com/unusual_whales/status/2134453986237554905",
+      "why": "Meta and corporate debt concerns highlight rising borrowing costs and liquidity pressures.",
+      "watch": "META, Corporate Bonds, IG Credit"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Bill Ackman: \"The market believes the Fed has made a policy mistake that will tip the U.S. economy into a recession.\"\n\nHe wants the Fed to accept 3% inflation instead of hiking to reach its 2% target.",
+      "likes": 2629,
+      "url": "https://x.com/unusual_whales/status/2134363388558102919",
+      "why": "Bill Ackman warns that market fears a Fed policy mistake causing recession, urging a 3% inflation target.",
+      "watch": "Rates, Fed, US Equities"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Italy's economy minister Giancarlo Giorgetti says Big Tech's borrowing spree to fund AI looks like a \"tech bubble,\" comparing it to the subprime crisis that set off 2008, per Reuters.\n\nUS investment-grade bond issuance hit a record $1.88 trillion this year.",
+      "likes": 467,
+      "url": "https://x.com/unusual_whales/status/2134333186587107520",
+      "why": "Italy's economy minister warns Big Tech's AI borrowing binge resembles a tech bubble/subprime crisis.",
+      "watch": "Big Tech, Bond Issuance, AI Sector"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: The SEC has scrapped the 2005 \"trade-through\" rule, which barred trades at worse prices than the best quote shown on another exchange.\n\nSEC Chair Paul Atkins says it \"impeded investor choice.\" Brokers still have a duty to seek the best execution.",
+      "likes": 1518,
+      "url": "https://x.com/unusual_whales/status/2134084996310995065",
+      "why": "SEC scraps the 2005 trade-through rule, altering order routing and market execution mechanics.",
+      "watch": "Exchanges, Market Makers, Brokerages"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "JUST IN: Trump threatened to withdraw US troops from South Korea unless Seoul pays more for their presence and eliminates its US trade surplus, per Reuters",
+      "likes": 2749,
+      "url": "https://x.com/unusual_whales/status/2134082690601169049",
+      "why": "Trump threatens withdrawal of US troops from South Korea over trade surplus and cost sharing.",
+      "watch": "South Korean Won, Regional Equities, Defense"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Saudi Arabia Suffers Another Big Wave Of Houthi Strikes On Energy Facilities https://t.co/mF0zO4IrOq",
+      "likes": 46,
+      "url": "https://x.com/zerohedge/status/2134514181093159167",
+      "why": "Reports of Houthi strikes on Saudi energy facilities threaten regional oil supply stability.",
+      "watch": "Crude Oil, Energy Sector, Middle East Geopolitics"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Hartnett's Own Buy Signal Just Fired With 91% Of The World's Stock Markets Oversold... And He Isn't Buying It https://t.co/p0HDIysNbT",
+      "likes": 187,
+      "url": "https://x.com/zerohedge/status/2134388095738888581",
+      "why": "Hartnett buy signal fires with 91% of global stock markets oversold, though skepticism remains.",
+      "watch": "Global Equities, Broad Market Sentiment"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "Wall Street's Next Big Trade: Mining CEO Predicts Rearmament Supercycle To Mint \"Vast Fortunes\"  https://t.co/94l0Ecc7mF",
+      "likes": 685,
+      "url": "https://x.com/zerohedge/status/2134370728984133891",
+      "why": "Mining CEO predicts a rearmament supercycle driving major new investments and flows.",
+      "watch": "Defense, Industrials, Mining Commodities"
+    }
+  ]
 }
