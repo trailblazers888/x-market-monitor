@@ -1,0 +1,57 @@
+{
+  "generated_at_utc": "2026-12-21T05:59:55+00:00",
+  "window_hours": 30,
+  "accounts": [
+    "Elon Musk",
+    "Bill Ackman",
+    "Unusual Whales",
+    "Zero Hedge",
+    "Ray Dalio",
+    "Michael Burry"
+  ],
+  "ai_filtered": true,
+  "summary": "Markets face headwinds from energy constraints hitting AI data centers, persistent real estate and mortgage pressure, and evolving trade/tariff policies.",
+  "notes": [],
+  "picks": [
+    {
+      "name": "Unusual Whales",
+      "text": "PJM, the largest US grid operator, says it may have to cut power to data centers next summer to avoid rolling blackouts across the Washington, DC, area on the hottest days.\n\nNorthern Virginia is the world's biggest data center hub.",
+      "likes": 1917,
+      "url": "https://x.com/unusual_whales/status/2134725773546193025",
+      "why": "Grid operator warnings of power cuts to data centers threaten tech infrastructure expansion in key hubs.",
+      "watch": "Utilities, Data Centers, AI hardware"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "US pending home sales just fell to another all-time low, per NAR.\n\nIt's the third straight monthly record low, in data back to 2001, as mortgage rates hover near 7%.",
+      "likes": 1949,
+      "url": "https://x.com/unusual_whales/status/2134710673917555176",
+      "why": "US pending home sales hitting new record lows amid elevated mortgage rates highlights ongoing housing sector stress.",
+      "watch": "Real Estate, Homebuilders, Banks"
+    },
+    {
+      "name": "Zero Hedge",
+      "text": "\"A Fallback For Its Fallback\": JPM Says Trump's Tariff Wall Is Being Rebuilt To Pre-SCOTUS Levels https://t.co/qKarpLTzMb",
+      "likes": 54,
+      "url": "https://x.com/zerohedge/status/2134830004810678482",
+      "why": "Reports on the rebuilding of tariff walls signal potential trade policy shifts impacting multinational supply chains.",
+      "watch": "Tariffs, Industrials, Imports"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Elon Musk on whether a debt crisis is coming: \"Already here.\"\n\nHe said if even Meta, $META, with \"Niagara Falls levels of free cash flow,\" has trouble raising debt, there's little hope for companies that aren't investment grade.",
+      "likes": 3825,
+      "url": "https://x.com/unusual_whales/status/2134453986237554905",
+      "why": "Corporate debt liquidity concerns raised by high-profile founders point to potential credit and funding strains for non-investment grade companies.",
+      "watch": "Corporate Bonds, Credit Markets, META"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Elon Musk says SpaceX, $SPCX, shares will be distributed to Trump Accounts before Christmas.\n\nSpaceX pledged one share to every active account. Musk will add a share of his own when his lockup ends in June.",
+      "likes": 1342,
+      "url": "https://x.com/unusual_whales/status/2134695574456930354",
+      "why": "Distribution plans for SpaceX shares highlight private market valuations spilling into broader retail vehicles.",
+      "watch": "SpaceX, Private Equity"
+    }
+  ]
+}
