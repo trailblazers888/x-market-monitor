@@ -1,42 +1,50 @@
-# X Market Monitor - 2026-12-21 (UTC)
+# X Market Monitor - 2026-12-22 (UTC)
 
-Themes: Markets face headwinds from energy constraints hitting AI data centers, persistent real estate and mortgage pressure, and evolving trade/tariff policies.
+Themes: Key market themes include intensifying US-China tech restrictions following a unanimous House chip bill, energy market shifts driven by Strait of Hormuz supply disruptions, and growing long-term electricity capacity constraints facing the US power grid.
 
 
-## Unusual Whales (1,917 likes)
-PJM, the largest US grid operator, says it may have to cut power to data centers next summer to avoid rolling blackouts across the Washington, DC, area on the hottest days.
+## Zero Hedge (262 likes)
+"China Will Surely Retaliate": House Votes 331-0 To Send Trump The Chip Bill That Could Blow Up The Truce https://t.co/wbZmZbhZ0y
+Why it matters: US House unanimously passes strict chip export bill targeting China, elevating tech trade war and retaliation risks.
+Watch: Semiconductors ($NVDA, $AMD), Tech sector, China equities
+https://x.com/zerohedge/status/2135135015335825422
 
-Northern Virginia is the world's biggest data center hub.
-Why it matters: Grid operator warnings of power cuts to data centers threaten tech infrastructure expansion in key hubs.
-Watch: Utilities, Data Centers, AI hardware
-https://x.com/unusual_whales/status/2134725773546193025
+## Unusual Whales (1,851 likes)
+Costco, $COST, is using nearly $490 million in tariff refunds to cut prices on items like ribeye steaks, coffee, toilet paper and baby wipes.
 
-## Unusual Whales (1,949 likes)
-US pending home sales just fell to another all-time low, per NAR.
+The refunds came after the Supreme Court struck down Trump's emergency tariffs. The $1.50 hot dog combo stays put.
+Why it matters: Costco passes $490M in Supreme Court-invalidated tariff refunds to consumers via price cuts, boosting market share.
+Watch: Costco ($COST), Retail sector, Consumer staples
+https://x.com/unusual_whales/status/2135031789945073767
 
-It's the third straight monthly record low, in data back to 2001, as mortgage rates hover near 7%.
-Why it matters: US pending home sales hitting new record lows amid elevated mortgage rates highlights ongoing housing sector stress.
-Watch: Real Estate, Homebuilders, Banks
-https://x.com/unusual_whales/status/2134710673917555176
+## Zero Hedge (147 likes)
+Tomorrow, the largest US power grid system will announce that clearing prices in 2030 would be almost 100% higher than capped prices. This record gap is stopping new power plants from being built. https://t.co/SLVEsxwnO1
+Why it matters: Largest US grid operator warns 2030 power clearing prices could jump ~100%, highlighting mounting power deficits for AI and industry.
+Watch: Utilities, Power producers ($CEG, $VST), AI data centers
+https://x.com/zerohedge/status/2135237059845693713
 
-## Zero Hedge (54 likes)
-"A Fallback For Its Fallback": JPM Says Trump's Tariff Wall Is Being Rebuilt To Pre-SCOTUS Levels https://t.co/qKarpLTzMb
-Why it matters: Reports on the rebuilding of tariff walls signal potential trade policy shifts impacting multinational supply chains.
-Watch: Tariffs, Industrials, Imports
-https://x.com/zerohedge/status/2134830004810678482
+## Zero Hedge (503 likes)
+Iran Choked Hormuz, India Turned To American Gas, And It May Never Turn Back https://t.co/o2NV9JlL19
+Why it matters: Strait of Hormuz disruptions force India to secure long-term US LNG supplies, altering global gas trade flows.
+Watch: US LNG exporters ($LNG), Natural gas futures, Global energy transport
+https://x.com/zerohedge/status/2135168485390999955
 
-## Unusual Whales (3,825 likes)
-Elon Musk on whether a debt crisis is coming: "Already here."
+## Zero Hedge (115 likes)
+"No": Rubio Admits US Is No Closer To Ending Iran War As Two More Ships Burn In Hormuz https://t.co/3XRuxBDqXH
+Why it matters: Continued attacks on commercial shipping in the Strait of Hormuz sustain geopolitical risk premiums across energy markets.
+Watch: Crude oil ($USO, $BRENT), Shipping & Tanker stocks
+https://x.com/zerohedge/status/2135217556071870495
 
-He said if even Meta, $META, with "Niagara Falls levels of free cash flow," has trouble raising debt, there's little hope for companies that aren't investment grade.
-Why it matters: Corporate debt liquidity concerns raised by high-profile founders point to potential credit and funding strains for non-investment grade companies.
-Watch: Corporate Bonds, Credit Markets, META
-https://x.com/unusual_whales/status/2134453986237554905
+## Unusual Whales (614 likes)
+Disney's, $DIS, "Avengers: Doomsday" made $365 million in the US and Canada this weekend, the biggest opening in box office history, per Disney estimates.
 
-## Unusual Whales (1,342 likes)
-Elon Musk says SpaceX, $SPCX, shares will be distributed to Trump Accounts before Christmas.
+Warner Bros.' "Dune: Part Three" added $78 million, making "Dunesday" the biggest movie weekend ever, at over $460 million.
+Why it matters: 'Avengers: Doomsday' sets all-time weekend box office record with $365M domestic opening, driving near-term media segment outperformance.
+Watch: Disney ($DIS), Movie theater stocks ($AMC, $CNK)
+https://x.com/unusual_whales/status/2135041855905481091
 
-SpaceX pledged one share to every active account. Musk will add a share of his own when his lockup ends in June.
-Why it matters: Distribution plans for SpaceX shares highlight private market valuations spilling into broader retail vehicles.
-Watch: SpaceX, Private Equity
-https://x.com/unusual_whales/status/2134695574456930354
+## Zero Hedge (136 likes)
+The S&P Just Closed 16 Cents Above Where Goldman Says Trend Followers Start Buying Billions https://t.co/ApIKakFJL9
+Why it matters: S&P 500 closing above key quantitative trend threshold could trigger systematic CTA buying inflows.
+Watch: S&P 500 ($SPY), US equities, Volatility index ($VIX)
+https://x.com/zerohedge/status/2135148355432951826
