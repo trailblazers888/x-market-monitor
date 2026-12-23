@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T06:55:06+00:00",
+  "generated_at_utc": "2026-12-23T06:33:40+00:00",
   "window_hours": 30,
   "accounts": [
     "Elon Musk",
@@ -10,64 +10,75 @@
     "Michael Burry"
   ],
   "ai_filtered": true,
-  "summary": "Key market themes include intensifying US-China tech restrictions following a unanimous House chip bill, energy market shifts driven by Strait of Hormuz supply disruptions, and growing long-term electricity capacity constraints facing the US power grid.",
-  "notes": [],
+  "summary": "Market attention is focused on regulatory and liability risks for AI developers following new White House memos, alongside trade policy shifts including fresh tariffs on anthracite coal and corporate developments like Nike's athlete sponsorships.",
+  "notes": [
+    "Could not read Zero Hedge.",
+    "Could not read Michael Burry."
+  ],
   "picks": [
     {
-      "name": "Zero Hedge",
-      "text": "\"China Will Surely Retaliate\": House Votes 331-0 To Send Trump The Chip Bill That Could Blow Up The Truce https://t.co/wbZmZbhZ0y",
-      "likes": 262,
-      "url": "https://x.com/zerohedge/status/2135135015335825422",
-      "why": "US House unanimously passes strict chip export bill targeting China, elevating tech trade war and retaliation risks.",
-      "watch": "Semiconductors ($NVDA, $AMD), Tech sector, China equities"
+      "name": "Unusual Whales",
+      "text": "BREAKING: The White House says AI companies will be held legally responsible for harm their models cause, per AP.\n\nA 19-page memo from its Super Intelligence Force says existing federal law already applies, and \"the AI did it\" won't get companies off the hook.",
+      "likes": 8138,
+      "url": "https://x.com/unusual_whales/status/2135409276860715355",
+      "why": "White House ruling holds AI companies legally responsible for model harms, increasing regulatory and liability risks.",
+      "watch": "AI sector, $MSFT, $GOOGL, $META, $NVDA"
     },
     {
       "name": "Unusual Whales",
-      "text": "Costco, $COST, is using nearly $490 million in tariff refunds to cut prices on items like ribeye steaks, coffee, toilet paper and baby wipes.\n\nThe refunds came after the Supreme Court struck down Trump's emergency tariffs. The $1.50 hot dog combo stays put.",
-      "likes": 1851,
-      "url": "https://x.com/unusual_whales/status/2135031789945073767",
-      "why": "Costco passes $490M in Supreme Court-invalidated tariff refunds to consumers via price cuts, boosting market share.",
-      "watch": "Costco ($COST), Retail sector, Consumer staples"
-    },
-    {
-      "name": "Zero Hedge",
-      "text": "Tomorrow, the largest US power grid system will announce that clearing prices in 2030 would be almost 100% higher than capped prices. This record gap is stopping new power plants from being built. https://t.co/SLVEsxwnO1",
-      "likes": 147,
-      "url": "https://x.com/zerohedge/status/2135237059845693713",
-      "why": "Largest US grid operator warns 2030 power clearing prices could jump ~100%, highlighting mounting power deficits for AI and industry.",
-      "watch": "Utilities, Power producers ($CEG, $VST), AI data centers"
-    },
-    {
-      "name": "Zero Hedge",
-      "text": "Iran Choked Hormuz, India Turned To American Gas, And It May Never Turn Back https://t.co/o2NV9JlL19",
-      "likes": 503,
-      "url": "https://x.com/zerohedge/status/2135168485390999955",
-      "why": "Strait of Hormuz disruptions force India to secure long-term US LNG supplies, altering global gas trade flows.",
-      "watch": "US LNG exporters ($LNG), Natural gas futures, Global energy transport"
-    },
-    {
-      "name": "Zero Hedge",
-      "text": "\"No\": Rubio Admits US Is No Closer To Ending Iran War As Two More Ships Burn In Hormuz https://t.co/3XRuxBDqXH",
-      "likes": 115,
-      "url": "https://x.com/zerohedge/status/2135217556071870495",
-      "why": "Continued attacks on commercial shipping in the Strait of Hormuz sustain geopolitical risk premiums across energy markets.",
-      "watch": "Crude oil ($USO, $BRENT), Shipping & Tanker stocks"
+      "text": "Trump has signed a 100% tariff on anthracite coal imports, citing national security risks to US steelmaking, per Reuters.\n\nIt takes effect Jan. 11 on top of existing duties. Imports from the EU, Japan, South Korea and Taiwan are capped at 15%.",
+      "likes": 612,
+      "url": "https://x.com/unusual_whales/status/2135434442533663216",
+      "why": "New 100% tariff on anthracite coal imports impacts US steelmaking costs and international trade dynamics.",
+      "watch": "Steel sector, commodities, coal imports"
     },
     {
       "name": "Unusual Whales",
-      "text": "Disney's, $DIS, \"Avengers: Doomsday\" made $365 million in the US and Canada this weekend, the biggest opening in box office history, per Disney estimates.\n\nWarner Bros.' \"Dune: Part Three\" added $78 million, making \"Dunesday\" the biggest movie weekend ever, at over $460 million.",
-      "likes": 614,
-      "url": "https://x.com/unusual_whales/status/2135041855905481091",
-      "why": "'Avengers: Doomsday' sets all-time weekend box office record with $365M domestic opening, driving near-term media segment outperformance.",
-      "watch": "Disney ($DIS), Movie theater stocks ($AMC, $CNK)"
+      "text": "BREAKING: Nike, $NKE, has discussed dropping LeBron James's lifetime deal if he keeps his stake in the rival Futures Basketball League, per Bloomberg.\n\nJames is reportedly in talks to sell his stake.\n\nIt comes a day after Nike cut ties with Kevin Durant.",
+      "likes": 1875,
+      "url": "https://x.com/unusual_whales/status/2135494425686274061",
+      "why": "Nike discussing dropping LeBron James's lifetime deal highlights endorsement risk and brand partnership shifts.",
+      "watch": "Nike ($NKE)"
     },
     {
-      "name": "Zero Hedge",
-      "text": "The S&P Just Closed 16 Cents Above Where Goldman Says Trend Followers Start Buying Billions https://t.co/ApIKakFJL9",
-      "likes": 136,
-      "url": "https://x.com/zerohedge/status/2135148355432951826",
-      "why": "S&P 500 closing above key quantitative trend threshold could trigger systematic CTA buying inflows.",
-      "watch": "S&P 500 ($SPY), US equities, Volatility index ($VIX)"
+      "name": "Unusual Whales",
+      "text": "Bank of America now spends $200 million more per quarter on cybersecurity than it did two quarters ago as AI makes vulnerabilities easier to exploit, CEO Brian Moynihan said",
+      "likes": 1871,
+      "url": "https://x.com/unusual_whales/status/2135486286941008313",
+      "why": "Bank of America significantly increasing cybersecurity spend due to AI threats highlights rising operational costs for banks.",
+      "watch": "Bank of America ($BAC), banking sector, cybersecurity stocks"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "Polymarket traders now give a 46% chance that Nvidia $NVDA B300 GPUs will average over $10.50 an hour to rent in January, down from about 55% a week ago.\n\nB300s rented for $10.71 an hour on December 13, per Ornn's index. https://t.co/OQIiAliqKM",
+      "likes": 84,
+      "url": "https://x.com/unusual_whales/status/2135490226546151480",
+      "why": "Polymarket and rental index data show shifting pricing expectations for high-end AI chips like Nvidia's B300.",
+      "watch": "Nvidia ($NVDA), GPU rental market"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "JUST IN: The US is ramping up planning for possible military or covert strikes in Cuba, potentially targeting its drone fleet and air defenses, per NYT.",
+      "likes": 910,
+      "url": "https://x.com/unusual_whales/status/2135498571487084597",
+      "why": "US military planning for potential strikes in Cuba introduces geopolitical risk factors that can influence oil and broader risk sentiment.",
+      "watch": "Geopolitics, oil, broad equities"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "BREAKING: Canada will let first-time buyers and buyers of new homes get insured mortgages on homes up to $1.5 million, up from $1 million, with 30-year amortizations, starting Feb. 1.\n\nIt only applies with at least 20% down.",
+      "likes": 1868,
+      "url": "https://x.com/unusual_whales/status/2135429409393778691",
+      "why": "Canada loosening mortgage insurance rules for homes up to $1.5M affects Canadian real estate and banking sectors.",
+      "watch": "Canadian housing market, Canadian banks"
+    },
+    {
+      "name": "Unusual Whales",
+      "text": "US companies announced a record $1.59 trillion in stock buybacks this year through November, up 22% from 2025, per Bloomberg.\n\nThat's despite Big Tech pulling back on buybacks: $GOOGL and $META suspended theirs last quarter to pour cash into AI.",
+      "likes": 275,
+      "url": "https://x.com/unusual_whales/status/2135399210614923579",
+      "why": "Record US stock buybacks reaching $1.59 trillion through November highlight corporate liquidity trends despite Big Tech redirection into AI.",
+      "watch": "S&P 500, broad equities, share buybacks"
     }
   ]
 }

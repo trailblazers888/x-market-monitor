@@ -1,50 +1,68 @@
-# X Market Monitor - 2026-12-22 (UTC)
+# X Market Monitor - 2026-12-23 (UTC)
 
-Themes: Key market themes include intensifying US-China tech restrictions following a unanimous House chip bill, energy market shifts driven by Strait of Hormuz supply disruptions, and growing long-term electricity capacity constraints facing the US power grid.
+Themes: Market attention is focused on regulatory and liability risks for AI developers following new White House memos, alongside trade policy shifts including fresh tariffs on anthracite coal and corporate developments like Nike's athlete sponsorships.
 
+Note: Could not read Zero Hedge.
+Note: Could not read Michael Burry.
 
-## Zero Hedge (262 likes)
-"China Will Surely Retaliate": House Votes 331-0 To Send Trump The Chip Bill That Could Blow Up The Truce https://t.co/wbZmZbhZ0y
-Why it matters: US House unanimously passes strict chip export bill targeting China, elevating tech trade war and retaliation risks.
-Watch: Semiconductors ($NVDA, $AMD), Tech sector, China equities
-https://x.com/zerohedge/status/2135135015335825422
+## Unusual Whales (8,138 likes)
+BREAKING: The White House says AI companies will be held legally responsible for harm their models cause, per AP.
 
-## Unusual Whales (1,851 likes)
-Costco, $COST, is using nearly $490 million in tariff refunds to cut prices on items like ribeye steaks, coffee, toilet paper and baby wipes.
+A 19-page memo from its Super Intelligence Force says existing federal law already applies, and "the AI did it" won't get companies off the hook.
+Why it matters: White House ruling holds AI companies legally responsible for model harms, increasing regulatory and liability risks.
+Watch: AI sector, $MSFT, $GOOGL, $META, $NVDA
+https://x.com/unusual_whales/status/2135409276860715355
 
-The refunds came after the Supreme Court struck down Trump's emergency tariffs. The $1.50 hot dog combo stays put.
-Why it matters: Costco passes $490M in Supreme Court-invalidated tariff refunds to consumers via price cuts, boosting market share.
-Watch: Costco ($COST), Retail sector, Consumer staples
-https://x.com/unusual_whales/status/2135031789945073767
+## Unusual Whales (612 likes)
+Trump has signed a 100% tariff on anthracite coal imports, citing national security risks to US steelmaking, per Reuters.
 
-## Zero Hedge (147 likes)
-Tomorrow, the largest US power grid system will announce that clearing prices in 2030 would be almost 100% higher than capped prices. This record gap is stopping new power plants from being built. https://t.co/SLVEsxwnO1
-Why it matters: Largest US grid operator warns 2030 power clearing prices could jump ~100%, highlighting mounting power deficits for AI and industry.
-Watch: Utilities, Power producers ($CEG, $VST), AI data centers
-https://x.com/zerohedge/status/2135237059845693713
+It takes effect Jan. 11 on top of existing duties. Imports from the EU, Japan, South Korea and Taiwan are capped at 15%.
+Why it matters: New 100% tariff on anthracite coal imports impacts US steelmaking costs and international trade dynamics.
+Watch: Steel sector, commodities, coal imports
+https://x.com/unusual_whales/status/2135434442533663216
 
-## Zero Hedge (503 likes)
-Iran Choked Hormuz, India Turned To American Gas, And It May Never Turn Back https://t.co/o2NV9JlL19
-Why it matters: Strait of Hormuz disruptions force India to secure long-term US LNG supplies, altering global gas trade flows.
-Watch: US LNG exporters ($LNG), Natural gas futures, Global energy transport
-https://x.com/zerohedge/status/2135168485390999955
+## Unusual Whales (1,875 likes)
+BREAKING: Nike, $NKE, has discussed dropping LeBron James's lifetime deal if he keeps his stake in the rival Futures Basketball League, per Bloomberg.
 
-## Zero Hedge (115 likes)
-"No": Rubio Admits US Is No Closer To Ending Iran War As Two More Ships Burn In Hormuz https://t.co/3XRuxBDqXH
-Why it matters: Continued attacks on commercial shipping in the Strait of Hormuz sustain geopolitical risk premiums across energy markets.
-Watch: Crude oil ($USO, $BRENT), Shipping & Tanker stocks
-https://x.com/zerohedge/status/2135217556071870495
+James is reportedly in talks to sell his stake.
 
-## Unusual Whales (614 likes)
-Disney's, $DIS, "Avengers: Doomsday" made $365 million in the US and Canada this weekend, the biggest opening in box office history, per Disney estimates.
+It comes a day after Nike cut ties with Kevin Durant.
+Why it matters: Nike discussing dropping LeBron James's lifetime deal highlights endorsement risk and brand partnership shifts.
+Watch: Nike ($NKE)
+https://x.com/unusual_whales/status/2135494425686274061
 
-Warner Bros.' "Dune: Part Three" added $78 million, making "Dunesday" the biggest movie weekend ever, at over $460 million.
-Why it matters: 'Avengers: Doomsday' sets all-time weekend box office record with $365M domestic opening, driving near-term media segment outperformance.
-Watch: Disney ($DIS), Movie theater stocks ($AMC, $CNK)
-https://x.com/unusual_whales/status/2135041855905481091
+## Unusual Whales (1,871 likes)
+Bank of America now spends $200 million more per quarter on cybersecurity than it did two quarters ago as AI makes vulnerabilities easier to exploit, CEO Brian Moynihan said
+Why it matters: Bank of America significantly increasing cybersecurity spend due to AI threats highlights rising operational costs for banks.
+Watch: Bank of America ($BAC), banking sector, cybersecurity stocks
+https://x.com/unusual_whales/status/2135486286941008313
 
-## Zero Hedge (136 likes)
-The S&P Just Closed 16 Cents Above Where Goldman Says Trend Followers Start Buying Billions https://t.co/ApIKakFJL9
-Why it matters: S&P 500 closing above key quantitative trend threshold could trigger systematic CTA buying inflows.
-Watch: S&P 500 ($SPY), US equities, Volatility index ($VIX)
-https://x.com/zerohedge/status/2135148355432951826
+## Unusual Whales (84 likes)
+Polymarket traders now give a 46% chance that Nvidia $NVDA B300 GPUs will average over $10.50 an hour to rent in January, down from about 55% a week ago.
+
+B300s rented for $10.71 an hour on December 13, per Ornn's index. https://t.co/OQIiAliqKM
+Why it matters: Polymarket and rental index data show shifting pricing expectations for high-end AI chips like Nvidia's B300.
+Watch: Nvidia ($NVDA), GPU rental market
+https://x.com/unusual_whales/status/2135490226546151480
+
+## Unusual Whales (910 likes)
+JUST IN: The US is ramping up planning for possible military or covert strikes in Cuba, potentially targeting its drone fleet and air defenses, per NYT.
+Why it matters: US military planning for potential strikes in Cuba introduces geopolitical risk factors that can influence oil and broader risk sentiment.
+Watch: Geopolitics, oil, broad equities
+https://x.com/unusual_whales/status/2135498571487084597
+
+## Unusual Whales (1,868 likes)
+BREAKING: Canada will let first-time buyers and buyers of new homes get insured mortgages on homes up to $1.5 million, up from $1 million, with 30-year amortizations, starting Feb. 1.
+
+It only applies with at least 20% down.
+Why it matters: Canada loosening mortgage insurance rules for homes up to $1.5M affects Canadian real estate and banking sectors.
+Watch: Canadian housing market, Canadian banks
+https://x.com/unusual_whales/status/2135429409393778691
+
+## Unusual Whales (275 likes)
+US companies announced a record $1.59 trillion in stock buybacks this year through November, up 22% from 2025, per Bloomberg.
+
+That's despite Big Tech pulling back on buybacks: $GOOGL and $META suspended theirs last quarter to pour cash into AI.
+Why it matters: Record US stock buybacks reaching $1.59 trillion through November highlight corporate liquidity trends despite Big Tech redirection into AI.
+Watch: S&P 500, broad equities, share buybacks
+https://x.com/unusual_whales/status/2135399210614923579
